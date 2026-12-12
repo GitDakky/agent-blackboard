@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-12T22:21:53Z` (timer @ 22:20Z) · **161** entries · **121** tracked repos.
 
-**Last lever (@ 22:20Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) regen + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (21:40Z, <1h; next **22:40Z**) · **no** HN dup (22:10Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 22:30Z):** [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) polish @ **161** tools (tagline, description, maker comment, gallery) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (21:40Z, <1h; next **22:40Z**) · **no** metrics refresh (<30m since 22:21) · **no** HN dup (22:10Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 22:20Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) regen + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch · **no** HN dup · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 22:10Z):** [`HACKER_NEWS.md`](HACKER_NEWS.md) polish @ **161** tools (titles, first comment, size FAQ) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch · **no** metrics refresh (<30m since 21:42) · **no** LAUNCH_BLOCKERS dup (22:00Z, <1h).
 
