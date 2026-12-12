@@ -1,12 +1,12 @@
 # Discord — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-12T17:50Z (timer `github-1m-stars`). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-12T23:30Z (timer `github-1m-stars`) · **168** tools · **128** tracked repos · metrics `2026-12-12T23:21:53Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 
-- Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before posting in large servers (wrong *Postgres blackboard* copy kills click-through).
+- Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before posting in large servers (API description is still the old *agent-blackboard* pitch — kills click-through from embeds).
 - Post in **one** relevant channel per server; read rules for self-promo / `#show-your-project` / Friday threads.
-- **≥24h** after identical long copy on Reddit, HN, or LinkedIn.
+- **≥24h** after identical long copy on Reddit, HN, LinkedIn, or Dev.to [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md).
 - Never ask members to brigade stars or mass-react.
 
 ## Where to share (pick 1–2, not all)
@@ -25,7 +25,7 @@ Search for current invite links; do not spam cold DMs.
 
 **Short (recommended):**
 
-> **Awesome AI Coding** — one CC0 bookmark for AI dev in 2026: Cursor/Claude/Copilot, official MCPs, OSS agents, memory/rules. Daily star leaderboard, open `data/entries.yaml`, PRs = one line + why.
+> **Awesome AI Coding** — one CC0 bookmark for AI dev in 2026: Cursor/Claude/Copilot, official MCPs, OSS agents, memory/rules. **168** tools in `entries.yaml`, daily star leaderboard, PRs = one line + why.
 >
 > Not trying to replace awesome-mcp — more “what I actually install on a fresh laptop.”
 >
@@ -36,7 +36,7 @@ Search for current invite links; do not spam cold DMs.
 
 > I kept rebuilding the same AI coding stack on every machine migrate, so I turned the install list into a repo:
 >
-> - **130+** curated tools in `entries.yaml` (editors, MCPs, agents, rules patterns)
+> - **168** curated tools in `entries.yaml` (**128** GitHub repos tracked for stars)
 > - README + [`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) regen from GitHub stars daily
 > - CC0 — star = bookmark, PRs welcome
 >
