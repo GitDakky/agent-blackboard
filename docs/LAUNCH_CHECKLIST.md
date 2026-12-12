@@ -6,6 +6,8 @@
 
 **Last metrics refresh:** `2026-12-12T19:41:36Z` (timer @ 19:40Z) · **146** entries · **106** tracked repos.
 
+**Last distro lever (@ 19:50Z):** awesome-list PR batch — all four [`AWESOME_*_PR.md`](AWESOME_MCP_PR.md) docs aligned to **146** tools.
+
 **Timer:** `github-1m-stars` · verify with:
 
 ```bash
