@@ -1,8 +1,10 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12 (timer `github-1m-stars`) — ready to paste after ship.
+**Refreshed:** 2026-12-12T15:00Z (timer `github-1m-stars`) — ready to paste after About fix.
 
-Use after `gitdakky-pivot.patch` is on `main` (and ideally after rename to `awesome-ai-coding`).
+Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboard`).
+
+**Blocker (do first):** GitHub **About/description** must match the README — see [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md). Wrong text still says *Postgres blackboard* and kills HN/awesome-list CTR.
 
 ## Hacker News
 

@@ -5,7 +5,8 @@ Goal: **1,000,000 GitHub stars**. Content is fungible; distribution is not.
 ## On GitHub.com (2 minutes)
 
 1. **Settings → General → Repository name** → `awesome-ai-coding` (stars stay on the repo).
-2. **Description:** `Curated AI coding tools, MCP servers, agents, memory, and rules — star to bookmark.`
+2. **Description:** `Curated, daily-refreshed AI coding tools — assistants, agents, MCP, memory, and rules. Star to bookmark.`  
+   *(Matches README; fixes mismatch where About still shows old Postgres blackboard copy — details in [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).)*
 3. **Topics:** `awesome`, `awesome-list`, `cursor`, `mcp`, `ai-agents`, `llm`, `copilot`
 4. **Social preview:** upload any 1280×640 banner (purple gradient + title is fine).
 

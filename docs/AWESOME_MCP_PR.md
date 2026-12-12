@@ -1,6 +1,6 @@
 # PR draft — punkpeye/awesome-mcp-servers
 
-**Refreshed:** 2026-12-12 (timer `github-1m-stars`). Submit after `gitdakky-pivot.patch` is on `main` (rename to `awesome-ai-coding` optional but preferred).
+**Refreshed:** 2026-12-12T15:00Z (timer `github-1m-stars`). Submit after temporal list is on `main`. Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before opening the PR so reviewers do not see a Postgres-only description.
 
 ## Where to add
 
