@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-12T22:43:32Z` (timer @ 22:40Z) · **168** entries · **128** tracked repos.
 
-**Last lever (@ 23:00Z):** [`BETA_LIST.md`](BETA_LIST.md) + community polish [`CONTRIBUTING.md`](../CONTRIBUTING.md) @ **168** tools (**128** tracked, metrics `2026-12-12T22:43:32Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (22:40Z, <1h; next **23:40Z**) · **no** metrics refresh (<30m since 22:43) · **no** HN/Reddit dup (22:50Z, <1h) · **no** awesome PR dup (22:40Z count sync) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 23:10Z):** [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) @ **168** tools (**128** tracked, metrics `2026-12-12T22:43:32Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (22:40Z, <1h; next **23:40Z**) · **no** metrics refresh (<27m since 22:43) · **no** BetaList dup (23:00Z, <1h) · **no** HN/Reddit dup (22:50Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 23:00Z):** [`BETA_LIST.md`](BETA_LIST.md) + community polish [`CONTRIBUTING.md`](../CONTRIBUTING.md) @ **168** tools — **no** entry batch · **no** metrics refresh · **no** HN/Reddit dup · **no** awesome PR dup.
 
 **Prior (@ 22:50Z):** [`HACKER_NEWS.md`](HACKER_NEWS.md) + [`REDDIT.md`](REDDIT.md) pre-flight @ **168** tools (**128** tracked, metrics `2026-12-12T22:43:32Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (22:40Z, <1h) · **no** metrics refresh (<30m since 22:43) · **no** Product Hunt dup (22:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
 
@@ -76,6 +78,7 @@ Distribution beats catalog length. Do these **in order**.
 - [ ] **Reddit** — [`REDDIT.md`](REDDIT.md) (one sub; **≥24h** before next sub).
 - [ ] **Product Hunt** — [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) (after About + optional social preview).
 - [ ] **Dev.to** — [`DEVTO.md`](DEVTO.md) (canonical + tags).
+- [ ] **Dev.to community** — [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) (`#discuss`; **≥24h** vs duplicate HN hook).
 - [ ] **Medium** — [`MEDIUM.md`](MEDIUM.md) (long-form; **≥48h** vs Dev.to if different canonical).
 - [ ] **Hashnode** — [`HASHNODE.md`](HASHNODE.md) (dev blog; single canonical owner).
 - [ ] **LinkedIn** — [`LINKEDIN.md`](LINKEDIN.md) (feed post; pin if it hits).

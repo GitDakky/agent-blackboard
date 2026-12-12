@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T23:00Z · Timer `github-1m-stars` (BetaList + community CONTRIBUTING @ **168** tools)
+**Updated:** 2026-12-12T23:10Z · Timer `github-1m-stars` (Dev.to community discussion @ **168** tools)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -39,6 +39,7 @@ Polished as a set @ **19:50Z**; count synced @ **22:40Z** — all four cite **16
 | Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **168**-tool maker draft (refreshed 22:30Z; re-polish after next batch); after About fix; **≥24h** vs duplicate Show HN hook |
 | BetaList | [`BETA_LIST.md`](BETA_LIST.md) | **168**-tool submit draft (23:00Z); after About fix; **≥24h** vs duplicate PH/HN hook |
 | Dev.to | [`DEVTO.md`](DEVTO.md) | Canonical URL + tags |
+| Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | Short discussion; **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **≥48h** vs Dev.to if different canonical |
 | Hashnode | [`HASHNODE.md`](HASHNODE.md) | One canonical across trilogy |
 | LinkedIn | [`LINKEDIN.md`](LINKEDIN.md) | Feed; pin if it hits |
