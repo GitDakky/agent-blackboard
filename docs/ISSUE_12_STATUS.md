@@ -1,24 +1,20 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T17:30Z:** `main` @ `f7a0894` — **122** tools. Timer lever: **`docs/DISTRO_INDEX.md`** (catalog all launch docs) + `LAUNCH_CHECKLIST` / `SHARE` — **no** entry batch (dedupe 16:40Z, ~50m <1h) · **no** metrics-only (`2026-12-12T17:21:27Z`, <30m) · About PATCH still **403** on integration.
+**Update — 2026-12-12T17:40Z:** `main` @ shipping — **130** tools. Timer lever: **entry batch** (+8) + `refresh-metrics.sh` + README/LEADERBOARD regen (`2026-12-12T17:41:21Z`) + `ISSUE_12_STATUS` / `LAUNCH_CHECKLIST` — **no** DISTRO_INDEX dup (17:30Z) · **no** metrics-only alone (<30m would apply, batch includes refresh) · About PATCH still **403** on integration.
 
 ---
 
-**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **122** · **GitHub-star tracked:** 83 · **Metrics:** `2026-12-12T17:21:27Z`
+**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **130** · **GitHub-star tracked:** 90 · **Metrics:** `2026-12-12T17:41:21Z`
 
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
-**New (17:30Z):** [`docs/DISTRO_INDEX.md`](docs/DISTRO_INDEX.md) — single index for HN, social, awesome-list PRs, ops.
+**Last entry batch (17:40Z):** Trae, RAGFlow, LanceDB, Devika, Helicone, Stagehand, Graphiti, Codegen.
 
-**Last entry batch (16:40Z):** Dify, Langfuse, BAML, Chainlit, Kilo Code, TaskWeaver, Chroma, Zep.
+**Prior (16:40Z):** Dify, Langfuse, BAML, Chainlit, Kilo Code, TaskWeaver, Chroma, Zep.
 
-**Prior metrics (17:20Z):** README/LEADERBOARD regen via `refresh-metrics.sh`.
+**Prior distro (17:30Z):** [`docs/DISTRO_INDEX.md`](docs/DISTRO_INDEX.md) — single index for HN, social, awesome-list PRs, ops.
 
 **New launch docs (17:10Z):** [`docs/X_TWITTER.md`](docs/X_TWITTER.md) · [`docs/NEWSLETTER_SUBSTACK.md`](docs/NEWSLETTER_SUBSTACK.md)
-
-**Prior social (17:00Z):** [`docs/LINKEDIN.md`](docs/LINKEDIN.md) · [`docs/BSKY.md`](docs/BSKY.md)
-
-**Prior distribution (16:50Z):** [`docs/REDDIT.md`](docs/REDDIT.md) · [`docs/PRODUCT_HUNT.md`](docs/PRODUCT_HUNT.md) · [`docs/DEVTO.md`](docs/DEVTO.md)
 
 **Launch:** [`docs/LAUNCH_CHECKLIST.md`](docs/LAUNCH_CHECKLIST.md) · [`docs/HACKER_NEWS.md`](docs/HACKER_NEWS.md) · [`docs/SHARE.md`](docs/SHARE.md) · awesome-mcp: [`docs/AWESOME_MCP_PR.md`](docs/AWESOME_MCP_PR.md) · awesome-cursorrules: [`docs/AWESOME_CURSORRULES_PR.md`](docs/AWESOME_CURSORRULES_PR.md) · awesome-ai-agents: [`docs/AWESOME_AGENTIC_PR.md`](docs/AWESOME_AGENTIC_PR.md)
 
