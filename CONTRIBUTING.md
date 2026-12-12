@@ -1,5 +1,10 @@
 # Contributing
 
-Add one bullet or table row per PR. Explain in one short phrase why a builder would care.
+Add tools in **`data/entries.yaml`** (generated `README.md` is not hand-edited).
 
-Run `scripts/lint-links.sh` before opening PR if you touched many URLs.
+1. One entry per PR with `added: YYYY-MM-DD` (UTC) for new rows.
+2. Include `github: owner/repo` when the OSS repo exists (enables stars + leaderboard).
+3. Run `./scripts/refresh-metrics.sh`, `python3 scripts/generate-readme.py`, and `scripts/lint-links.sh`.
+4. See [DAILY_REFRESH.md](DAILY_REFRESH.md) for the temporal / daily refresh model.
+
+One short phrase per tool explaining why a builder would care. No paid astroturf; no duplicate junk.
