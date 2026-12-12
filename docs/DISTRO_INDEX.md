@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T23:40Z · Timer `github-1m-stars` (+6 MCP entry batch @ **174** tools, metrics `2026-12-12T23:43:07Z`)
+**Updated:** 2026-12-12T23:50Z · Timer `github-1m-stars` (Telegram + Discussions + Quora playbooks @ **174** / **134** tracked, metrics `2026-12-12T23:43:07Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -21,7 +21,7 @@ Do **not** open awesome-list PRs or Show HN until About matches the README pitch
 
 ## Awesome-list PRs (Phase 1)
 
-Polished as a set @ **19:50Z**; count synced @ **22:40Z** — all four cite **168** tools on `main`; open after About fix.
+Polished as a set @ **19:50Z**; count synced @ **23:40Z** — all four cite **174** tools on `main`; open after About fix.
 
 | Audience | Target repo | Paste doc |
 |----------|-------------|-----------|
@@ -34,33 +34,33 @@ Polished as a set @ **19:50Z**; count synced @ **22:40Z** — all four cite **16
 
 | Channel | Doc | Spacing / timing |
 |---------|-----|------------------|
-| Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | **168**-tool titles + first comment; Tue–Thu AM US ET; **after** About fix |
-| Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | **168**-tool titles + comment; ≥24h between subs; **after** About fix |
-| Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **168**-tool maker draft (refreshed 22:30Z; re-polish after next batch); after About fix; **≥24h** vs duplicate Show HN hook |
+| Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | **174**-tool titles + first comment ([`SHARE.md`](SHARE.md)); Tue–Thu AM US ET; **after** About fix |
+| Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | **174**-tool titles + comment; ≥24h between subs; **after** About fix |
+| Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **168**-tool maker draft (22:30Z; re-polish when PH cadence allows); after About fix; **≥24h** vs duplicate Show HN hook |
 | BetaList | [`BETA_LIST.md`](BETA_LIST.md) | **168**-tool submit draft (23:00Z); after About fix; **≥24h** vs duplicate PH/HN hook |
 | Dev.to | [`DEVTO.md`](DEVTO.md) | Canonical URL + tags |
 | Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | Short discussion; **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **≥48h** vs Dev.to if different canonical |
-| Hashnode | [`HASHNODE.md`](HASHNODE.md) | One canonical across trilogy |
+| Hashnode | [`HASHNODE.md`](HASHNODE.md) | **174**-tool article draft (23:50Z); one canonical across trilogy |
 | LinkedIn | [`LINKEDIN.md`](LINKEDIN.md) | Feed; pin if it hits |
 | Bluesky | [`BSKY.md`](BSKY.md) | ≥24h after duplicate copy elsewhere |
 | X (Twitter) | [`X_TWITTER.md`](X_TWITTER.md) | **After** About fix |
-| Newsletter / Substack | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) | Not same hour as Show HN |
-| Discord | [`DISCORD.md`](DISCORD.md) | **168**-tool copy (refreshed 23:30Z); one channel per server; **≥24h** vs Dev.to community |
+| Newsletter / Substack | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) | **174**-tool subject lines (23:50Z); not same hour as Show HN |
+| Discord | [`DISCORD.md`](DISCORD.md) | **168**-tool copy (23:30Z); one channel per server; **≥24h** vs Dev.to community |
 | YouTube Community | [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) | After About fix; image + caption |
-| Telegram | [`TELEGRAM.md`](TELEGRAM.md) | One group/channel; read self-promo rules |
+| Telegram | [`TELEGRAM.md`](TELEGRAM.md) | **174**-tool copy (23:50Z); one group/channel; read self-promo rules |
 | Slack | [`SLACK.md`](SLACK.md) | **168**-tool copy (refreshed 23:30Z); one channel per workspace; threads for Q&A |
 | Mastodon | [`MASTODON.md`](MASTODON.md) | One instance; **≥24h** after Bluesky duplicate |
 | Threads | [`THREADS.md`](THREADS.md) | One post + optional reply; after About fix |
 | TikTok | [`TIKTOK.md`](TIKTOK.md) | Short video; **≥24h** after Instagram Reels duplicate |
 | Instagram | [`INSTAGRAM.md`](INSTAGRAM.md) | Carousel or Reels; link in bio; after About fix |
-| GitHub Discussions | [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) | After [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md); pin announcement; after About fix |
+| GitHub Discussions | [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) | **174**-tool pin draft (23:50Z); after [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md); after About fix |
 | Glama MCP directory | [`GLAMA.md`](GLAMA.md) | Per-server listings + companion link; **after** About fix |
 | Smithery MCP registry | [`SMITHERY.md`](SMITHERY.md) | Per-server publish; **≥1h** after Glama same day; **after** About fix |
 | Stack Overflow | [`STACKOVERFLOW.md`](STACKOVERFLOW.md) | Answer when relevant; disclose maintainer; no link-only spam |
 | Lobsters | [`LOBSTERS.md`](LOBSTERS.md) | Technical community; **after** About fix; **≥24h** vs duplicate HN copy |
 | Indie Hackers | [`INDIEHACKERS.md`](INDIEHACKERS.md) | Builder story post; **≥24h** after Lobsters if same URL |
-| Quora | [`QUORA.md`](QUORA.md) | Contextual answers only; **≥48h** vs blog trilogy duplicate hook |
+| Quora | [`QUORA.md`](QUORA.md) | **174**-tool answer template (23:50Z); **≥48h** vs blog trilogy duplicate hook |
 | Podcast guest pitches | [`PODCAST_OUTREACH.md`](PODCAST_OUTREACH.md) | **After** About fix; **≥1 week** vs duplicate Show HN story |
 | Cursor Directory / showcase | [`CURSOR_DIRECTORY.md`](CURSOR_DIRECTORY.md) | **After** About fix; **≥24h** vs duplicate HN/X hook |
 | GitHub Sponsors + `FUNDING.yml` | [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md) | **After** About fix; funds ops, not paid list slots |

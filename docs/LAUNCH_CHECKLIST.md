@@ -6,7 +6,11 @@
 
 **Last metrics refresh:** `2026-12-12T23:43:07Z` (timer @ 23:40Z) · **174** entries · **134** tracked repos.
 
-**Last lever (@ 23:40Z):** **+6 entry batch** (Notion MCP, Linear MCP, Stripe Agent Toolkit, Cloudflare MCP, Docker MCP, SQLite MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) (`2026-12-12T23:43:07Z`) + awesome PR count sync @ **174** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** Discord/Slack dup (23:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 23:50Z):** [`TELEGRAM.md`](TELEGRAM.md) + [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) + [`QUORA.md`](QUORA.md) @ **174** (**134** tracked, metrics `2026-12-12T23:43:07Z`) + light [`HASHNODE.md`](HASHNODE.md) / [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) count touch + `SHARE` HN comment sync + **00:40Z entry queue** (below) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (23:40Z, <1h; ship **00:40Z**) · **no** metrics refresh (<28m) · **no** awesome PR dup (23:40Z) · **no** Discord/Slack dup (23:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+
+**Next entry batch (@ 00:40Z, ≥1h from 23:40Z):** +6 candidates — **Kubernetes MCP**, **MongoDB MCP**, **Grafana MCP**, **Terraform MCP**, **Datadog MCP**, **Atlassian/Jira MCP** (verify official repos + `github` slugs in `entries.yaml` before timer lands).
+
+**Prior (@ 23:40Z):** **+6 entry batch** (Notion MCP, Linear MCP, Stripe Agent Toolkit, Cloudflare MCP, Docker MCP, SQLite MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) (`2026-12-12T23:43:07Z`) + awesome PR count sync @ **174** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** Discord/Slack dup (23:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 23:30Z):** [`DISCORD.md`](DISCORD.md) + [`SLACK.md`](SLACK.md) @ **168** tools (**128** tracked, metrics `2026-12-12T23:21:53Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (22:40Z, <1h; ship queue @ **23:40Z**) · **no** metrics refresh (<28m) · **no** DevCommunity dup (23:10Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
 
