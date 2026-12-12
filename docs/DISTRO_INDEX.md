@@ -1,0 +1,58 @@
+# Distribution index — all launch docs
+
+**Updated:** 2026-12-12T17:30Z · Timer `github-1m-stars`
+
+One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
+
+**Start here:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) (ordered phases) · **HN one-liners:** [`SHARE.md`](SHARE.md)
+
+## Blocker (owner UI, ~30s)
+
+| Step | Doc | Notes |
+|------|-----|--------|
+| About + topics | [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) | API still shows *Postgres blackboard*; integration PATCH **403** |
+| Optional rename | [`RENAME_AND_SHIP.md`](../RENAME_AND_SHIP.md) | `agent-blackboard` → `awesome-ai-coding` (stars preserved) |
+| Progress thread | [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md) | Paste on [#12](https://github.com/GitDakky/agent-blackboard/issues/12) after each ship |
+
+Do **not** open awesome-list PRs or Show HN until About matches the README pitch.
+
+## Awesome-list PRs (Phase 1)
+
+| Audience | Target repo | Paste doc |
+|----------|-------------|-----------|
+| MCP | punkpeye/awesome-mcp-servers | [`AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md) |
+| Cursor rules | PatrickJS/awesome-cursorrules | [`AWESOME_CURSORRULES_PR.md`](AWESOME_CURSORRULES_PR.md) |
+| Agentic | e2b-dev/awesome-ai-agents | [`AWESOME_AGENTIC_PR.md`](AWESOME_AGENTIC_PR.md) |
+| Meta awesome (later, ~100+ stars) | sindresorhus/awesome | [`AWESOME_README_PR.md`](AWESOME_README_PR.md) |
+
+## Social & communities (Phase 2)
+
+| Channel | Doc | Spacing / timing |
+|---------|-----|------------------|
+| Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | Tue–Thu AM US ET; **after** About fix |
+| Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | ≥24h between subs |
+| Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | After About + optional social preview |
+| Dev.to | [`DEVTO.md`](DEVTO.md) | Canonical URL + tags |
+| LinkedIn | [`LINKEDIN.md`](LINKEDIN.md) | Feed; pin if it hits |
+| Bluesky | [`BSKY.md`](BSKY.md) | ≥24h after duplicate copy elsewhere |
+| X (Twitter) | [`X_TWITTER.md`](X_TWITTER.md) | **After** About fix |
+| Newsletter / Substack | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) | Not same hour as Show HN |
+
+**Planned (not yet in repo):** Discord announcement template · YouTube community post — add when next timer lever needs a fresh channel.
+
+## Ops & metrics (Phase 3)
+
+| Task | Where |
+|------|--------|
+| Entry batches (6–8 tools) | `data/entries.yaml` · **≥1h** between timer batches |
+| README / leaderboard regen | `./scripts/refresh-metrics.sh` · skip if metrics **<30m** fresh |
+| Daily cron | `.github/workflows/daily-metrics.yml` (06:15 UTC) |
+| Star gap | `./scripts/star-gap.sh GitDakky/agent-blackboard` |
+
+## Quick verify
+
+```bash
+gh api repos/GitDakky/agent-blackboard --jq '{stars:.stargazers_count,description:.description,topics:.topics}'
+```
+
+Goal: **1,000,000** stars — run the checklist in order above, not more README tables.
