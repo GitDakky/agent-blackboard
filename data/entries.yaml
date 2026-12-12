@@ -1187,3 +1187,61 @@ entries:
     github: ArcadeAI/arcade-mcp
     description: OAuth-backed tool platform — Gmail, GitHub, and SaaS actions for MCP and agent frameworks.
     added: 2026-12-12
+
+  # --- Batch @ 2026-12-12T21:40Z (timer github-1m-stars) ---
+  - id: vanna
+    name: Vanna
+    category: memory_context
+    link: https://github.com/vanna-ai/vanna
+    github: vanna-ai/vanna
+    description: Natural-language to SQL — train on your schema so coding agents query warehouses without hand-written queries.
+    added: 2026-12-12
+  - id: falkordb
+    name: FalkorDB
+    category: memory_context
+    link: https://github.com/FalkorDB/FalkorDB
+    github: FalkorDB/FalkorDB
+    description: Graph database tuned for GraphRAG — relationship-aware retrieval for multi-hop code and architecture questions.
+    added: 2026-12-12
+  - id: ragas
+    name: Ragas
+    category: testing_review
+    link: https://github.com/vibrantlabsai/ragas
+    github: vibrantlabsai/ragas
+    description: RAG and agent eval metrics — faithfulness and context precision scores before shipping codegen assistants.
+    added: 2026-12-12
+  - id: supabase-mcp
+    name: Supabase MCP
+    category: mcp_servers
+    link: https://github.com/supabase/mcp
+    github: supabase/mcp
+    description: Official Supabase MCP — Postgres, auth, and storage tools for Cursor and Claude without custom SQL glue.
+    added: 2026-12-12
+  - id: honcho
+    name: Honcho
+    category: memory_context
+    link: https://github.com/plastic-labs/honcho
+    github: plastic-labs/honcho
+    description: User modeling and session memory — persistent preferences across long IDE agent threads.
+    added: 2026-12-12
+  - id: julep
+    name: Julep
+    category: agent_frameworks
+    link: https://github.com/julep-ai/julep
+    github: julep-ai/julep
+    description: Stateful agent workflows with hosted memory — orchestrate multi-step codegen tasks with durable sessions.
+    added: 2026-12-12
+  - id: agency-swarm
+    name: Agency Swarm
+    category: agent_frameworks
+    link: https://github.com/VRSEN/agency-swarm
+    github: VRSEN/agency-swarm
+    description: OpenAI Assistants-style swarms — delegate repo research, tests, and patches across specialized agents.
+    added: 2026-12-12
+  - id: neo4j-mcp
+    name: Neo4j MCP
+    category: mcp_servers
+    link: https://github.com/neo4j-contrib/mcp-neo4j
+    github: neo4j-contrib/mcp-neo4j
+    description: Graph queries from MCP clients — map services, deps, and code relationships for architecture agents.
+    added: 2026-12-12
