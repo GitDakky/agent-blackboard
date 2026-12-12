@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T21:20Z:** `main` @ **`0b16344`** (prior tip) — **153** tools. Timer lever: **Glama MCP directory** — [`docs/GLAMA.md`](docs/GLAMA.md) + **Enable Discussions supplement** [`docs/ENABLE_DISCUSSIONS.md`](docs/ENABLE_DISCUSSIONS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h; next eligible **21:40Z**) · **no** metrics refresh (21:11Z, <30m) · **no** sponsors dup (21:00Z, <1h) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.*, `topics: []`, `has_discussions: false`.
+**Update — 2026-12-12T21:30Z:** `main` @ **`707a6e5`** (prior tip) — **153** tools. Timer lever: **Smithery MCP registry** — [`docs/SMITHERY.md`](docs/SMITHERY.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h; next eligible **21:40Z**) · **no** metrics refresh (21:11Z, <30m) · **no** Glama dup (21:20Z, <1h) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.*, `topics: []`, `has_discussions: false`.
+
+**Prior — 2026-12-12T21:20Z:** **Glama MCP directory** — [`docs/GLAMA.md`](docs/GLAMA.md) + [`docs/ENABLE_DISCUSSIONS.md`](docs/ENABLE_DISCUSSIONS.md) → **`707a6e5`**.
 
 **Prior — 2026-12-12T21:10Z:** `main` @ **`0b16344`** — **153** tools. Timer lever: **`refresh-metrics.sh` + README/LEADERBOARD** (`2026-12-12T21:11:37Z`) + status chain — **no** entry batch · **no** sponsors dup · **no** awesome PR dup · stars **1**.
 
