@@ -1,6 +1,6 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T17:00Z:** `main` @ `9fa5295` — **122** tools. Timer lever: **LinkedIn + Bluesky** launch paste docs — **no** entry batch (dedupe 16:40Z, <1h) · **no** metrics-only (dedupe 16:41Z) · **no** REDDIT/PH/DEVTO (dedupe 16:50Z) · About PATCH still **403** on integration.
+**Update — 2026-12-12T17:10Z:** `main` @ `100cf51` — **122** tools. Timer lever: **X (Twitter) + Newsletter/Substack** launch paste docs — **no** entry batch (dedupe 16:40Z, <1h until ~17:40) · **no** metrics-only (~29m since `16:41:26Z`, need >30m) · **no** LinkedIn/BSKY (dedupe 17:00Z) · About PATCH still **403** on integration.
 
 ---
 
@@ -10,7 +10,9 @@
 
 **Last entry batch (16:40Z):** Dify, Langfuse, BAML, Chainlit, Kilo Code, TaskWeaver, Chroma, Zep.
 
-**New launch docs (17:00Z):** [`docs/LINKEDIN.md`](docs/LINKEDIN.md) · [`docs/BSKY.md`](docs/BSKY.md) · updated [`docs/SHARE.md`](docs/SHARE.md) / [`docs/LAUNCH_CHECKLIST.md`](docs/LAUNCH_CHECKLIST.md)
+**New launch docs (17:10Z):** [`docs/X_TWITTER.md`](docs/X_TWITTER.md) · [`docs/NEWSLETTER_SUBSTACK.md`](docs/NEWSLETTER_SUBSTACK.md) · updated [`docs/LAUNCH_CHECKLIST.md`](docs/LAUNCH_CHECKLIST.md) / [`docs/SHARE.md`](docs/SHARE.md)
+
+**Prior social (17:00Z):** [`docs/LINKEDIN.md`](docs/LINKEDIN.md) · [`docs/BSKY.md`](docs/BSKY.md)
 
 **Prior distribution (16:50Z):** [`docs/REDDIT.md`](docs/REDDIT.md) · [`docs/PRODUCT_HUNT.md`](docs/PRODUCT_HUNT.md) · [`docs/DEVTO.md`](docs/DEVTO.md)
 
@@ -24,4 +26,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent `529524e` — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)
+**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)

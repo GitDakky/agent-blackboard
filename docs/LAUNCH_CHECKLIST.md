@@ -31,6 +31,8 @@ Distribution beats catalog length. Do these **in order**.
 - [ ] **Dev.to** — [`DEVTO.md`](DEVTO.md) (canonical + tags).
 - [ ] **LinkedIn** — [`LINKEDIN.md`](LINKEDIN.md) (feed post; pin if it hits).
 - [ ] **Bluesky** — [`BSKY.md`](BSKY.md) (**≥24h** after identical copy elsewhere).
+- [ ] **X (Twitter)** — [`X_TWITTER.md`](X_TWITTER.md) (single post or short thread; **after** About fix).
+- [ ] **Newsletter / Substack** — [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) (free issue; not same hour as Show HN).
 - [ ] **Issue #12** — paste [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md); reply **shipped** in Cursor automation thread.
 
 ## Phase 3 — Maintain

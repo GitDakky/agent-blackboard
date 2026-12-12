@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T17:00Z (timer `github-1m-stars`) — ready to paste after About fix.
+**Refreshed:** 2026-12-12T17:10Z (timer `github-1m-stars`) — ready to paste after About fix.
 
 **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
@@ -38,8 +38,9 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 | **Dev.to** article | [`DEVTO.md`](DEVTO.md) |
 | **LinkedIn** | [`LINKEDIN.md`](LINKEDIN.md) |
 | **Bluesky** | [`BSKY.md`](BSKY.md) |
+| **X (Twitter)** | [`X_TWITTER.md`](X_TWITTER.md) |
+| **Newsletter / Substack** | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) |
 
-- **X:** single post + pin; thread the MCP table screenshot if you have one.
 - Space channels **≥24h** apart; do not duplicate the HN first comment everywhere in one hour.
 
 ## Awesome-list PRs
