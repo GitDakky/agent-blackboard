@@ -1,6 +1,6 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T17:50Z:** `main` @ shipping — **130** tools. Timer lever: **Discord + YouTube Community** paste docs (`docs/DISCORD.md`, `docs/YOUTUBE_COMMUNITY.md`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (17:40Z, <1h) · **no** metrics refresh (17:41Z, <30m) · About PATCH still **403** on integration.
+**Update — 2026-12-12T18:00Z:** `main` @ **`34e239d`** — **130** tools. Timer lever: **awesome-mcp PR paste** (`docs/AWESOME_MCP_PR.md`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (17:40Z, ~20m <1h) · **no** metrics refresh (17:41Z, <30m) · **no** Discord/YT dup (17:50Z) · About PATCH still **403** on integration.
 
 ---
 
@@ -10,6 +10,8 @@
 
 **Last entry batch (17:40Z):** Trae, RAGFlow, LanceDB, Devika, Helicone, Stagehand, Graphiti, Codegen.
 
+**Prior distro (18:00Z):** [`docs/AWESOME_MCP_PR.md`](docs/AWESOME_MCP_PR.md) — punkpeye/awesome-mcp-servers companion link (after About fix).
+
 **Prior distro (17:50Z):** [`docs/DISCORD.md`](docs/DISCORD.md) · [`docs/YOUTUBE_COMMUNITY.md`](docs/YOUTUBE_COMMUNITY.md)
 
 **Prior (16:40Z):** Dify, Langfuse, BAML, Chainlit, Kilo Code, TaskWeaver, Chroma, Zep.
@@ -18,7 +20,7 @@
 
 **New launch docs (17:10Z):** [`docs/X_TWITTER.md`](docs/X_TWITTER.md) · [`docs/NEWSLETTER_SUBSTACK.md`](docs/NEWSLETTER_SUBSTACK.md)
 
-**Launch:** [`docs/LAUNCH_CHECKLIST.md`](docs/LAUNCH_CHECKLIST.md) · [`docs/HACKER_NEWS.md`](docs/HACKER_NEWS.md) · [`docs/SHARE.md`](docs/SHARE.md) · awesome-mcp: [`docs/AWESOME_MCP_PR.md`](docs/AWESOME_MCP_PR.md) · awesome-cursorrules: [`docs/AWESOME_CURSORRULES_PR.md`](docs/AWESOME_CURSORRULES_PR.md) · awesome-ai-agents: [`docs/AWESOME_AGENTIC_PR.md`](docs/AWESOME_AGENTIC_PR.md)
+**Launch:** [`docs/LAUNCH_CHECKLIST.md`](docs/LAUNCH_CHECKLIST.md) · [`docs/HACKER_NEWS.md`](docs/HACKER_NEWS.md) · [`docs/SHARE.md`](docs/SHARE.md) · awesome-cursorrules: [`docs/AWESOME_CURSORRULES_PR.md`](docs/AWESOME_CURSORRULES_PR.md) · awesome-ai-agents: [`docs/AWESOME_AGENTIC_PR.md`](docs/AWESOME_AGENTIC_PR.md)
 
 **Highlights:** `data/entries.yaml` source of truth · `scripts/refresh-metrics.sh` + `generate-readme.py` · [LEADERBOARD.md](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) · daily workflow 06:15 UTC · **Grok Bot (xAI)** in personal agents section
 

@@ -1,6 +1,6 @@
 # PR draft — punkpeye/awesome-mcp-servers
 
-**Refreshed:** 2026-12-12T15:00Z (timer `github-1m-stars`). Submit after temporal list is on `main`. Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before opening the PR so reviewers do not see a Postgres-only description.
+**Refreshed:** 2026-12-12T18:00Z (timer `github-1m-stars`). List now **130** tools on `main`; submit after **About** matches README. Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before opening the PR so reviewers do not see a Postgres-only description.
 
 ## Where to add
 
