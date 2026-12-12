@@ -1,6 +1,6 @@
 # PR draft — PatrickJS/awesome-cursorrules
 
-**Refreshed:** 2026-12-12T19:50Z (timer `github-1m-stars` — **awesome PR batch**). **146** tools on `main`. Sibling drafts: [`AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md) · [`AWESOME_AGENTIC_PR.md`](AWESOME_AGENTIC_PR.md).
+**Refreshed:** 2026-12-12T20:50Z (timer `github-1m-stars` — **awesome PR count sync @ 153**). **153** tools on `main`. Sibling drafts: [`AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md) · [`AWESOME_AGENTIC_PR.md`](AWESOME_AGENTIC_PR.md).
 
 **Why:** Rules/Cursor users overlap this list (MCP, memory, agents). **~41k★** on awesome-cursorrules = high-intent distribution.
 
