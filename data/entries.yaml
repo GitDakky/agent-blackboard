@@ -1020,3 +1020,61 @@ entries:
     commercial: true
     description: Team coding agents in Slack/IDE — repo-wide refactors and PRs with enterprise guardrails.
     added: 2026-12-12
+
+  # --- Batch @ 2026-12-12T18:40Z (timer github-1m-stars) ---
+  - id: promptfoo
+    name: Promptfoo
+    category: testing_review
+    link: https://github.com/promptfoo/promptfoo
+    github: promptfoo/promptfoo
+    description: CLI + UI for LLM evals and red-teaming — regression-test prompts before agent releases ship.
+    added: 2026-12-12
+  - id: phoenix
+    name: Arize Phoenix
+    category: testing_review
+    link: https://github.com/Arize-ai/phoenix
+    github: Arize-ai/phoenix
+    description: Open-source tracing and evals for LLM apps — debug agent tool loops and retrieval quality.
+    added: 2026-12-12
+  - id: opik
+    name: Opik
+    category: testing_review
+    link: https://github.com/comet-ml/opik
+    github: comet-ml/opik
+    description: Comet's open LLM evaluation platform — datasets, experiments, and production monitoring for agents.
+    added: 2026-12-12
+  - id: daytona
+    name: Daytona
+    category: self_host
+    link: https://github.com/daytonaio/daytona
+    github: daytonaio/daytona
+    description: Reproducible dev environments API — spin sandboxes for coding agents and CI without local setup.
+    added: 2026-12-12
+  - id: steel-browser
+    name: Steel Browser
+    category: testing_review
+    link: https://github.com/steel-dev/steel-browser
+    github: steel-dev/steel-browser
+    description: Headless browser stack for AI agents — reliable DOM automation beyond ad-hoc Playwright scripts.
+    added: 2026-12-12
+  - id: logfire
+    name: Pydantic Logfire
+    category: agent_frameworks
+    link: https://github.com/pydantic/logfire
+    github: pydantic/logfire
+    description: Pydantic-native observability — structured traces for pydantic-ai agents and FastAPI codegen services.
+    added: 2026-12-12
+  - id: marvin
+    name: Marvin
+    category: agent_frameworks
+    link: https://github.com/PrefectHQ/marvin
+    github: PrefectHQ/marvin
+    description: Prefect's lightweight AI toolkit — typed tasks and agents that orchestrate repo and data workflows.
+    added: 2026-12-12
+  - id: ultravox
+    name: Ultravox
+    category: personal_assistants
+    link: https://github.com/fixie-ai/ultravox
+    github: fixie-ai/ultravox
+    description: Open multimodal speech LLM stack — voice pair-programming and hands-free coding assistant prototypes.
+    added: 2026-12-12

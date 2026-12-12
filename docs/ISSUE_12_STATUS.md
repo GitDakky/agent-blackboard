@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T18:30Z:** `main` @ **`e652636`** — **130** tools. Timer lever: **Mastodon + Threads** — `docs/MASTODON.md`, `docs/THREADS.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` — **no** entry batch (17:40Z, 50m <1h) · **no** metrics refresh (18:21Z, <30m) · About PATCH still **403** on integration.
+**Update — 2026-12-12T18:40Z:** `main` @ **`61edfb1`** (ship pending) — **138** tools. Timer lever: **entry batch** (+8) + `refresh-metrics.sh` + README/`LEADERBOARD` regen (`2026-12-12T18:41:46Z`) — **no** Mastodon/Threads dup (18:30Z) · **no** metrics-only alone · About PATCH still **403** on integration.
+
+**Prior — 2026-12-12T18:30Z:** `e652636` — Mastodon + Threads (`docs/MASTODON.md`, `docs/THREADS.md`).
 
 **Prior — 2026-12-12T18:20Z:** `9ab23eb` — metrics regen (`2026-12-12T18:21:14Z`) + `SHARE` / `ISSUE_12_STATUS`.
 
@@ -8,13 +10,15 @@
 
 ---
 
-**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **130** · **GitHub-star tracked:** 90 · **Metrics:** `2026-12-12T18:21:14Z`
+**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **138** · **GitHub-star tracked:** 90 · **Metrics:** `2026-12-12T18:41:46Z`
 
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
-**Last entry batch (17:40Z):** Trae, RAGFlow, LanceDB, Devika, Helicone, Stagehand, Graphiti, Codegen.
+**Last entry batch (18:40Z):** Promptfoo, Arize Phoenix, Opik, Daytona, Steel Browser, Pydantic Logfire, Marvin, Ultravox.
 
-**New distro (18:30Z):** [`docs/MASTODON.md`](docs/MASTODON.md) · [`docs/THREADS.md`](docs/THREADS.md)
+**Prior entry batch (17:40Z):** Trae, RAGFlow, LanceDB, Devika, Helicone, Stagehand, Graphiti, Codegen.
+
+**Prior distro (18:30Z):** [`docs/MASTODON.md`](docs/MASTODON.md) · [`docs/THREADS.md`](docs/THREADS.md)
 
 **Prior distro (18:10Z):** [`docs/TELEGRAM.md`](docs/TELEGRAM.md) · [`docs/SLACK.md`](docs/SLACK.md)
 
@@ -36,4 +40,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`552ff96`** — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)
+**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`4762b31`** — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)
