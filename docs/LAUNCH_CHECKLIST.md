@@ -2,6 +2,8 @@
 
 **Goal:** GitDakky/agent-blackboard → **Awesome AI Coding** (`awesome-ai-coding` rename optional; stars preserved).
 
+**Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
+
 **Timer:** `github-1m-stars` · verify with:
 
 ```bash

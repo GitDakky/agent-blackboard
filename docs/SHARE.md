@@ -1,8 +1,8 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T17:20Z (timer `github-1m-stars`) — metrics/README sync; ready to paste after About fix.
+**Refreshed:** 2026-12-12T17:30Z (timer `github-1m-stars`) — distribution index; ready to paste after About fix.
 
-**Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
+**All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
 Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboard`).
 
