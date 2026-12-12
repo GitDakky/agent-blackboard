@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T19:00Z:** `main` @ **`6ab29c9`** (distro ship; base `3b4d453`) — **138** tools. Timer lever: **GitHub Discussions + Stack Overflow** (`docs/GITHUB_DISCUSSIONS.md`, `docs/STACKOVERFLOW.md`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` — **no** entry batch (18:40Z, 20m <1h) · **no** metrics refresh (19m since 18:41Z, <30m) · **no** TikTok/IG dup (18:50Z) · About PATCH still **403** on integration · `has_discussions: false` until owner enables.
+**Update — 2026-12-12T19:10Z:** `main` @ **`e32df52`** (metrics ship; base `500d2af`) — **138** tools. Timer lever: **`refresh-metrics.sh`** + README/`LEADERBOARD.md` regen (`2026-12-12T19:11:35Z`) + `SHARE` / `LAUNCH_CHECKLIST` — **no** entry batch (18:40Z, 30m <1h) · **no** GH Discussions/SO dup (19:00Z) · **98** tracked repos · About PATCH still **403** · `has_discussions: false`.
+
+**Prior — 2026-12-12T19:00Z:** `6ab29c9` — GitHub Discussions + Stack Overflow (`docs/GITHUB_DISCUSSIONS.md`, `docs/STACKOVERFLOW.md`).
 
 **Prior — 2026-12-12T18:50Z:** `7c43234` — TikTok + Instagram (`docs/TIKTOK.md`, `docs/INSTAGRAM.md`).
 
@@ -14,7 +16,7 @@
 
 ---
 
-**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **138** · **GitHub-star tracked:** 90 · **Metrics:** `2026-12-12T18:41:46Z`
+**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **138** · **GitHub-star tracked:** 98 · **Metrics:** `2026-12-12T19:11:35Z`
 
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
@@ -48,4 +50,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`4c223cc`** — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)
+**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`575d7e93`** — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)

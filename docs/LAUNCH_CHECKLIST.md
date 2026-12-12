@@ -4,7 +4,7 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-12T18:41:46Z` (timer @ 18:40Z) · **138** entries · **90** tracked repos.
+**Last metrics refresh:** `2026-12-12T19:11:35Z` (timer @ 19:10Z) · **138** entries · **98** tracked repos.
 
 **Timer:** `github-1m-stars` · verify with:
 
