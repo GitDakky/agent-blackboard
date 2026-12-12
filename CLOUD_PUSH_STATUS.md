@@ -2,9 +2,9 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`c67798c`** — **168** tools, **128** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`b2e2804`** — **168** tools, **128** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
-| **Stars** | **1** · **Forks** **0** · gap **999,999** · `main` **`c67798c`** |
+| **Stars** | **1** · **Forks** **0** · gap **999,999** · `main` **`b2e2804`** |
 | **GitHub About** | Still **Postgres blackboard** in API (`topics: []`, PATCH **403**) — owner paste per `docs/GITHUB_ABOUT.md` / rollup `docs/LAUNCH_BLOCKERS.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
@@ -13,7 +13,7 @@
 ## Timer `github-1m-stars` @ 2026-12-12T22:50Z
 
 - **Verified:** `main` @ **`c67798c`** — **168** tools, **128** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); last entry batch **22:40Z** (<1h; next **23:40Z**); last PH lever **22:30Z** (<1h); metrics `2026-12-12T22:43:32Z` (<30m; skip refresh).
-- **Action:** **[`docs/HACKER_NEWS.md`](awesome-ai-coding-ship/docs/HACKER_NEWS.md)** + **[`docs/REDDIT.md`](awesome-ai-coding-ship/docs/REDDIT.md)** pre-flight @ **168** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (<1h) · **no** metrics refresh (<30m) · **no** Product Hunt dup (<1h) · **no** STARS_HISTORY row (stars unchanged) → MCP `push_files` GitDakky · CG-Labs shell push parent **`1a8a527`**.
+- **Action:** **[`docs/HACKER_NEWS.md`](awesome-ai-coding-ship/docs/HACKER_NEWS.md)** + **[`docs/REDDIT.md`](awesome-ai-coding-ship/docs/REDDIT.md)** pre-flight @ **168** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (<1h) · **no** metrics refresh (<30m) · **no** Product Hunt dup (<1h) · **no** STARS_HISTORY row (stars unchanged) → MCP `push_files` GitDakky **`ac49008`** + **`5b58cd4`** + **`b2e2804`** · CG-Labs shell push parent **`1a8a527`**.
 
 ## Timer `github-1m-stars` @ 2026-12-12T22:40Z
 
