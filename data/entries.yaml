@@ -902,3 +902,61 @@ entries:
     github: microsoft/promptflow
     description: Microsoft DAG flows for eval + deployment of LLM apps — pairs with Azure and VS Code agent tooling.
     added: 2026-12-12
+
+  # --- Batch @ 2026-12-12T16:40Z (timer github-1m-stars) ---
+  - id: dify
+    name: Dify
+    category: agent_frameworks
+    link: https://github.com/langgenius/dify
+    github: langgenius/dify
+    description: Visual LLM app builder — agents, RAG, and workflow orchestration with self-host option.
+    added: 2026-12-12
+  - id: langfuse
+    name: Langfuse
+    category: agent_frameworks
+    link: https://github.com/langfuse/langfuse
+    github: langfuse/langfuse
+    description: Open-source LLM observability — traces, evals, and cost telemetry for coding agents in prod.
+    added: 2026-12-12
+  - id: baml
+    name: BAML
+    category: agent_frameworks
+    link: https://github.com/BoundaryML/baml
+    github: BoundaryML/baml
+    description: BoundaryML language for typed LLM functions — safer structured outputs in agent pipelines.
+    added: 2026-12-12
+  - id: chainlit
+    name: Chainlit
+    category: agent_frameworks
+    link: https://github.com/Chainlit/chainlit
+    github: Chainlit/chainlit
+    description: Python UI kit for chatting with agents — rapid internal codegen assistant prototypes.
+    added: 2026-12-12
+  - id: kilo-code
+    name: Kilo Code
+    category: oss_coding_agents
+    link: https://github.com/Kilo-Org/kilocode
+    github: Kilo-Org/kilocode
+    description: VS Code autonomous agent (Cline lineage) with orchestration modes and MCP tool use.
+    added: 2026-12-12
+  - id: taskweaver
+    name: TaskWeaver
+    category: oss_coding_agents
+    link: https://github.com/microsoft/TaskWeaver
+    github: microsoft/TaskWeaver
+    description: Microsoft code-first agent for data analysis and repo automation via composable plugins.
+    added: 2026-12-12
+  - id: chroma
+    name: Chroma
+    category: memory_context
+    link: https://github.com/chroma-core/chroma
+    github: chroma-core/chroma
+    description: Embedding database for RAG — chunk code/docs into agent-retrievable context stores.
+    added: 2026-12-12
+  - id: zep
+    name: Zep
+    category: memory_context
+    link: https://github.com/getzep/zep
+    github: getzep/zep
+    description: Long-term memory service for chat agents — session facts and graph retrieval for IDEs.
+    added: 2026-12-12
