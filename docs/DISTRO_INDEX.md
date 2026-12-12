@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T20:20Z · Timer `github-1m-stars` (podcast outreach)
+**Updated:** 2026-12-12T20:30Z · Timer `github-1m-stars` (Cursor Directory listing)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -55,6 +55,7 @@ Polished as a set @ **19:50Z** — all four cite **146** tools on `main`; open a
 | Indie Hackers | [`INDIEHACKERS.md`](INDIEHACKERS.md) | Builder story post; **≥24h** after Lobsters if same URL |
 | Quora | [`QUORA.md`](QUORA.md) | Contextual answers only; **≥48h** vs blog trilogy duplicate hook |
 | Podcast guest pitches | [`PODCAST_OUTREACH.md`](PODCAST_OUTREACH.md) | **After** About fix; **≥1 week** vs duplicate Show HN story |
+| Cursor Directory / showcase | [`CURSOR_DIRECTORY.md`](CURSOR_DIRECTORY.md) | **After** About fix; **≥24h** vs duplicate HN/X hook |
 
 ## Ops & metrics (Phase 3)
 
