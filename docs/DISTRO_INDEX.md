@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T18:30Z · Timer `github-1m-stars`
+**Updated:** 2026-12-12T18:50Z · Timer `github-1m-stars`
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -43,6 +43,8 @@ Do **not** open awesome-list PRs or Show HN until About matches the README pitch
 | Slack | [`SLACK.md`](SLACK.md) | One channel per workspace; threads for Q&A |
 | Mastodon | [`MASTODON.md`](MASTODON.md) | One instance; **≥24h** after Bluesky duplicate |
 | Threads | [`THREADS.md`](THREADS.md) | One post + optional reply; after About fix |
+| TikTok | [`TIKTOK.md`](TIKTOK.md) | Short video; **≥24h** after Instagram Reels duplicate |
+| Instagram | [`INSTAGRAM.md`](INSTAGRAM.md) | Carousel or Reels; link in bio; after About fix |
 
 ## Ops & metrics (Phase 3)
 

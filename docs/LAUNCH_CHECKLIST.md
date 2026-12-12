@@ -4,7 +4,7 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-12T18:21:14Z` (timer @ 18:20Z) · **130** entries · **90** tracked repos.
+**Last metrics refresh:** `2026-12-12T18:41:46Z` (timer @ 18:40Z) · **138** entries · **90** tracked repos.
 
 **Timer:** `github-1m-stars` · verify with:
 
@@ -43,6 +43,8 @@ Distribution beats catalog length. Do these **in order**.
 - [ ] **Slack** — [`SLACK.md`](SLACK.md) (one channel per workspace; use threads).
 - [ ] **Mastodon** — [`MASTODON.md`](MASTODON.md) (one instance; **≥24h** after Bluesky duplicate).
 - [ ] **Threads** — [`THREADS.md`](THREADS.md) (single post; **after** About fix).
+- [ ] **TikTok** — [`TIKTOK.md`](TIKTOK.md) (one short video; **≥24h** after IG Reels dup).
+- [ ] **Instagram** — [`INSTAGRAM.md`](INSTAGRAM.md) (carousel or Reels; link in bio).
 - [ ] **Issue #12** — paste [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md); reply **shipped** in Cursor automation thread.
 
 ## Phase 3 — Maintain
