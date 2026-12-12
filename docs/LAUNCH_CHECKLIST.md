@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-12T22:43:32Z` (timer @ 22:40Z) · **168** entries · **128** tracked repos.
+**Last metrics refresh:** `2026-12-12T23:21:53Z` (timer @ 23:20Z) · **168** entries · **128** tracked repos.
 
-**Last lever (@ 23:10Z):** [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) @ **168** tools (**128** tracked, metrics `2026-12-12T22:43:32Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (22:40Z, <1h; next **23:40Z**) · **no** metrics refresh (<27m since 22:43) · **no** BetaList dup (23:00Z, <1h) · **no** HN/Reddit dup (22:50Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 23:20Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) regen (`2026-12-12T23:21:53Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (22:40Z, <1h; next **23:40Z**) · **no** DevCommunity dup (23:10Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 23:10Z):** [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) @ **168** tools (**128** tracked, metrics `2026-12-12T22:43:32Z`) — **no** entry batch · **no** metrics refresh (<27m since 22:43) · **no** BetaList dup (23:00Z, <1h).
 
 **Prior (@ 23:00Z):** [`BETA_LIST.md`](BETA_LIST.md) + community polish [`CONTRIBUTING.md`](../CONTRIBUTING.md) @ **168** tools — **no** entry batch · **no** metrics refresh · **no** HN/Reddit dup · **no** awesome PR dup.
 
