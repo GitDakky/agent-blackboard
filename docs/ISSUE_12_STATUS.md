@@ -1,6 +1,6 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T17:40Z:** `main` @ shipping — **130** tools. Timer lever: **entry batch** (+8) + `refresh-metrics.sh` + README/LEADERBOARD regen (`2026-12-12T17:41:21Z`) + `ISSUE_12_STATUS` / `LAUNCH_CHECKLIST` — **no** DISTRO_INDEX dup (17:30Z) · **no** metrics-only alone (<30m would apply, batch includes refresh) · About PATCH still **403** on integration.
+**Update — 2026-12-12T17:50Z:** `main` @ shipping — **130** tools. Timer lever: **Discord + YouTube Community** paste docs (`docs/DISCORD.md`, `docs/YOUTUBE_COMMUNITY.md`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (17:40Z, <1h) · **no** metrics refresh (17:41Z, <30m) · About PATCH still **403** on integration.
 
 ---
 
@@ -9,6 +9,8 @@
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
 **Last entry batch (17:40Z):** Trae, RAGFlow, LanceDB, Devika, Helicone, Stagehand, Graphiti, Codegen.
+
+**Prior distro (17:50Z):** [`docs/DISCORD.md`](docs/DISCORD.md) · [`docs/YOUTUBE_COMMUNITY.md`](docs/YOUTUBE_COMMUNITY.md)
 
 **Prior (16:40Z):** Dify, Langfuse, BAML, Chainlit, Kilo Code, TaskWeaver, Chroma, Zep.
 

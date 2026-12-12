@@ -35,6 +35,8 @@ Distribution beats catalog length. Do these **in order**.
 - [ ] **Bluesky** — [`BSKY.md`](BSKY.md) (**≥24h** after identical copy elsewhere).
 - [ ] **X (Twitter)** — [`X_TWITTER.md`](X_TWITTER.md) (single post or short thread; **after** About fix).
 - [ ] **Newsletter / Substack** — [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) (free issue; not same hour as Show HN).
+- [ ] **Discord** — [`DISCORD.md`](DISCORD.md) (one server/channel; no brigading).
+- [ ] **YouTube Community** — [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) (image post + caption; channel eligibility required).
 - [ ] **Issue #12** — paste [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md); reply **shipped** in Cursor automation thread.
 
 ## Phase 3 — Maintain
