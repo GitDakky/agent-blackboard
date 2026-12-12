@@ -4,7 +4,7 @@
 |------|--------|
 | **GitDakky `main`** | **Temporal list** @ shipping — **138** tools, **98** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
-| **Stars** | **1** · **Forks** **0** · gap **999,999** · `main` **`8526b0c`** |
+| **Stars** | **1** · **Forks** **0** · gap **999,999** · `main` **`84751a7`** |
 | **GitHub About** | Still **Postgres blackboard** in API (PATCH **403**) — owner paste per `docs/GITHUB_ABOUT.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
@@ -13,7 +13,7 @@
 ## Timer `github-1m-stars` @ 2026-12-12T19:20Z
 
 - **Verified:** `main` @ `fb9207d` — **138** tools, **98** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`, `has_discussions: false`); metrics `2026-12-12T19:11:35Z` (~9m, <30m).
-- **Action:** **Medium + Hashnode + Dev.to polish** — `docs/MEDIUM.md`, `docs/HASHNODE.md`, `docs/DEVTO.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (18:40Z, 40m <1h) · **no** metrics refresh (<30m) · **no** GH Discussions/SO dup (19:00Z) → MCP `push_files` GitDakky **`8526b0c`** · CG-Labs parent **`9db7220`** → sync.
+- **Action:** **Medium + Hashnode + Dev.to polish** — `docs/MEDIUM.md`, `docs/HASHNODE.md`, `docs/DEVTO.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (18:40Z, 40m <1h) · **no** metrics refresh (<30m) · **no** GH Discussions/SO dup (19:00Z) → MCP `push_files` GitDakky **`8526b0c`** + **`84751a7`** · CG-Labs parent **`9db7220`** → sync.
 
 ## Timer `github-1m-stars` @ 2026-12-12T19:10Z
 
