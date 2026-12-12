@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T18:50Z:** `main` @ **`7c43234`** (distro ship; base `c6b36a6`) — **138** tools. Timer lever: **TikTok + Instagram** (`docs/TIKTOK.md`, `docs/INSTAGRAM.md`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` — **no** entry batch (18:40Z, <1h) · **no** metrics refresh (<30m since 18:41Z) · **no** Mastodon/Threads dup (18:30Z) · About PATCH still **403** on integration.
+**Update — 2026-12-12T19:00Z:** `main` @ **`6ab29c9`** (distro ship; base `3b4d453`) — **138** tools. Timer lever: **GitHub Discussions + Stack Overflow** (`docs/GITHUB_DISCUSSIONS.md`, `docs/STACKOVERFLOW.md`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` — **no** entry batch (18:40Z, 20m <1h) · **no** metrics refresh (19m since 18:41Z, <30m) · **no** TikTok/IG dup (18:50Z) · About PATCH still **403** on integration · `has_discussions: false` until owner enables.
+
+**Prior — 2026-12-12T18:50Z:** `7c43234` — TikTok + Instagram (`docs/TIKTOK.md`, `docs/INSTAGRAM.md`).
 
 **Prior — 2026-12-12T18:40Z:** `0f12134` — entry batch (+8) + metrics regen (`2026-12-12T18:41:46Z`).
 
@@ -19,6 +21,8 @@
 **Last entry batch (18:40Z):** Promptfoo, Arize Phoenix, Opik, Daytona, Steel Browser, Pydantic Logfire, Marvin, Ultravox.
 
 **Prior entry batch (17:40Z):** Trae, RAGFlow, LanceDB, Devika, Helicone, Stagehand, Graphiti, Codegen.
+
+**Prior distro (19:00Z):** [`docs/GITHUB_DISCUSSIONS.md`](docs/GITHUB_DISCUSSIONS.md) · [`docs/STACKOVERFLOW.md`](docs/STACKOVERFLOW.md)
 
 **Prior distro (18:50Z):** [`docs/TIKTOK.md`](docs/TIKTOK.md) · [`docs/INSTAGRAM.md`](docs/INSTAGRAM.md)
 
@@ -44,4 +48,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`fe5ae08`** — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)
+**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`4c223cc`** — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)
