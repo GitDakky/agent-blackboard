@@ -960,3 +960,63 @@ entries:
     github: getzep/zep
     description: Long-term memory service for chat agents — session facts and graph retrieval for IDEs.
     added: 2026-12-12
+
+  # --- Batch @ 2026-12-12T17:40Z (timer github-1m-stars) ---
+  - id: trae
+    name: Trae
+    category: commercial_coding
+    link: https://www.trae.ai
+    github: null
+    commercial: true
+    description: ByteDance AI IDE — agentic builder mode with repo context and multi-file edits.
+    added: 2026-12-12
+  - id: ragflow
+    name: RAGFlow
+    category: agent_frameworks
+    link: https://github.com/infiniflow/ragflow
+    github: infiniflow/ragflow
+    description: Deep-document RAG engine — chunk repos and docs for codegen assistants and agent tools.
+    added: 2026-12-12
+  - id: lancedb
+    name: LanceDB
+    category: memory_context
+    link: https://github.com/lancedb/lancedb
+    github: lancedb/lancedb
+    description: Embedded multimodal vector DB — local code/doc retrieval without a separate server.
+    added: 2026-12-12
+  - id: devika
+    name: Devika
+    category: oss_coding_agents
+    link: https://github.com/stitionai/devika
+    github: stitionai/devika
+    description: OSS autonomous software engineer — planning, search, and multi-step implementation loops.
+    added: 2026-12-12
+  - id: helicone
+    name: Helicone
+    category: agent_frameworks
+    link: https://github.com/Helicone/helicone
+    github: Helicone/helicone
+    description: LLM gateway + observability — trace agent tool calls, cost, and latency in production.
+    added: 2026-12-12
+  - id: stagehand
+    name: Stagehand
+    category: testing_review
+    link: https://github.com/browserbase/stagehand
+    github: browserbase/stagehand
+    description: Playwright-style browser automation library designed for AI agents doing UI verification.
+    added: 2026-12-12
+  - id: graphiti
+    name: Graphiti
+    category: memory_context
+    link: https://github.com/getzep/graphiti
+    github: getzep/graphiti
+    description: Temporal knowledge graph for agents — evolving facts from chats and repo events.
+    added: 2026-12-12
+  - id: codegen
+    name: Codegen
+    category: commercial_coding
+    link: https://codegen.com
+    github: codegen-sh/codegen
+    commercial: true
+    description: Team coding agents in Slack/IDE — repo-wide refactors and PRs with enterprise guardrails.
+    added: 2026-12-12
