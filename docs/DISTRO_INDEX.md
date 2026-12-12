@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T21:40Z · Timer `github-1m-stars` (+8 entry batch @ **161**)
+**Updated:** 2026-12-12T21:50Z · Timer `github-1m-stars` (SEO metadata + README rename badges)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -11,6 +11,7 @@ One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **
 | Step | Doc | Notes |
 |------|-----|--------|
 | About + topics | [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) | Integration PATCH **403**; owner paste |
+| SEO copy (titles, topics, badges) | [`SEO_METADATA.md`](SEO_METADATA.md) | Align search/social with README; post-rename badge slug |
 | Enable Discussions | [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md) | API `has_discussions: false` · ~60s UI |
 | Optional rename | [`RENAME_AND_SHIP.md`](../RENAME_AND_SHIP.md) | `agent-blackboard` → `awesome-ai-coding` (stars preserved) |
 | Progress thread | [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md) | Paste on [#12](https://github.com/GitDakky/agent-blackboard/issues/12) after each ship |

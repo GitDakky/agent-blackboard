@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T21:40Z (timer `github-1m-stars`) — +8 entry batch (Vanna, FalkorDB, Ragas, Supabase MCP, Honcho, Julep, Agency Swarm, Neo4j MCP); **161** tools; metrics fresh `2026-12-12T21:42:21Z`; ready after About fix.
+**Refreshed:** 2026-12-12T21:50Z (timer `github-1m-stars`) — [`SEO_METADATA.md`](SEO_METADATA.md) + README rename badges; **161** tools; metrics `2026-12-12T21:42:21Z`; ready after About fix.
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
