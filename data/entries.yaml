@@ -271,6 +271,46 @@ entries:
     commercial: true
     description: Foundation-model lab building coding agents for enterprises.
     added: 2026-12-12
+  - id: v0
+    name: v0 (Vercel)
+    category: commercial_coding
+    link: https://v0.dev
+    github: null
+    commercial: true
+    description: Generative UI and full-stack app builder from prompts — React/Tailwind export.
+    added: 2026-12-12
+  - id: bolt-new
+    name: Bolt.new
+    category: commercial_coding
+    link: https://bolt.new
+    github: null
+    commercial: true
+    description: StackBlitz in-browser agent — scaffold, edit, and deploy web apps in one tab.
+    added: 2026-12-12
+  - id: lovable
+    name: Lovable
+    category: commercial_coding
+    link: https://lovable.dev
+    github: null
+    commercial: true
+    description: Prompt-to-product builder with GitHub sync and Supabase integration.
+    added: 2026-12-12
+  - id: augment-code
+    name: Augment Code
+    category: commercial_coding
+    link: https://www.augmentcode.com
+    github: null
+    commercial: true
+    description: Context-rich agent for large enterprise codebases — VS Code and JetBrains.
+    added: 2026-12-12
+  - id: blackbox-ai
+    name: BLACKBOX AI
+    category: commercial_coding
+    link: https://www.blackbox.ai
+    github: null
+    commercial: true
+    description: Multi-model coding chat with IDE plugins and fast code search.
+    added: 2026-12-12
 
   # --- OSS coding agents ---
   - id: openhands
@@ -566,6 +606,21 @@ entries:
     github: microsoft/vscode
     description: Default hub for Cline, Roo, Copilot, Continue, and MCP.
     added: 2026-12-12
+  - id: supermaven
+    name: Supermaven
+    category: editors_ides
+    link: https://supermaven.com
+    github: null
+    commercial: true
+    description: Ultra-fast inline completion across popular editors.
+    added: 2026-12-12
+  - id: gemini-cli
+    name: Gemini CLI
+    category: editors_ides
+    link: https://github.com/google-gemini/gemini-cli
+    github: google-gemini/gemini-cli
+    description: Google terminal agent for repo edits, search, and scripting from the shell.
+    added: 2026-12-12
 
   # --- MCP ---
   - id: mcp-postgres
@@ -637,6 +692,20 @@ entries:
     link: https://github.com/GitDakky/agent-blackboard
     github: GitDakky/agent-blackboard
     description: Postgres workspace_* SQL protocol for multi-agent tasks + provenance (Docker + MCP).
+    added: 2026-12-12
+  - id: ollama
+    name: Ollama
+    category: self_host
+    link: https://github.com/ollama/ollama
+    github: ollama/ollama
+    description: Run open-weight models locally — backbone for Continue, Open WebUI, and private agents.
+    added: 2026-12-12
+  - id: e2b
+    name: E2B
+    category: self_host
+    link: https://github.com/e2b-dev/e2b
+    github: e2b-dev/e2b
+    description: Sandbox APIs for code-interpreter and agent environments in the cloud.
     added: 2026-12-12
 
   # --- Memory ---
