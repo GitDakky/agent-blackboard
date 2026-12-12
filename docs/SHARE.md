@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T15:50Z (timer `github-1m-stars`) — ready to paste after About fix.
+**Refreshed:** 2026-12-12T16:20Z (timer `github-1m-stars`) — ready to paste after About fix.
 
 **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)
 
@@ -40,6 +40,7 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 |--------|-----|
 | awesome-mcp-servers | [`AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md) |
 | awesome-cursorrules | [`AWESOME_CURSORRULES_PR.md`](AWESOME_CURSORRULES_PR.md) |
+| awesome-ai-agents | [`AWESOME_AGENTIC_PR.md`](AWESOME_AGENTIC_PR.md) |
 | sindresorhus/awesome (later) | [`AWESOME_README_PR.md`](AWESOME_README_PR.md) |
 
 ## Track progress

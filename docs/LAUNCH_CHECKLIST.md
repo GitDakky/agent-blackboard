@@ -20,6 +20,7 @@ Distribution beats catalog length. Do these **in order**.
 
 - [ ] **awesome-mcp** — [`AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md) → punkpeye/awesome-mcp-servers; comment URL on [#4](https://github.com/GitDakky/agent-blackboard/issues/4).
 - [ ] **awesome-cursorrules** — [`AWESOME_CURSORRULES_PR.md`](AWESOME_CURSORRULES_PR.md) → PatrickJS/awesome-cursorrules (high-traffic rules audience).
+- [ ] **awesome-ai-agents** — [`AWESOME_AGENTIC_PR.md`](AWESOME_AGENTIC_PR.md) → e2b-dev/awesome-ai-agents (agentic audience).
 - [ ] **Awesome README** (later, 100+ stars helps) — [`AWESOME_README_PR.md`](AWESOME_README_PR.md) → sindresorhus/awesome.
 
 ## Phase 2 — Show HN + social
