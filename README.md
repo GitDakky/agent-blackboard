@@ -24,6 +24,10 @@
 
 ---
 
+<p align="center">
+  <a href="https://github.com/GitDakky/agent-blackboard"><img src="https://img.shields.io/github/stars/GitDakky/agent-blackboard?style=for-the-badge&logo=github&label=Stars" alt="Stars" /></a>
+</p>
+
 Your agents forget. Chat context rots. Vector DBs hide provenance. **Agent Blackboard** is a small Postgres schema + SQL protocol so multiple agents (or sessions) can share:
 
 - **Runs & tasks** with leases and dependencies (`SKIP LOCKED` workers)

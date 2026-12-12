@@ -2,3 +2,5 @@
 *.swp
 .env
 .env.*
+.push_payload.json
+.push_args.json
