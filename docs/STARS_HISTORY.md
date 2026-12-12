@@ -17,6 +17,7 @@ Append a row after each `github-1m-stars` timer ship (or when stars move without
 |-----|------:|----:|------------|----------------|
 | 2026-12-12T13:21Z | 0 | 1,000,000 | — | Repo created (Awesome AI Coding pivot live on `main`) |
 | 2026-12-12T15:00Z | 1 | 999,999 | — | First star; About still Postgres blackboard in API |
+| 2026-12-12T19:30Z | 1 | 999,999 | `7281956` | STARS_HISTORY + Lobsters / Indie Hackers distro |
 | 2026-12-12T19:20Z | 1 | 999,999 | `a77b0a9` | Medium + Hashnode + Dev.to polish (`8526b0c` chain) |
 | 2026-12-12T19:10Z | 1 | 999,999 | `1954710` | Metrics regen `2026-12-12T19:11:35Z` |
 | 2026-12-12T18:40Z | 1 | 999,999 | `0f12134` | +8 entry batch; metrics `18:41:46Z` |
