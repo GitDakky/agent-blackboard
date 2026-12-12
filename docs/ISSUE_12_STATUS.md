@@ -1,10 +1,12 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T18:10Z:** `main` @ **`116e055`** — **130** tools. Timer lever: **Telegram + Slack** (`docs/TELEGRAM.md`, `docs/SLACK.md`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (17:40Z, ~30m <1h) · **no** metrics refresh (17:41Z, ~29m <30m) · **no** awesome-mcp dup (18:00Z) · About PATCH still **403** on integration.
+**Update — 2026-12-12T18:20Z:** `main` @ **`2e2b06b`** — **130** tools. Timer lever: **`refresh-metrics.sh`** + README/`LEADERBOARD.md` regen (`2026-12-12T18:21:14Z`) + `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (17:40Z, ~40m <1h) · **no** Telegram/Slack dup (18:10Z) · About PATCH still **403** on integration.
+
+**Prior — 2026-12-12T18:10Z:** `116e055` — Telegram + Slack (`docs/TELEGRAM.md`, `docs/SLACK.md`).
 
 ---
 
-**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **130** · **GitHub-star tracked:** 90 · **Metrics:** `2026-12-12T17:41:21Z`
+**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **130** · **GitHub-star tracked:** 90 · **Metrics:** `2026-12-12T18:21:14Z`
 
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
