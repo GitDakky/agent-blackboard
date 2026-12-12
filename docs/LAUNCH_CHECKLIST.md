@@ -6,7 +6,11 @@
 
 **Last metrics refresh:** `2026-12-12T23:21:53Z` (timer @ 23:20Z) · **168** entries · **128** tracked repos.
 
-**Last lever (@ 23:20Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) regen (`2026-12-12T23:21:53Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (22:40Z, <1h; next **23:40Z**) · **no** DevCommunity dup (23:10Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+**Next entry batch (≥23:40Z, +6 queued):** Notion MCP, Linear MCP, Stripe agent toolkit, Cloudflare MCP, Docker MCP, SQLite MCP (`entries.yaml` — run `refresh-metrics.sh` after land).
+
+**Last lever (@ 23:30Z):** [`DISCORD.md`](DISCORD.md) + [`SLACK.md`](SLACK.md) @ **168** tools (**128** tracked, metrics `2026-12-12T23:21:53Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (22:40Z, <1h; ship queue @ **23:40Z**) · **no** metrics refresh (<28m) · **no** DevCommunity dup (23:10Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 23:20Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) regen (`2026-12-12T23:21:53Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch · **no** DevCommunity dup · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 23:10Z):** [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) @ **168** tools (**128** tracked, metrics `2026-12-12T22:43:32Z`) — **no** entry batch · **no** metrics refresh (<27m since 22:43) · **no** BetaList dup (23:00Z, <1h).
 

@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T23:20Z · Timer `github-1m-stars` (metrics refresh + README/LEADERBOARD @ **168** tools, `2026-12-12T23:21:53Z`)
+**Updated:** 2026-12-12T23:30Z · Timer `github-1m-stars` (Discord + Slack playbooks @ **168** tools, metrics `2026-12-12T23:21:53Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -46,10 +46,10 @@ Polished as a set @ **19:50Z**; count synced @ **22:40Z** — all four cite **16
 | Bluesky | [`BSKY.md`](BSKY.md) | ≥24h after duplicate copy elsewhere |
 | X (Twitter) | [`X_TWITTER.md`](X_TWITTER.md) | **After** About fix |
 | Newsletter / Substack | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) | Not same hour as Show HN |
-| Discord | [`DISCORD.md`](DISCORD.md) | One channel per server; read self-promo rules |
+| Discord | [`DISCORD.md`](DISCORD.md) | **168**-tool copy (refreshed 23:30Z); one channel per server; **≥24h** vs Dev.to community |
 | YouTube Community | [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) | After About fix; image + caption |
 | Telegram | [`TELEGRAM.md`](TELEGRAM.md) | One group/channel; read self-promo rules |
-| Slack | [`SLACK.md`](SLACK.md) | One channel per workspace; threads for Q&A |
+| Slack | [`SLACK.md`](SLACK.md) | **168**-tool copy (refreshed 23:30Z); one channel per workspace; threads for Q&A |
 | Mastodon | [`MASTODON.md`](MASTODON.md) | One instance; **≥24h** after Bluesky duplicate |
 | Threads | [`THREADS.md`](THREADS.md) | One post + optional reply; after About fix |
 | TikTok | [`TIKTOK.md`](TIKTOK.md) | Short video; **≥24h** after Instagram Reels duplicate |
