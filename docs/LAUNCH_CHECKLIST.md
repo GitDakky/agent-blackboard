@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-12T21:42:21Z` (timer @ 21:40Z) · **161** entries · **121** tracked repos.
 
-**Last lever (@ 21:50Z):** [`SEO_METADATA.md`](SEO_METADATA.md) + README post-rename badge row + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (21:40Z, <1h) · **no** metrics refresh (<30m since 21:42) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 22:00Z):** [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) (About + rename + first awesome PRs rollup @ **161** tools) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (21:40Z, <1h; next **22:40Z**) · **no** metrics refresh (<30m since 21:42) · **no** SEO dup (21:50Z, <30m) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 21:50Z):** [`SEO_METADATA.md`](SEO_METADATA.md) + README post-rename badge row + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (21:40Z, <1h) · **no** metrics refresh (<30m since 21:42) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 21:40Z):** +8 entry batch (Vanna, FalkorDB, Ragas, Supabase MCP, Honcho, Julep, Agency Swarm, Neo4j MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR count sync @ **161** + `SHARE` / `ISSUE_12_STATUS` — **no** Smithery dup (21:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
 
@@ -41,6 +43,8 @@ gh api repos/GitDakky/agent-blackboard --jq '{stars:.stargazers_count,descriptio
 Distribution beats catalog length. Do these **in order**.
 
 ## Phase 0 — Blockers (~5 min, owner UI)
+
+**Rollup:** [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) — About → rename → first four awesome PRs → HN order.
 
 - [ ] **About + topics** — paste [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) (API must **not** say Postgres blackboard).
 - [ ] **Social preview** (optional) — dark gradient + “Awesome AI Coding” per `GITHUB_ABOUT.md`.

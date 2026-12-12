@@ -1,15 +1,16 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T21:50Z · Timer `github-1m-stars` (SEO metadata + README rename badges)
+**Updated:** 2026-12-12T22:00Z · Timer `github-1m-stars` (launch blockers rollup)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
-**Start here:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) (ordered phases) · **HN one-liners:** [`SHARE.md`](SHARE.md)
+**Start here:** [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) (About → rename → first PRs) · [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **HN one-liners:** [`SHARE.md`](SHARE.md)
 
 ## Blocker (owner UI, ~30s)
 
 | Step | Doc | Notes |
 |------|-----|--------|
+| **All blockers (rollup)** | [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) | About → rename → awesome PR order → HN |
 | About + topics | [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) | Integration PATCH **403**; owner paste |
 | SEO copy (titles, topics, badges) | [`SEO_METADATA.md`](SEO_METADATA.md) | Align search/social with README; post-rename badge slug |
 | Enable Discussions | [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md) | API `has_discussions: false` · ~60s UI |

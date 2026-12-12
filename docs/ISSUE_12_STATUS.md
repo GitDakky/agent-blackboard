@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T21:50Z:** `main` @ **`a51aa0e`** (prior chain **`ff54699`**) — **161** tools. Timer lever: **[`SEO_METADATA.md`](docs/SEO_METADATA.md)** (discovery copy + post-rename badge URLs) + README rename badge row + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (21:40Z, <1h) · **no** metrics refresh (<30m since 21:42) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.*, `topics: []`, `has_discussions: false`.
+**Update — 2026-12-12T22:00Z:** `main` @ **`aa72ff3`** (pre-ship) — **161** tools. Timer lever: **[`LAUNCH_BLOCKERS.md`](docs/LAUNCH_BLOCKERS.md)** (About + rename + first awesome PRs @ **161**) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (21:40Z, <1h; next **22:40Z**) · **no** metrics refresh (<30m since 21:42) · **no** SEO dup (21:50Z, <30m) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.*, `topics: []`, `has_discussions: false`.
+
+**Prior — 2026-12-12T21:50Z:** **`aa72ff3`** (chain **`7472f66`** / **`959e832`**) — **161** tools. Timer lever: **[`SEO_METADATA.md`](docs/SEO_METADATA.md)** (discovery copy + post-rename badge URLs) + README rename badge row — **no** entry batch · stars **1**.
 
 **Prior — 2026-12-12T21:40Z:** **`ff54699`** — **161** tools. Timer lever: **+8 entry batch** (Vanna, FalkorDB, Ragas, Supabase MCP, Honcho, Julep, Agency Swarm, Neo4j MCP) + `refresh-metrics.sh` + README/`LEADERBOARD` (`2026-12-12T21:42:21Z`) + awesome PR count sync @ **161** — **no** Smithery dup (21:30Z, <1h) · stars **1**.
 
@@ -100,4 +102,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`5c06b9c`** → sync @ 21:50Z ship
+**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`7502d1b`** → sync @ 22:00Z ship
