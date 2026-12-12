@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T17:10Z (timer `github-1m-stars`) — ready to paste after About fix.
+**Refreshed:** 2026-12-12T17:20Z (timer `github-1m-stars`) — metrics/README sync; ready to paste after About fix.
 
 **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 

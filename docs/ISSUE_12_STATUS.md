@@ -1,10 +1,10 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T17:10Z:** `main` @ `100cf51` — **122** tools. Timer lever: **X (Twitter) + Newsletter/Substack** launch paste docs — **no** entry batch (dedupe 16:40Z, <1h until ~17:40) · **no** metrics-only (~29m since `16:41:26Z`, need >30m) · **no** LinkedIn/BSKY (dedupe 17:00Z) · About PATCH still **403** on integration.
+**Update — 2026-12-12T17:20Z:** `main` @ shipping from `e3e483a` — **122** tools. Timer lever: **`refresh-metrics.sh`** + README/LEADERBOARD regen (`2026-12-12T17:21:27Z`) — **no** entry batch (dedupe 16:40Z, ~40m <1h) · **no** X/Newsletter (dedupe 17:10Z) · **no** LinkedIn/BSKY (dedupe 17:00Z) · About PATCH still **403** on integration.
 
 ---
 
-**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **122** · **GitHub-star tracked:** 83 · **Metrics:** `2026-12-12T16:41:26Z`
+**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **122** · **GitHub-star tracked:** 83 · **Metrics:** `2026-12-12T17:21:27Z`
 
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
