@@ -1,0 +1,40 @@
+# Launch checklist — 1M stars path
+
+**Goal:** GitDakky/agent-blackboard → **Awesome AI Coding** (`awesome-ai-coding` rename optional; stars preserved).
+
+**Timer:** `github-1m-stars` · verify with:
+
+```bash
+gh api repos/GitDakky/agent-blackboard --jq '{stars:.stargazers_count,description:.description,topics:.topics}'
+```
+
+Distribution beats catalog length. Do these **in order**.
+
+## Phase 0 — Blockers (~5 min, owner UI)
+
+- [ ] **About + topics** — paste [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) (API must **not** say Postgres blackboard).
+- [ ] **Social preview** (optional) — dark gradient + “Awesome AI Coding” per `GITHUB_ABOUT.md`.
+- [ ] **Rename** (optional) — Settings → `awesome-ai-coding` per [`RENAME_AND_SHIP.md`](../RENAME_AND_SHIP.md).
+
+## Phase 1 — Paste-ready PRs (no code change)
+
+- [ ] **awesome-mcp** — [`AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md) → punkpeye/awesome-mcp-servers; comment URL on [#4](https://github.com/GitDakky/agent-blackboard/issues/4).
+- [ ] **awesome-cursorrules** — [`AWESOME_CURSORRULES_PR.md`](AWESOME_CURSORRULES_PR.md) → PatrickJS/awesome-cursorrules (high-traffic rules audience).
+- [ ] **Awesome README** (later, 100+ stars helps) — [`AWESOME_README_PR.md`](AWESOME_README_PR.md) → sindresorhus/awesome.
+
+## Phase 2 — Show HN + social
+
+- [ ] **HN** — copy from [`SHARE.md`](SHARE.md) (Tue–Thu AM US ET; **after** About fix).
+- [ ] **Issue #12** — paste [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md); reply **shipped** in Cursor automation thread.
+
+## Phase 3 — Maintain
+
+- [ ] **Entries** — `data/entries.yaml` + `./scripts/refresh-metrics.sh` (batch 6–8 tools, **≥1h apart** from prior timer batch).
+- [ ] **Daily cron** — `.github/workflows/daily-metrics.yml` (06:15 UTC).
+- [ ] **Progress** — `./scripts/star-gap.sh` · paste updates on [#12](https://github.com/GitDakky/agent-blackboard/issues/12).
+
+## Do not
+
+- Open awesome-list PRs while About still says *Postgres blackboard*.
+- Duplicate the same 8-tool batch in back-to-back timers.
+- Ask for stars in HN title or brigade votes.

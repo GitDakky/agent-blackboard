@@ -1,0 +1,34 @@
+# PR draft — sindresorhus/awesome
+
+**When:** Prefer **after** traction (roughly **100+ stars**) and **About + rename** aligned — maintainers reject thin lists.
+
+**Prep:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) phases 0–2 first.
+
+## Proposal (new list category)
+
+Open [sindresorhus/awesome](https://github.com/sindresorhus/awesome) and add under the appropriate section (often **Platforms** or propose **Artificial Intelligence** sub-bullet):
+
+```markdown
+- [Awesome AI Coding](https://github.com/GitDakky/awesome-ai-coding) - Curated, daily-refreshed AI coding tools — assistants, agents, MCP, memory, and rules (CC0).
+```
+
+Until rename, URL may be `agent-blackboard` (same repo, same stars).
+
+## PR title
+
+`Add Awesome AI Coding list`
+
+## PR body
+
+```markdown
+**https://github.com/GitDakky/agent-blackboard**
+
+CC0 awesome list focused on AI-assisted software development: editors, official MCPs, agent frameworks, rules/memory patterns, and code-review automation. README regenerated from `data/entries.yaml` with daily GitHub star metrics.
+
+I have read the awesome list requirements and guidelines.
+```
+
+## If rejected
+
+- Strengthen via awesome-mcp + awesome-cursorrules cross-links (already drafted).
+- Retry after HN spike and sustained star growth.

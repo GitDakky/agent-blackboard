@@ -1,6 +1,8 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T15:00Z (timer `github-1m-stars`) — ready to paste after About fix.
+**Refreshed:** 2026-12-12T15:50Z (timer `github-1m-stars`) — ready to paste after About fix.
+
+**Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)
 
 Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboard`).
 
@@ -34,10 +36,11 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 
 ## Awesome-list PRs
 
-Copy-paste text lives in [`docs/AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md).
-
-1. [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — add under “Related / companion lists”
-2. [sindresorhus/awesome](https://github.com/sindresorhus/awesome) — propose **Awesome AI Coding** once the repo has traction (100+ stars helps)
+| Target | Doc |
+|--------|-----|
+| awesome-mcp-servers | [`AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md) |
+| awesome-cursorrules | [`AWESOME_CURSORRULES_PR.md`](AWESOME_CURSORRULES_PR.md) |
+| sindresorhus/awesome (later) | [`AWESOME_README_PR.md`](AWESOME_README_PR.md) |
 
 ## Track progress
 
