@@ -1,0 +1,719 @@
+# Source of truth for Awesome AI Coding (temporal list).
+# Run: scripts/refresh-metrics.sh && scripts/generate-readme.py
+
+meta:
+  list_version: 2
+  seeded: 2026-12-12
+
+categories:
+  - id: personal_assistants
+    title: Personal & assistant agents
+    anchor: personal-assistant-agents
+    description: General assistants (open web or closed) useful for coding-adjacent work — research, specs, refactors, shell one-liners.
+  - id: commercial_coding
+    title: Commercial coding agents
+    anchor: commercial-coding-agents
+    description: Closed or hosted products whose primary job is shipping code in your repo.
+  - id: oss_coding_agents
+    title: Open-source coding agents
+    anchor: oss-coding-agents
+    description: Self-hostable or local agents that edit repos, run terminals, and open PRs.
+  - id: agent_frameworks
+    title: Agent frameworks
+    anchor: agent-frameworks
+    description: Libraries to build multi-step agents, graphs, and tool loops (bring your own IDE).
+  - id: editors_ides
+    title: Editors & IDE copilots
+    anchor: editors-ides
+    description: Where most builders live — inline completion plus agent panels.
+  - id: mcp_servers
+    title: MCP servers
+    anchor: mcp-servers
+    description: Model Context Protocol — plug databases, GitHub, browsers, and SaaS into Cursor, Claude, VS Code, and more.
+  - id: memory_context
+    title: Memory & context
+    anchor: memory-context
+  - id: rules_prompts
+    title: Rules & prompts
+    anchor: rules-prompts
+  - id: testing_review
+    title: Testing & review
+    anchor: testing-review
+  - id: self_host
+    title: Self-host & coordination
+    anchor: self-host
+
+entries:
+  # --- Personal & assistant agents ---
+  - id: grok-bot
+    name: Grok Bot (xAI)
+    category: personal_assistants
+    link: https://grok.com
+    github: null
+    commercial: true
+    description: xAI assistant with real-time X/web context; strong for quick coding Q&A and script drafts.
+    added: 2026-12-12
+  - id: chatgpt
+    name: ChatGPT
+    category: personal_assistants
+    link: https://chatgpt.com
+    github: null
+    commercial: true
+    description: OpenAI general assistant; Advanced/Data analysis modes for spreadsheets and lightweight codegen.
+    added: 2026-12-12
+  - id: claude-web
+    name: Claude (web)
+    category: personal_assistants
+    link: https://claude.ai
+    github: null
+    commercial: true
+    description: Anthropic assistant; long context for architecture reviews and doc-heavy refactors (pairs with Claude Code).
+    added: 2026-12-12
+  - id: gemini
+    name: Google Gemini
+    category: personal_assistants
+    link: https://gemini.google.com
+    github: null
+    commercial: true
+    description: Google multimodal assistant; IDE integrations via Gemini Code Assist.
+    added: 2026-12-12
+  - id: copilot-web
+    name: Microsoft Copilot
+    category: personal_assistants
+    link: https://copilot.microsoft.com
+    github: null
+    commercial: true
+    description: General Microsoft assistant; surfaces in Edge, Windows, and M365 for drafting and explanations.
+    added: 2026-12-12
+  - id: perplexity
+    name: Perplexity
+    category: personal_assistants
+    link: https://www.perplexity.ai
+    github: null
+    commercial: true
+    description: Cited web answers — fast library/API research before you paste into your agent IDE.
+    added: 2026-12-12
+  - id: meta-ai
+    name: Meta AI
+    category: personal_assistants
+    link: https://www.meta.ai
+    github: null
+    commercial: true
+    description: Meta assistant across WhatsApp, Instagram, and web; handy for informal prototyping questions.
+    added: 2026-12-12
+  - id: poe
+    name: Poe
+    category: personal_assistants
+    link: https://poe.com
+    github: null
+    commercial: true
+    description: Multi-model chat hub — compare coding answers across providers in one UI.
+    added: 2026-12-12
+  - id: pi
+    name: Pi
+    category: personal_assistants
+    link: https://pi.ai
+    github: null
+    commercial: true
+    description: Inflection conversational assistant; lighter-weight brainstorming partner.
+    added: 2026-12-12
+  - id: phind
+    name: Phind
+    category: personal_assistants
+    link: https://www.phind.com
+    github: null
+    commercial: true
+    description: Developer-focused search + chat with cited Stack Overflow and docs snippets.
+    added: 2026-12-12
+  - id: you-com
+    name: You.com
+    category: personal_assistants
+    link: https://you.com
+    github: null
+    commercial: true
+    description: Search-first AI with coding mode and live web results.
+    added: 2026-12-12
+  - id: mistral-le-chat
+    name: Le Chat (Mistral)
+    category: personal_assistants
+    link: https://chat.mistral.ai
+    github: null
+    commercial: true
+    description: Mistral-hosted chat; good for EU-friendly deployments and open-weight model family context.
+    added: 2026-12-12
+  - id: deepseek-chat
+    name: DeepSeek Chat
+    category: personal_assistants
+    link: https://chat.deepseek.com
+    github: null
+    commercial: true
+    description: Strong reasoning/chat for algorithmic questions and code explanation (check data residency policies).
+    added: 2026-12-12
+  - id: open-webui
+    name: Open WebUI
+    category: personal_assistants
+    link: https://github.com/open-webui/open-webui
+    github: open-webui/open-webui
+    commercial: false
+    description: Self-hosted chat UI for local and remote models — team assistant behind your firewall.
+    added: 2026-12-12
+  - id: lobechat
+    name: LobeChat
+    category: personal_assistants
+    link: https://github.com/lobehub/lobe-chat
+    github: lobehub/lobe-chat
+    commercial: false
+    description: Open-source multi-provider chat shell with plugins and MCP-friendly workflows.
+    added: 2026-12-12
+
+  # --- Commercial coding agents ---
+  - id: cursor
+    name: Cursor
+    category: commercial_coding
+    link: https://cursor.com
+    github: null
+    commercial: true
+    description: AI-native IDE — Composer, Cloud Agents, rules, and MCP.
+    added: 2026-12-12
+  - id: windsurf
+    name: Windsurf
+    category: commercial_coding
+    link: https://windsurf.com
+    github: null
+    commercial: true
+    description: Codeium agentic IDE with flows and deep editor integration.
+    added: 2026-12-12
+  - id: devin
+    name: Devin
+    category: commercial_coding
+    link: https://devin.ai
+    github: null
+    commercial: true
+    description: Cognition autonomous software engineer — async tasks on real repos.
+    added: 2026-12-12
+  - id: replit-agent
+    name: Replit Agent
+    category: commercial_coding
+    link: https://replit.com/ai
+    github: null
+    commercial: true
+    description: Full-stack agent inside Replit workspaces with deploy loop.
+    added: 2026-12-12
+  - id: github-copilot-agent
+    name: GitHub Copilot (agent mode)
+    category: commercial_coding
+    link: https://github.com/features/copilot
+    github: null
+    commercial: true
+    description: Inline completion plus agentic editing in VS Code, JetBrains, and github.com.
+    added: 2026-12-12
+  - id: amazon-q
+    name: Amazon Q Developer
+    category: commercial_coding
+    link: https://aws.amazon.com/q/developer/
+    github: null
+    commercial: true
+    description: AWS-aware coding agent — transforms, IaC, and IDE chat.
+    added: 2026-12-12
+  - id: google-jules
+    name: Google Jules
+    category: commercial_coding
+    link: https://jules.google
+    github: null
+    commercial: true
+    description: Google async coding agent for GitHub repos (waitlist / limited GA).
+    added: 2026-12-12
+  - id: jetbrains-junie
+    name: JetBrains Junie
+    category: commercial_coding
+    link: https://www.jetbrains.com/junie/
+    github: null
+    commercial: true
+    description: Agentic assistant across JetBrains IDEs with project-aware context.
+    added: 2026-12-12
+  - id: sourcegraph-cody
+    name: Sourcegraph Cody
+    category: commercial_coding
+    link: https://sourcegraph.com/cody
+    github: null
+    commercial: true
+    description: Codebase-aware chat, search, and autocomplete for large monorepos.
+    added: 2026-12-12
+  - id: tabnine
+    name: Tabnine
+    category: commercial_coding
+    link: https://www.tabnine.com
+    github: null
+    commercial: true
+    description: Team copilot with private model / air-gapped options.
+    added: 2026-12-12
+  - id: warp-agent
+    name: Warp Agent Mode
+    category: commercial_coding
+    link: https://www.warp.dev
+    github: null
+    commercial: true
+    description: Terminal-native agent for shell and repo workflows.
+    added: 2026-12-12
+  - id: factory
+    name: Factory
+    category: commercial_coding
+    link: https://www.factory.ai
+    github: null
+    commercial: true
+    description: Droid agents for issue → PR automation on enterprise repos.
+    added: 2026-12-12
+  - id: poolside
+    name: Poolside
+    category: commercial_coding
+    link: https://poolside.ai
+    github: null
+    commercial: true
+    description: Foundation-model lab building coding agents for enterprises.
+    added: 2026-12-12
+
+  # --- OSS coding agents ---
+  - id: openhands
+    name: OpenHands
+    category: oss_coding_agents
+    link: https://github.com/OpenHands/OpenHands
+    github: OpenHands/OpenHands
+    description: Docker-sandboxed software engineering agent (formerly OpenDevin).
+    added: 2026-12-12
+  - id: goose
+    name: Goose
+    category: oss_coding_agents
+    link: https://github.com/block/goose
+    github: aaif-goose/goose
+    description: Extensible local agent — install, run, edit, test via MCP (Block / ACP ecosystem).
+    added: 2026-12-12
+  - id: cline
+    name: Cline
+    category: oss_coding_agents
+    link: https://github.com/cline/cline
+    github: cline/cline
+    description: Autonomous VS Code agent with human-in-the-loop approvals.
+    added: 2026-12-12
+  - id: roo-code
+    name: Roo Code
+    category: oss_coding_agents
+    link: https://github.com/RooCodeInc/Roo-Code
+    github: RooCodeInc/Roo-Code
+    description: VS Code agent modes — architect, coder, debugger, orchestrator.
+    added: 2026-12-12
+  - id: aider
+    name: Aider
+    category: oss_coding_agents
+    link: https://aider.chat
+    github: Aider-AI/aider
+    description: Git-aware CLI pair programmer — best-in-class for terminal + repo maps.
+    added: 2026-12-12
+  - id: openinterpreter
+    name: Open Interpreter
+    category: oss_coding_agents
+    link: https://github.com/openinterpreter/openinterpreter
+    github: openinterpreter/openinterpreter
+    description: Local coding agent for open models (Rust rewrite; Python fork community-maintained).
+    added: 2026-12-12
+  - id: swe-agent
+    name: SWE-agent
+    category: oss_coding_agents
+    link: https://github.com/SWE-agent/SWE-agent
+    github: SWE-agent/SWE-agent
+    description: Research-grade agent for GitHub issue resolution benchmarks.
+    added: 2026-12-12
+  - id: agent-zero
+    name: Agent Zero
+    category: oss_coding_agents
+    link: https://github.com/agent0ai/agent-zero
+    github: agent0ai/agent-zero
+    description: Personal generalist agent framework with tool use and delegation.
+    added: 2026-12-12
+  - id: gpt-engineer
+    name: GPT Engineer
+    category: oss_coding_agents
+    link: https://github.com/gpt-engineer-org/gpt-engineer
+    github: gpt-engineer-org/gpt-engineer
+    description: Prompt-to-repo scaffold generator — good for greenfield spikes.
+    added: 2026-12-12
+  - id: mentat
+    name: Mentat
+    category: oss_coding_agents
+    link: https://github.com/AbanteAI/mentat
+    github: null
+    description: Terminal agent focused on coordinated multi-file edits (upstream repo archived).
+    added: 2026-12-12
+  - id: plandex
+    name: Plandex
+    category: oss_coding_agents
+    link: https://github.com/plandex-ai/plandex
+    github: plandex-ai/plandex
+    description: Long-horizon terminal agent for large features with planning passes.
+    added: 2026-12-12
+  - id: opencode
+    name: OpenCode
+    category: oss_coding_agents
+    link: https://github.com/opencode-ai/opencode
+    github: opencode-ai/opencode
+    description: Terminal UI coding agent with provider-agnostic model routing.
+    added: 2026-12-12
+  - id: continue-cli
+    name: Continue (CLI agent)
+    category: oss_coding_agents
+    link: https://github.com/continuedev/continue
+    github: continuedev/continue
+    description: Open-source copilot core — IDE extensions plus headless agent flows.
+    added: 2026-12-12
+  - id: tabby-agent
+    name: Tabby (self-hosted copilot)
+    category: oss_coding_agents
+    link: https://github.com/TabbyML/tabby
+    github: TabbyML/tabby
+    description: Self-hosted code completion server — pair with your own chat agent.
+    added: 2026-12-12
+  - id: forge-code
+    name: ForgeCode
+    category: oss_coding_agents
+    link: https://github.com/antinomyhq/forge
+    github: antinomyhq/forge
+    description: Rust-native terminal coding agent with workflow recipes.
+    added: 2026-12-12
+  - id: amazon-q-cli
+    name: Amazon Q CLI (open components)
+    category: oss_coding_agents
+    link: https://github.com/aws/amazon-q-developer-cli
+    github: aws/amazon-q-developer-cli
+    description: Local CLI pieces for Amazon Q Developer — scriptable agent hooks.
+    added: 2026-12-12
+
+  # --- Agent frameworks ---
+  - id: langgraph
+    name: LangGraph
+    category: agent_frameworks
+    link: https://github.com/langchain-ai/langgraph
+    github: langchain-ai/langgraph
+    description: Graph-based durable multi-agent workflows with checkpoints.
+    added: 2026-12-12
+  - id: crewai
+    name: CrewAI
+    category: agent_frameworks
+    link: https://github.com/crewAIInc/crewAI
+    github: crewAIInc/crewAI
+    description: Role-based crews with tasks, tools, and memory.
+    added: 2026-12-12
+  - id: autogen
+    name: AutoGen
+    category: agent_frameworks
+    link: https://github.com/microsoft/autogen
+    github: microsoft/autogen
+    description: Microsoft multi-agent conversation framework (AgentChat, Studio).
+    added: 2026-12-12
+  - id: swarm
+    name: OpenAI Swarm
+    category: agent_frameworks
+    link: https://github.com/openai/swarm
+    github: openai/swarm
+    description: Lightweight handoff-centric agent orchestration reference implementation.
+    added: 2026-12-12
+  - id: semantic-kernel
+    name: Semantic Kernel
+    category: agent_frameworks
+    link: https://github.com/microsoft/semantic-kernel
+    github: microsoft/semantic-kernel
+    description: Microsoft orchestration SDK (.NET / Python / Java) with plugins.
+    added: 2026-12-12
+  - id: mastra
+    name: Mastra
+    category: agent_frameworks
+    link: https://github.com/mastra-ai/mastra
+    github: mastra-ai/mastra
+    description: TypeScript agents, workflows, evals, and observability.
+    added: 2026-12-12
+  - id: pydantic-ai
+    name: Pydantic AI
+    category: agent_frameworks
+    link: https://github.com/pydantic/pydantic-ai
+    github: pydantic/pydantic-ai
+    description: Structured, validated agent runs with Pydantic models.
+    added: 2026-12-12
+  - id: openai-agents-sdk
+    name: OpenAI Agents SDK
+    category: agent_frameworks
+    link: https://github.com/openai/openai-agents-python
+    github: openai/openai-agents-python
+    description: Official agent loops, tools, and tracing for OpenAI models.
+    added: 2026-12-12
+  - id: vercel-ai-sdk
+    name: Vercel AI SDK
+    category: agent_frameworks
+    link: https://github.com/vercel/ai
+    github: vercel/ai
+    description: Streaming chat UI + tool calling for Next.js and serverless agents.
+    added: 2026-12-12
+  - id: langchain
+    name: LangChain
+    category: agent_frameworks
+    link: https://github.com/langchain-ai/langchain
+    github: langchain-ai/langchain
+    description: Broad orchestration toolkit — chains, retrievers, and agent abstractions.
+    added: 2026-12-12
+  - id: llamaindex
+    name: LlamaIndex
+    category: agent_frameworks
+    link: https://github.com/run-llama/llama_index
+    github: run-llama/llama_index
+    description: Data-aware agents and RAG pipelines for document-heavy codebases.
+    added: 2026-12-12
+  - id: agno
+    name: Agno
+    category: agent_frameworks
+    link: https://github.com/agno-agi/agno
+    github: agno-agi/agno
+    description: Fast Python agent framework with multi-agent teams and storage.
+    added: 2026-12-12
+  - id: smolagents
+    name: smolagents
+    category: agent_frameworks
+    link: https://github.com/huggingface/smolagents
+    github: huggingface/smolagents
+    description: Minimal Hugging Face code agent library for tool use.
+    added: 2026-12-12
+  - id: agentscope
+    name: AgentScope
+    category: agent_frameworks
+    link: https://github.com/agentscope-ai/agentscope
+    github: agentscope-ai/agentscope
+    description: Alibaba flexible multi-agent platform with message hub.
+    added: 2026-12-12
+  - id: dspy
+    name: DSPy
+    category: agent_frameworks
+    link: https://github.com/stanfordnlp/dspy
+    github: stanfordnlp/dspy
+    description: Programming — not prompting — for optimizable LM pipelines.
+    added: 2026-12-12
+  - id: haystack
+    name: Haystack
+    category: agent_frameworks
+    link: https://github.com/deepset-ai/haystack
+    github: deepset-ai/haystack
+    description: deepset framework for RAG + agentic pipelines in production.
+    added: 2026-12-12
+  - id: inertia
+    name: Inertia (Kotlin)
+    category: agent_frameworks
+    link: https://github.com/ag-ui-protocol/ag-ui
+    github: ag-ui-protocol/ag-ui
+    description: AG-UI protocol + kits for agent-driven interfaces (emerging standard).
+    added: 2026-12-12
+  - id: composio
+    name: Composio
+    category: agent_frameworks
+    link: https://github.com/ComposioHQ/composio
+    github: ComposioHQ/composio
+    description: Tool integration layer — 250+ authenticated actions for agents.
+    added: 2026-12-12
+  - id: flowise
+    name: Flowise
+    category: agent_frameworks
+    link: https://github.com/FlowiseAI/Flowise
+    github: FlowiseAI/Flowise
+    description: Low-code visual builder for LangChain-style flows.
+    added: 2026-12-12
+  - id: n8n
+    name: n8n AI agents
+    category: agent_frameworks
+    link: https://github.com/n8n-io/n8n
+    github: n8n-io/n8n
+    description: Workflow automation with LangChain agent nodes — ops + code glue.
+    added: 2026-12-12
+
+  # --- Editors ---
+  - id: claude-code
+    name: Claude Code
+    category: editors_ides
+    link: https://docs.anthropic.com/en/docs/claude-code
+    github: anthropics/claude-code
+    commercial: true
+    description: Anthropic terminal agent for repo-wide edits and CI debugging.
+    added: 2026-12-12
+  - id: zed
+    name: Zed
+    category: editors_ides
+    link: https://zed.dev
+    github: zed-industries/zed
+    description: Fast editor with inline AI + assistant panel.
+    added: 2026-12-12
+  - id: void
+    name: Void
+    category: editors_ides
+    link: https://github.com/voideditor/void
+    github: voideditor/void
+    description: Open-source Cursor-class fork of VS Code for local AI control.
+    added: 2026-12-12
+  - id: jetbrains-ai
+    name: JetBrains AI Assistant
+    category: editors_ides
+    link: https://www.jetbrains.com/ai/
+    github: null
+    commercial: true
+    description: Inline chat and completion across JetBrains IDEs.
+    added: 2026-12-12
+  - id: vscode
+    name: VS Code + extensions
+    category: editors_ides
+    link: https://code.visualstudio.com
+    github: microsoft/vscode
+    description: Default hub for Cline, Roo, Copilot, Continue, and MCP.
+    added: 2026-12-12
+
+  # --- MCP ---
+  - id: mcp-postgres
+    name: MCP Postgres
+    category: mcp_servers
+    link: https://www.npmjs.com/package/@modelcontextprotocol/server-postgres
+    github: modelcontextprotocol/servers
+    description: SQL against Postgres — pairs with coordination schemas.
+    added: 2026-12-12
+  - id: mcp-github
+    name: MCP GitHub
+    category: mcp_servers
+    link: https://www.npmjs.com/package/@modelcontextprotocol/server-github
+    github: modelcontextprotocol/servers
+    description: Issues, PRs, and repository APIs.
+    added: 2026-12-12
+  - id: mcp-filesystem
+    name: MCP Filesystem
+    category: mcp_servers
+    link: https://www.npmjs.com/package/@modelcontextprotocol/server-filesystem
+    github: modelcontextprotocol/servers
+    description: Sandboxed file read/write for agents.
+    added: 2026-12-12
+  - id: context7
+    name: Context7
+    category: mcp_servers
+    link: https://context7.com
+    github: upstash/context7
+    description: Up-to-date library docs injected into agent context.
+    added: 2026-12-12
+  - id: playwright-mcp
+    name: Playwright MCP
+    category: mcp_servers
+    link: https://github.com/microsoft/playwright-mcp
+    github: microsoft/playwright-mcp
+    description: Browser automation for E2E verification from agents.
+    added: 2026-12-12
+  - id: chrome-devtools-mcp
+    name: Chrome DevTools MCP
+    category: mcp_servers
+    link: https://github.com/ChromeDevTools/chrome-devtools-mcp
+    github: ChromeDevTools/chrome-devtools-mcp
+    description: Debug live Chrome sessions from the IDE agent.
+    added: 2026-12-12
+  - id: firecrawl-mcp
+    name: Firecrawl MCP
+    category: mcp_servers
+    link: https://github.com/firecrawl/firecrawl-mcp-server
+    github: firecrawl/firecrawl-mcp-server
+    description: Search, scrape, and structured web research.
+    added: 2026-12-12
+  - id: apify-mcp
+    name: Apify MCP
+    category: mcp_servers
+    link: https://github.com/apify/apify-mcp-server
+    github: apify/apify-mcp-server
+    description: Run Apify Actors (scraping and automation) from agents.
+    added: 2026-12-12
+  - id: exa-mcp
+    name: Exa MCP
+    category: mcp_servers
+    link: https://github.com/exa-labs/exa-mcp-server
+    github: exa-labs/exa-mcp-server
+    description: Neural web search and page fetch for research agents.
+    added: 2026-12-12
+  - id: agent-blackboard
+    name: Agent Blackboard (pattern)
+    category: self_host
+    link: https://github.com/GitDakky/agent-blackboard
+    github: GitDakky/agent-blackboard
+    description: Postgres workspace_* SQL protocol for multi-agent tasks + provenance (Docker + MCP).
+    added: 2026-12-12
+
+  # --- Memory ---
+  - id: agents-md
+    name: AGENTS.md
+    category: memory_context
+    link: https://agents.md/
+    github: agentsmd/agents.md
+    description: Convention for repo-local agent instructions.
+    added: 2026-12-12
+  - id: mem0
+    name: Mem0
+    category: memory_context
+    link: https://github.com/mem0ai/mem0
+    github: mem0ai/mem0
+    description: Memory layer — facts and preferences across sessions.
+    added: 2026-12-12
+  - id: ghost
+    name: Ghost
+    category: memory_context
+    link: https://ghost.build
+    github: null
+    description: Forkable Postgres + MCP workspace for durable agent state.
+    added: 2026-12-12
+
+  # --- Rules ---
+  - id: awesome-cursorrules
+    name: awesome-cursorrules
+    category: rules_prompts
+    link: https://github.com/PatrickJS/awesome-cursorrules
+    github: PatrickJS/awesome-cursorrules
+    description: Community Cursor rule templates.
+    added: 2026-12-12
+  - id: cursor-directory
+    name: Cursor Directory
+    category: rules_prompts
+    link: https://cursor.directory/
+    github: null
+    description: Searchable rules and MCP configs.
+    added: 2026-12-12
+  - id: system-prompts-ref
+    name: system-prompts-and-models-of-ai-tools
+    category: rules_prompts
+    link: https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
+    github: x1xhlol/system-prompts-and-models-of-ai-tools
+    description: Reference prompts for major tools (educational).
+    added: 2026-12-12
+
+  # --- Testing / review ---
+  - id: qodo
+    name: Qodo (Codium)
+    category: testing_review
+    link: https://www.qodo.ai/
+    github: null
+    commercial: true
+    description: AI test generation and PR review in the IDE.
+    added: 2026-12-12
+  - id: coderabbit
+    name: CodeRabbit
+    category: testing_review
+    link: https://coderabbit.ai
+    github: null
+    commercial: true
+    description: Automated PR reviews with line comments.
+    added: 2026-12-12
+  - id: semgrep
+    name: Semgrep
+    category: testing_review
+    link: https://semgrep.dev
+    github: semgrep/semgrep
+    description: Static analysis — pair with agent-generated patches.
+    added: 2026-12-12
+  - id: greptile
+    name: Greptile
+    category: testing_review
+    link: https://www.greptile.com
+    github: null
+    commercial: true
+    description: Whole-repo review bot with learning across PRs.
+    added: 2026-12-12

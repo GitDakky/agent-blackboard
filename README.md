@@ -1,112 +1,176 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Stars-goal%3A%201M-yellow?style=for-the-badge&logo=github" alt="Star goal" />
-  <img src="https://img.shields.io/github/stars/GitDakky/agent-blackboard?style=for-the-badge&logo=github&label=Stars" alt="Current stars (updates after rename)" />
+  <img src="https://img.shields.io/github/stars/GitDakky/agent-blackboard?style=for-the-badge&logo=github&label=Stars" alt="Current stars" />
 </p>
 
 <h1 align="center">Awesome AI Coding</h1>
 
 <p align="center">
-  <strong>The curated list of tools that make AI actually ship code — editors, MCP, agents, memory, and rules.</strong>
+  <strong>The curated, <em>daily-refreshed</em> list of tools that make AI actually ship code — assistants, agents, frameworks, MCP, memory, and rules.</strong>
 </p>
 
 <p align="center">
-  <a href="#editors--ides">Editors</a> ·
+  <a href="LEADERBOARD.md">Leaderboard</a> ·
+  <a href="DAILY_REFRESH.md">Daily refresh</a> ·
+  <a href="#personal-assistant-agents">Assistants</a> ·
+  <a href="#commercial-coding-agents">Commercial</a> ·
+  <a href="#oss-coding-agents">OSS agents</a> ·
+  <a href="#agent-frameworks">Frameworks</a> ·
   <a href="#mcp-servers">MCP</a> ·
-  <a href="#agent-frameworks">Agents</a> ·
-  <a href="#memory--context">Memory</a> ·
-  <a href="#rules--prompts">Rules</a> ·
-  <a href="#testing--review">Review</a> ·
   <a href="#contribute">Contribute</a>
 </p>
 
 ---
 
+**Temporal list:** every entry has an **Added** date; GitHub **Stars** and **Trend** (↑→↓) refresh daily from [`data/metrics.json`](data/metrics.json) (see [DAILY_REFRESH.md](DAILY_REFRESH.md)). **Source of truth:** [`data/entries.yaml`](data/entries.yaml).
+
+**Last metrics refresh:** 2026-12-12T14:39:29Z · **89** entries · **56** tracked GitHub repos.
+
 If this saves you an afternoon of tab-hunting, **leave a star** — it's how other builders find the list.
 
-## Editors & copilots
+## Personal & assistant agents
+General assistants (open web or closed) useful for coding-adjacent work — research, specs, refactors, shell one-liners.
+| Name | Stars | Added | Trend | Link | Notes |
+|------|------:|-------|:-----:|------|-------|
+| [Open WebUI](https://github.com/open-webui/open-webui) | 160,886 | 2026-12-12 | ↑ | https://github.com/open-webui/open-webui | Self-hosted chat UI for local and remote models — team assistant behind your firewall. |
+| [LobeChat](https://github.com/lobehub/lobe-chat) | 86,614 | 2026-12-12 | ↑ | https://github.com/lobehub/lobe-chat | Open-source multi-provider chat shell with plugins and MCP-friendly workflows. |
+| [ChatGPT](https://chatgpt.com) | — | 2026-12-12 | — | https://chatgpt.com | OpenAI general assistant; Advanced/Data analysis modes for spreadsheets and lightweight codegen. |
+| [Claude (web)](https://claude.ai) | — | 2026-12-12 | — | https://claude.ai | Anthropic assistant; long context for architecture reviews and doc-heavy refactors (pairs with Claude Code). |
+| [DeepSeek Chat](https://chat.deepseek.com) | — | 2026-12-12 | — | https://chat.deepseek.com | Strong reasoning/chat for algorithmic questions and code explanation (check data residency policies). |
+| [Google Gemini](https://gemini.google.com) | — | 2026-12-12 | — | https://gemini.google.com | Google multimodal assistant; IDE integrations via Gemini Code Assist. |
+| [Grok Bot (xAI)](https://grok.com) | — | 2026-12-12 | — | https://grok.com | xAI assistant with real-time X/web context; strong for quick coding Q&A and script drafts. |
+| [Le Chat (Mistral)](https://chat.mistral.ai) | — | 2026-12-12 | — | https://chat.mistral.ai | Mistral-hosted chat; good for EU-friendly deployments and open-weight model family context. |
+| [Meta AI](https://www.meta.ai) | — | 2026-12-12 | — | https://www.meta.ai | Meta assistant across WhatsApp, Instagram, and web; handy for informal prototyping questions. |
+| [Microsoft Copilot](https://copilot.microsoft.com) | — | 2026-12-12 | — | https://copilot.microsoft.com | General Microsoft assistant; surfaces in Edge, Windows, and M365 for drafting and explanations. |
+| [Perplexity](https://www.perplexity.ai) | — | 2026-12-12 | — | https://www.perplexity.ai | Cited web answers — fast library/API research before you paste into your agent IDE. |
+| [Phind](https://www.phind.com) | — | 2026-12-12 | — | https://www.phind.com | Developer-focused search + chat with cited Stack Overflow and docs snippets. |
+| [Pi](https://pi.ai) | — | 2026-12-12 | — | https://pi.ai | Inflection conversational assistant; lighter-weight brainstorming partner. |
+| [Poe](https://poe.com) | — | 2026-12-12 | — | https://poe.com | Multi-model chat hub — compare coding answers across providers in one UI. |
+| [You.com](https://you.com) | — | 2026-12-12 | — | https://you.com | Search-first AI with coding mode and live web results. |
 
-- [Cursor](https://cursor.com) — AI-native IDE (Composer, Cloud Agents, MCP)
-- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) — terminal agent from Anthropic
-- [GitHub Copilot](https://github.com/features/copilot) — inline + agent mode in VS Code / JetBrains
-- [Windsurf](https://codeium.com/windsurf) — agentic IDE (Codeium)
-- [Amazon Q Developer](https://aws.amazon.com/q/developer/) — AWS-integrated assistant
-- [Continue](https://continue.dev) — open-source copilot for VS Code / JetBrains
-- [Aider](https://aider.chat) — git-aware CLI pair programmer
-- [Cline](https://github.com/cline/cline) — autonomous coding agent extension for VS Code
-- [Roo Code](https://github.com/RooCodeInc/Roo-Code) — VS Code agent with architect / debug / orchestrator modes
-- [Goose](https://github.com/block/goose) — Block's local open-source agent (CLI + desktop)
-- [Sourcegraph Cody](https://sourcegraph.com/cody) — codebase-aware chat and autocomplete
-- [Zed](https://zed.dev) — fast editor with inline AI + assistant panel
-- [JetBrains AI Assistant](https://www.jetbrains.com/ai/) — inline chat across IDEs
+## Commercial coding agents
+Closed or hosted products whose primary job is shipping code in your repo.
+| Name | Stars | Added | Trend | Link | Notes |
+|------|------:|-------|:-----:|------|-------|
+| [Amazon Q Developer](https://aws.amazon.com/q/developer/) | — | 2026-12-12 | — | https://aws.amazon.com/q/developer/ | AWS-aware coding agent — transforms, IaC, and IDE chat. |
+| [Cursor](https://cursor.com) | — | 2026-12-12 | — | https://cursor.com | AI-native IDE — Composer, Cloud Agents, rules, and MCP. |
+| [Devin](https://devin.ai) | — | 2026-12-12 | — | https://devin.ai | Cognition autonomous software engineer — async tasks on real repos. |
+| [Factory](https://www.factory.ai) | — | 2026-12-12 | — | https://www.factory.ai | Droid agents for issue → PR automation on enterprise repos. |
+| [GitHub Copilot (agent mode)](https://github.com/features/copilot) | — | 2026-12-12 | — | https://github.com/features/copilot | Inline completion plus agentic editing in VS Code, JetBrains, and github.com. |
+| [Google Jules](https://jules.google) | — | 2026-12-12 | — | https://jules.google | Google async coding agent for GitHub repos (waitlist / limited GA). |
+| [JetBrains Junie](https://www.jetbrains.com/junie/) | — | 2026-12-12 | — | https://www.jetbrains.com/junie/ | Agentic assistant across JetBrains IDEs with project-aware context. |
+| [Poolside](https://poolside.ai) | — | 2026-12-12 | — | https://poolside.ai | Foundation-model lab building coding agents for enterprises. |
+| [Replit Agent](https://replit.com/ai) | — | 2026-12-12 | — | https://replit.com/ai | Full-stack agent inside Replit workspaces with deploy loop. |
+| [Sourcegraph Cody](https://sourcegraph.com/cody) | — | 2026-12-12 | — | https://sourcegraph.com/cody | Codebase-aware chat, search, and autocomplete for large monorepos. |
+| [Tabnine](https://www.tabnine.com) | — | 2026-12-12 | — | https://www.tabnine.com | Team copilot with private model / air-gapped options. |
+| [Warp Agent Mode](https://www.warp.dev) | — | 2026-12-12 | — | https://www.warp.dev | Terminal-native agent for shell and repo workflows. |
+| [Windsurf](https://windsurf.com) | — | 2026-12-12 | — | https://windsurf.com | Codeium agentic IDE with flows and deep editor integration. |
 
-## MCP servers
-
-> Model Context Protocol — plug tools into Cursor, Claude, VS Code, and more.  
-> Mega-lists: [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · [Glama MCP directory](https://glama.ai/mcp/servers) · [Smithery](https://smithery.ai)
-
-| Server | What it does |
-|--------|----------------|
-| [@modelcontextprotocol/server-postgres](https://www.npmjs.com/package/@modelcontextprotocol/server-postgres) | SQL against Postgres (great with coordination schemas) |
-| [@modelcontextprotocol/server-github](https://www.npmjs.com/package/@modelcontextprotocol/server-github) | Issues, PRs, repos |
-| [@modelcontextprotocol/server-filesystem](https://www.npmjs.com/package/@modelcontextprotocol/server-filesystem) | Sandboxed file access |
-| [@modelcontextprotocol/server-slack](https://www.npmjs.com/package/@modelcontextprotocol/server-slack) | Search/post Slack (team workflows) |
-| [context7](https://context7.com) | Up-to-date library docs in the agent context |
-| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser automation |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Debug live Chrome |
-| [Vercel MCP](https://vercel.com/docs/mcp) | Deployments, logs, docs |
-| [Cloudflare MCP](https://developers.cloudflare.com/agents/model-context-protocol/) | Workers, docs, account APIs |
-| [Sentry MCP](https://docs.sentry.io/product/sentry-mcp/) | Production errors |
-| [Linear MCP](https://linear.app/docs/mcp) | Issues and projects |
-| [Figma MCP](https://developers.figma.com/docs/figma-mcp-server/) | Design → code |
-| [Stripe MCP](https://docs.stripe.com/mcp) | Payments + test data from agents |
-| [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) | Search, scrape, and structured web research |
-| [Apify MCP](https://github.com/apify/actors-mcp-server) | Run Apify Actors (scraping & automation) from the agent |
-| [Exa MCP](https://github.com/exa-labs/exa-mcp-server) | Neural web search and page fetch for research agents |
-
-**Pattern:** [Agent Blackboard](https://github.com/GitDakky/agent-blackboard) — Postgres `workspace_*` SQL protocol for multi-agent task queues + provenance (Docker + MCP). Separate repo; linked here only.
+## Open-source coding agents
+Self-hostable or local agents that edit repos, run terminals, and open PRs.
+| Name | Stars | Added | Trend | Link | Notes |
+|------|------:|-------|:-----:|------|-------|
+| [OpenHands](https://github.com/OpenHands/OpenHands) | 95,410 | 2026-12-12 | ↑ | https://github.com/OpenHands/OpenHands | Docker-sandboxed software engineering agent (formerly OpenDevin). |
+| [Cline](https://github.com/cline/cline) | 72,202 | 2026-12-12 | ↑ | https://github.com/cline/cline | Autonomous VS Code agent with human-in-the-loop approvals. |
+| [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | 69,060 | 2026-12-12 | ↑ | https://github.com/openinterpreter/openinterpreter | Local coding agent for open models (Rust rewrite; Python fork community-maintained). |
+| [Goose](https://github.com/block/goose) | 57,562 | 2026-12-12 | ↑ | https://github.com/block/goose | Extensible local agent — install, run, edit, test via MCP (Block / ACP ecosystem). |
+| [GPT Engineer](https://github.com/gpt-engineer-org/gpt-engineer) | 54,917 | 2026-12-12 | ↑ | https://github.com/gpt-engineer-org/gpt-engineer | Prompt-to-repo scaffold generator — good for greenfield spikes. |
+| [Aider](https://aider.chat) | 50,447 | 2026-12-12 | ↑ | https://aider.chat | Git-aware CLI pair programmer — best-in-class for terminal + repo maps. |
+| [Continue (CLI agent)](https://github.com/continuedev/continue) | 36,661 | 2026-12-12 | ↑ | https://github.com/continuedev/continue | Open-source copilot core — IDE extensions plus headless agent flows. |
+| [Tabby (self-hosted copilot)](https://github.com/TabbyML/tabby) | 33,941 | 2026-12-12 | ↑ | https://github.com/TabbyML/tabby | Self-hosted code completion server — pair with your own chat agent. |
+| [Roo Code](https://github.com/RooCodeInc/Roo-Code) | 24,224 | 2026-12-12 | ↑ | https://github.com/RooCodeInc/Roo-Code | VS Code agent modes — architect, coder, debugger, orchestrator. |
+| [SWE-agent](https://github.com/SWE-agent/SWE-agent) | 20,971 | 2026-12-12 | ↑ | https://github.com/SWE-agent/SWE-agent | Research-grade agent for GitHub issue resolution benchmarks. |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | 20,105 | 2026-12-12 | ↑ | https://github.com/agent0ai/agent-zero | Personal generalist agent framework with tool use and delegation. |
+| [Plandex](https://github.com/plandex-ai/plandex) | 15,940 | 2026-12-12 | ↑ | https://github.com/plandex-ai/plandex | Long-horizon terminal agent for large features with planning passes. |
+| [OpenCode](https://github.com/opencode-ai/opencode) | 13,954 | 2026-12-12 | ↑ | https://github.com/opencode-ai/opencode | Terminal UI coding agent with provider-agnostic model routing. |
+| [ForgeCode](https://github.com/antinomyhq/forge) | 7,643 | 2026-12-12 | ↑ | https://github.com/antinomyhq/forge | Rust-native terminal coding agent with workflow recipes. |
+| [Amazon Q CLI (open components)](https://github.com/aws/amazon-q-developer-cli) | 1,986 | 2026-12-12 | ↑ | https://github.com/aws/amazon-q-developer-cli | Local CLI pieces for Amazon Q Developer — scriptable agent hooks. |
+| [Mentat](https://github.com/AbanteAI/mentat) | — | 2026-12-12 | — | https://github.com/AbanteAI/mentat | Terminal agent focused on coordinated multi-file edits (upstream repo archived). |
 
 ## Agent frameworks
+Libraries to build multi-step agents, graphs, and tool loops (bring your own IDE).
+| Name | Stars | Added | Trend | Link | Notes |
+|------|------:|-------|:-----:|------|-------|
+| [n8n AI agents](https://github.com/n8n-io/n8n) | 213,926 | 2026-12-12 | ↑ | https://github.com/n8n-io/n8n | Workflow automation with LangChain agent nodes — ops + code glue. |
+| [LangChain](https://github.com/langchain-ai/langchain) | 150,700 | 2026-12-12 | ↑ | https://github.com/langchain-ai/langchain | Broad orchestration toolkit — chains, retrievers, and agent abstractions. |
+| [AutoGen](https://github.com/microsoft/autogen) | 61,987 | 2026-12-12 | ↑ | https://github.com/microsoft/autogen | Microsoft multi-agent conversation framework (AgentChat, Studio). |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | 61,778 | 2026-12-12 | ↑ | https://github.com/crewAIInc/crewAI | Role-based crews with tasks, tools, and memory. |
+| [Flowise](https://github.com/FlowiseAI/Flowise) | 55,613 | 2026-12-12 | ↑ | https://github.com/FlowiseAI/Flowise | Low-code visual builder for LangChain-style flows. |
+| [LlamaIndex](https://github.com/run-llama/llama_index) | 53,233 | 2026-12-12 | ↑ | https://github.com/run-llama/llama_index | Data-aware agents and RAG pipelines for document-heavy codebases. |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | 46,225 | 2026-12-12 | ↑ | https://github.com/langchain-ai/langgraph | Graph-based durable multi-agent workflows with checkpoints. |
+| [Agno](https://github.com/agno-agi/agno) | 43,473 | 2026-12-12 | ↑ | https://github.com/agno-agi/agno | Fast Python agent framework with multi-agent teams and storage. |
+| [DSPy](https://github.com/stanfordnlp/dspy) | 39,497 | 2026-12-12 | ↑ | https://github.com/stanfordnlp/dspy | Programming — not prompting — for optimizable LM pipelines. |
+| [AgentScope](https://github.com/agentscope-ai/agentscope) | 37,479 | 2026-12-12 | ↑ | https://github.com/agentscope-ai/agentscope | Alibaba flexible multi-agent platform with message hub. |
+| [Composio](https://github.com/ComposioHQ/composio) | 31,562 | 2026-12-12 | ↑ | https://github.com/ComposioHQ/composio | Tool integration layer — 250+ authenticated actions for agents. |
+| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | 31,167 | 2026-12-12 | ↑ | https://github.com/openai/openai-agents-python | Official agent loops, tools, and tracing for OpenAI models. |
+| [smolagents](https://github.com/huggingface/smolagents) | 30,788 | 2026-12-12 | ↑ | https://github.com/huggingface/smolagents | Minimal Hugging Face code agent library for tool use. |
+| [Mastra](https://github.com/mastra-ai/mastra) | 30,156 | 2026-12-12 | ↑ | https://github.com/mastra-ai/mastra | TypeScript agents, workflows, evals, and observability. |
+| [Semantic Kernel](https://github.com/microsoft/semantic-kernel) | 28,875 | 2026-12-12 | ↑ | https://github.com/microsoft/semantic-kernel | Microsoft orchestration SDK (.NET / Python / Java) with plugins. |
+| [Vercel AI SDK](https://github.com/vercel/ai) | 28,521 | 2026-12-12 | ↑ | https://github.com/vercel/ai | Streaming chat UI + tool calling for Next.js and serverless agents. |
+| [Haystack](https://github.com/deepset-ai/haystack) | 27,213 | 2026-12-12 | ↑ | https://github.com/deepset-ai/haystack | deepset framework for RAG + agentic pipelines in production. |
+| [Inertia (Kotlin)](https://github.com/ag-ui-protocol/ag-ui) | 22,859 | 2026-12-12 | ↑ | https://github.com/ag-ui-protocol/ag-ui | AG-UI protocol + kits for agent-driven interfaces (emerging standard). |
+| [OpenAI Swarm](https://github.com/openai/swarm) | 22,293 | 2026-12-12 | ↑ | https://github.com/openai/swarm | Lightweight handoff-centric agent orchestration reference implementation. |
+| [Pydantic AI](https://github.com/pydantic/pydantic-ai) | 21,660 | 2026-12-12 | ↑ | https://github.com/pydantic/pydantic-ai | Structured, validated agent runs with Pydantic models. |
 
-- [LangGraph](https://github.com/langchain-ai/langgraph) — graph-based multi-agent workflows
-- [CrewAI](https://github.com/crewAIInc/crewAI) — role-based agent crews
-- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) — agent loops + tools
-- [Vercel AI SDK](https://github.com/vercel/ai) — streaming UI + tool calling for web apps
-- [Mastra](https://github.com/mastra-ai/mastra) — TypeScript agent framework
-- [Semantic Kernel](https://github.com/microsoft/semantic-kernel) — Microsoft orchestration SDK (.NET / Python / Java)
-- [Pydantic AI](https://github.com/pydantic/pydantic-ai) — structured agents with validation
-- [OpenHands](https://github.com/OpenHands/OpenHands) — open-source software-engineering agent (Docker sandbox)
+## Editors & IDE copilots
+Where most builders live — inline completion plus agent panels.
+| Name | Stars | Added | Trend | Link | Notes |
+|------|------:|-------|:-----:|------|-------|
+| [VS Code + extensions](https://code.visualstudio.com) | 195,521 | 2026-12-12 | ↑ | https://code.visualstudio.com | Default hub for Cline, Roo, Copilot, Continue, and MCP. |
+| [Claude Code](https://docs.anthropic.com/en/docs/claude-code) | 159,047 | 2026-12-12 | ↑ | https://docs.anthropic.com/en/docs/claude-code | Anthropic terminal agent for repo-wide edits and CI debugging. |
+| [Zed](https://zed.dev) | 96,669 | 2026-12-12 | ↑ | https://zed.dev | Fast editor with inline AI + assistant panel. |
+| [Void](https://github.com/voideditor/void) | 28,684 | 2026-12-12 | ↑ | https://github.com/voideditor/void | Open-source Cursor-class fork of VS Code for local AI control. |
+| [JetBrains AI Assistant](https://www.jetbrains.com/ai/) | — | 2026-12-12 | — | https://www.jetbrains.com/ai/ | Inline chat and completion across JetBrains IDEs. |
+
+## MCP servers
+Model Context Protocol — plug databases, GitHub, browsers, and SaaS into Cursor, Claude, VS Code, and more.
+> Mega-lists: [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · [Glama MCP directory](https://glama.ai/mcp/servers) · [Smithery](https://smithery.ai)
+| Name | Stars | Added | Trend | Link | Notes |
+|------|------:|-------|:-----:|------|-------|
+| [MCP Filesystem](https://www.npmjs.com/package/@modelcontextprotocol/server-filesystem) | 92,788 | 2026-12-12 | ↑ | https://www.npmjs.com/package/@modelcontextprotocol/server-filesystem | Sandboxed file read/write for agents. |
+| [MCP GitHub](https://www.npmjs.com/package/@modelcontextprotocol/server-github) | 92,788 | 2026-12-12 | ↑ | https://www.npmjs.com/package/@modelcontextprotocol/server-github | Issues, PRs, and repository APIs. |
+| [MCP Postgres](https://www.npmjs.com/package/@modelcontextprotocol/server-postgres) | 92,788 | 2026-12-12 | ↑ | https://www.npmjs.com/package/@modelcontextprotocol/server-postgres | SQL against Postgres — pairs with coordination schemas. |
+| [Context7](https://context7.com) | 66,286 | 2026-12-12 | ↑ | https://context7.com | Up-to-date library docs injected into agent context. |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 63,463 | 2026-12-12 | ↑ | https://github.com/ChromeDevTools/chrome-devtools-mcp | Debug live Chrome sessions from the IDE agent. |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | 40,941 | 2026-12-12 | ↑ | https://github.com/microsoft/playwright-mcp | Browser automation for E2E verification from agents. |
+| [Apify MCP](https://github.com/apify/apify-mcp-server) | 20,473 | 2026-12-12 | ↑ | https://github.com/apify/apify-mcp-server | Run Apify Actors (scraping and automation) from agents. |
+| [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) | 8,049 | 2026-12-12 | ↑ | https://github.com/firecrawl/firecrawl-mcp-server | Search, scrape, and structured web research. |
+| [Exa MCP](https://github.com/exa-labs/exa-mcp-server) | 5,329 | 2026-12-12 | ↑ | https://github.com/exa-labs/exa-mcp-server | Neural web search and page fetch for research agents. |
 
 ## Memory & context
-
-- [AGENTS.md](https://agents.md/) — convention for repo-local agent instructions
-- `.cursor/rules` — Cursor rule files (`.mdc`)
-- [Mem0](https://github.com/mem0ai/mem0) — memory layer for agents
-- Vector RAG (Pinecone, pgvector, etc.) — semantic recall; pair with **structured** blackboards for tasks/provenance
+| Name | Stars | Added | Trend | Link | Notes |
+|------|------:|-------|:-----:|------|-------|
+| [Mem0](https://github.com/mem0ai/mem0) | 70,385 | 2026-12-12 | ↑ | https://github.com/mem0ai/mem0 | Memory layer — facts and preferences across sessions. |
+| [AGENTS.md](https://agents.md/) | 25,968 | 2026-12-12 | ↑ | https://agents.md/ | Convention for repo-local agent instructions. |
+| [Ghost](https://ghost.build) | — | 2026-12-12 | — | https://ghost.build | Forkable Postgres + MCP workspace for durable agent state. |
 
 ## Rules & prompts
-
-- [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) — community Cursor rules
-- [Cursor Directory](https://cursor.directory/) — searchable rules
-- [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) — leaked/reference prompts (educational)
+| Name | Stars | Added | Trend | Link | Notes |
+|------|------:|-------|:-----:|------|-------|
+| [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145,137 | 2026-12-12 | ↑ | https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools | Reference prompts for major tools (educational). |
+| [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | 41,236 | 2026-12-12 | ↑ | https://github.com/PatrickJS/awesome-cursorrules | Community Cursor rule templates. |
+| [Cursor Directory](https://cursor.directory/) | — | 2026-12-12 | — | https://cursor.directory/ | Searchable rules and MCP configs. |
 
 ## Testing & review
+| Name | Stars | Added | Trend | Link | Notes |
+|------|------:|-------|:-----:|------|-------|
+| [Semgrep](https://semgrep.dev) | 18,315 | 2026-12-12 | ↑ | https://semgrep.dev | Static analysis — pair with agent-generated patches. |
+| [CodeRabbit](https://coderabbit.ai) | — | 2026-12-12 | — | https://coderabbit.ai | Automated PR reviews with line comments. |
+| [Greptile](https://www.greptile.com) | — | 2026-12-12 | — | https://www.greptile.com | Whole-repo review bot with learning across PRs. |
+| [Qodo (Codium)](https://www.qodo.ai/) | — | 2026-12-12 | — | https://www.qodo.ai/ | AI test generation and PR review in the IDE. |
 
-- [Qodo (Codium)](https://www.qodo.ai/) — AI test gen + PR review in IDE
-- [CodeRabbit](https://coderabbit.ai) — automated PR reviews
-- [Semgrep](https://semgrep.dev) — static analysis; pair with agent-generated patches
-
-## Self-host & data
-
-- [Ghost](https://ghost.build) — forkable Postgres + MCP for agent workspaces
-- Docker Compose — run local Postgres for dev blackboards (see Agent Blackboard link above)
+## Self-host & coordination
+| Name | Stars | Added | Trend | Link | Notes |
+|------|------:|-------|:-----:|------|-------|
+| [Agent Blackboard (pattern)](https://github.com/GitDakky/agent-blackboard) | 1 | 2026-12-12 | ↑ | https://github.com/GitDakky/agent-blackboard | Postgres workspace_* SQL protocol for multi-agent tasks + provenance (Docker + MCP). |
 
 ## Contribute
 
-1. Fork → add link in the right section (one line, why it's useful).
-2. PR must pass link check (GitHub Action).
-3. No paid astroturf; no duplicate junk.
+1. Edit **`data/entries.yaml`** (one entry per tool; include `added: YYYY-MM-DD` for new rows).
+2. Run `scripts/refresh-metrics.sh` and `scripts/generate-readme.py` (or let the daily GitHub Action do it).
+3. PR must pass the link check (`.github/workflows/links.yml`).
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) · launch notes in [docs/SHARE.md](docs/SHARE.md) · rename checklist [RENAME_AND_SHIP.md](RENAME_AND_SHIP.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) · launch notes [docs/SHARE.md](docs/SHARE.md) · rename checklist [RENAME_AND_SHIP.md](RENAME_AND_SHIP.md).
 
 ## License
 
