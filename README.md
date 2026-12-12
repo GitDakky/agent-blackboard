@@ -1,6 +1,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Stars-goal%3A%201M-yellow?style=for-the-badge&logo=github" alt="Star goal" />
-  <img src="https://img.shields.io/github/stars/GitDakky/agent-blackboard?style=for-the-badge&logo=github&label=Stars" alt="Current stars" />
+  <img src="https://img.shields.io/github/stars/GitDakky/agent-blackboard?style=for-the-badge&logo=github&label=Stars" alt="Live stars (same count after rename to awesome-ai-coding)" />
+  <img src="https://img.shields.io/badge/next%20slug-awesome--ai--coding-24292e?style=for-the-badge&logo=github" alt="Planned GitHub rename — stars preserved" />
 </p>
 
 <h1 align="center">Awesome AI Coding</h1>
