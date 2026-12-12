@@ -1,6 +1,6 @@
 # PR draft — e2b-dev/awesome-ai-agents
 
-**Refreshed:** 2026-12-12T22:40Z (timer `github-1m-stars` — **awesome PR count sync @ 168**). **168** tools on `main`; submit after **About** matches README. Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before opening the PR so reviewers do not see a Postgres-only description.
+**Refreshed:** 2026-12-12T23:40Z (timer `github-1m-stars` — **awesome PR count sync @ 174**). **174** tools on `main`; submit after **About** matches README. Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before opening the PR so reviewers do not see a Postgres-only description.
 
 **Why:** ~31k★ agent catalog audience — complements this repo’s autonomous-agent index with **installable coding stack** (IDEs, MCP, rules, review tools). Sibling drafts: [`AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md) · [`AWESOME_CURSORRULES_PR.md`](AWESOME_CURSORRULES_PR.md).
 
@@ -25,7 +25,7 @@ After rename → swap URL to `https://github.com/GitDakky/awesome-ai-coding` (sa
 ```markdown
 ## Summary
 
-Adds a link to **Awesome AI Coding** — a CC0 list (**168** curated installs, `data/entries.yaml` + daily metrics) focused on what builders install for AI-assisted coding (editors, first-party MCPs, agent SDKs, memory/rules patterns, review automation). It complements this repo’s autonomous-agent catalog without duplicating agent entries.
+Adds a link to **Awesome AI Coding** — a CC0 list (**174** curated installs, `data/entries.yaml` + daily metrics) focused on what builders install for AI-assisted coding (editors, first-party MCPs, agent SDKs, memory/rules patterns, review automation). It complements this repo’s autonomous-agent catalog without duplicating agent entries.
 
 ## Checklist
 
