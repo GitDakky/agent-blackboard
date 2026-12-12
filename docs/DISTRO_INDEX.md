@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T21:30Z · Timer `github-1m-stars` (Smithery @ **153**)
+**Updated:** 2026-12-12T21:40Z · Timer `github-1m-stars` (+8 entry batch @ **161**)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -19,7 +19,7 @@ Do **not** open awesome-list PRs or Show HN until About matches the README pitch
 
 ## Awesome-list PRs (Phase 1)
 
-Polished as a set @ **19:50Z**; count synced @ **20:50Z** — all four cite **153** tools on `main`; open after About fix.
+Polished as a set @ **19:50Z**; count synced @ **21:40Z** — all four cite **161** tools on `main`; open after About fix.
 
 | Audience | Target repo | Paste doc |
 |----------|-------------|-----------|
