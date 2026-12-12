@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T20:00Z:** `main` @ **`59b2be4`** — **146** tools. Timer lever: **Quora distro** — [`docs/QUORA.md`](docs/QUORA.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` (`ac7a2d3` / `778d162` / `0d09c8c` chain) — **no** entry batch (19:40Z, <1h) · **no** metrics refresh (<30m since 19:42) · **no** awesome PR dup (19:50Z) · stars **1** · About PATCH still **403**.
+**Update — 2026-12-12T20:10Z:** `main` @ **`24e6ded`** → metrics push pending — **146** tools. Timer lever: **`refresh-metrics.sh` + README/LEADERBOARD** (`2026-12-12T20:11:22Z`) + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (19:40Z, <1h) · **no** Quora dup (20:00Z, <1h) · **no** awesome PR dup (19:50Z) · stars **1** · About PATCH still **403**.
+
+**Prior — 2026-12-12T20:00Z:** **`24e6ded`** — **146** tools. Timer lever: **Quora distro** — [`docs/QUORA.md`](docs/QUORA.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` (`ac7a2d3` / `778d162` / `0d09c8c` / `59b2be4` chain) — **no** entry batch (19:40Z, <1h) · **no** metrics refresh (<30m since 19:42) · **no** awesome PR dup (19:50Z) · stars **1** · About PATCH still **403**.
 
 **Prior — 2026-12-12T19:50Z:** **`8465006`** — **146** tools. Timer lever: **awesome PR batch polish** — [`AWESOME_MCP_PR.md`](docs/AWESOME_MCP_PR.md) · [`AWESOME_CURSORRULES_PR.md`](docs/AWESOME_CURSORRULES_PR.md) · [`AWESOME_AGENTIC_PR.md`](docs/AWESOME_AGENTIC_PR.md) · [`AWESOME_README_PR.md`](docs/AWESOME_README_PR.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (19:40Z, <1h) · **no** metrics refresh (<30m since 19:42) · **no** Lobsters dup (19:30Z) · stars **1** · About PATCH still **403**.
 
@@ -26,7 +28,7 @@
 
 ---
 
-**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **146** · **GitHub-star tracked:** 106 · **Metrics:** `2026-12-12T19:41:36Z`
+**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **146** · **GitHub-star tracked:** 106 · **Metrics:** `2026-12-12T20:11:22Z`
 
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
@@ -70,4 +72,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`8775517`** → sync @ 20:00Z ship
+**CG-Labs:** branch `cursor/github-1m-quora-20z-df8d` parent **`8d5f4e3`** → sync @ 20:10Z ship

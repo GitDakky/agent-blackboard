@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-12T19:41:36Z` (timer @ 19:40Z) · **146** entries · **106** tracked repos.
+**Last metrics refresh:** `2026-12-12T20:11:22Z` (timer @ 20:10Z) · **146** entries · **106** tracked repos.
 
-**Last distro lever (@ 20:00Z):** Quora — [`QUORA.md`](QUORA.md) (contextual answers; **146** tools cited).
+**Last lever (@ 20:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) regen — **no** entry batch (19:40Z, <1h) · **no** Quora dup (20:00Z, <1h).
+
+**Prior distro (@ 20:00Z):** Quora — [`QUORA.md`](QUORA.md) (contextual answers; **146** tools cited).
 
 **Prior (@ 19:50Z):** awesome-list PR batch — all four [`AWESOME_*_PR.md`](AWESOME_MCP_PR.md) docs aligned to **146** tools.
 
