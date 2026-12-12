@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T18:20Z:** `main` @ **`9ab23eb`** — **130** tools. Timer lever: **`refresh-metrics.sh`** + README/`LEADERBOARD.md` regen (`2026-12-12T18:21:14Z`) + `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (17:40Z, ~40m <1h) · **no** Telegram/Slack dup (18:10Z) · About PATCH still **403** on integration.
+**Update — 2026-12-12T18:30Z:** `main` @ ship SHA pending — **130** tools. Timer lever: **Mastodon + Threads** — `docs/MASTODON.md`, `docs/THREADS.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` — **no** entry batch (17:40Z, 50m <1h) · **no** metrics refresh (18:21Z, <30m) · About PATCH still **403** on integration.
+
+**Prior — 2026-12-12T18:20Z:** `9ab23eb` — metrics regen (`2026-12-12T18:21:14Z`) + `SHARE` / `ISSUE_12_STATUS`.
 
 **Prior — 2026-12-12T18:10Z:** `116e055` — Telegram + Slack (`docs/TELEGRAM.md`, `docs/SLACK.md`).
 
@@ -11,6 +13,8 @@
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
 **Last entry batch (17:40Z):** Trae, RAGFlow, LanceDB, Devika, Helicone, Stagehand, Graphiti, Codegen.
+
+**New distro (18:30Z):** [`docs/MASTODON.md`](docs/MASTODON.md) · [`docs/THREADS.md`](docs/THREADS.md)
 
 **Prior distro (18:10Z):** [`docs/TELEGRAM.md`](docs/TELEGRAM.md) · [`docs/SLACK.md`](docs/SLACK.md)
 
@@ -32,4 +36,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)
+**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`552ff96`** — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)
