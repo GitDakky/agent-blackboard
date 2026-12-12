@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T20:50Z · Timer `github-1m-stars` (awesome-list PR count sync @ **153**)
+**Updated:** 2026-12-12T21:00Z · Timer `github-1m-stars` (GitHub Sponsors checklist @ **153**)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -56,6 +56,7 @@ Polished as a set @ **19:50Z**; count synced @ **20:50Z** — all four cite **15
 | Quora | [`QUORA.md`](QUORA.md) | Contextual answers only; **≥48h** vs blog trilogy duplicate hook |
 | Podcast guest pitches | [`PODCAST_OUTREACH.md`](PODCAST_OUTREACH.md) | **After** About fix; **≥1 week** vs duplicate Show HN story |
 | Cursor Directory / showcase | [`CURSOR_DIRECTORY.md`](CURSOR_DIRECTORY.md) | **After** About fix; **≥24h** vs duplicate HN/X hook |
+| GitHub Sponsors + `FUNDING.yml` | [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md) | **After** About fix; funds ops, not paid list slots |
 
 ## Ops & metrics (Phase 3)
 

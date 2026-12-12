@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T20:50Z (timer `github-1m-stars`) — awesome-list PR drafts synced to **153** tools; ready after About fix.
+**Refreshed:** 2026-12-12T21:00Z (timer `github-1m-stars`) — Sponsors checklist [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md); **153** tools; ready after About fix.
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 

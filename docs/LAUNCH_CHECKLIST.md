@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-12T20:42:49Z` (timer @ 20:40Z) · **153** entries · **113** tracked repos.
 
-**Last lever (@ 20:50Z):** awesome-list PR count sync — all four [`AWESOME_*_PR.md`](AWESOME_MCP_PR.md) @ **153** tools + `DISTRO_INDEX` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h) · **no** metrics refresh (<30m since 20:42) · **no** full awesome batch dup (19:50Z; count-only refresh).
+**Last lever (@ 21:00Z):** GitHub Sponsors — [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h; next eligible **21:40Z**) · **no** metrics refresh (<30m since 20:42) · **no** awesome PR dup (20:50Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 20:50Z):** awesome-list PR count sync — all four [`AWESOME_*_PR.md`](AWESOME_MCP_PR.md) @ **153** tools + `DISTRO_INDEX` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h) · **no** metrics refresh (<30m since 20:42) · **no** full awesome batch dup (19:50Z; count-only refresh).
 
 **Prior (@ 20:40Z):** +7 entry batch (Qdrant, Tavily, Crawl4AI, Braintrust, AgentOps, Cognee, Arcade MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) — **no** Cursor Directory dup (20:30Z, <1h) · **no** podcast dup (20:20Z, <1h).
 
@@ -33,6 +35,7 @@ Distribution beats catalog length. Do these **in order**.
 - [ ] **About + topics** — paste [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) (API must **not** say Postgres blackboard).
 - [ ] **Social preview** (optional) — dark gradient + “Awesome AI Coding” per `GITHUB_ABOUT.md`.
 - [ ] **Rename** (optional) — Settings → `awesome-ai-coding` per [`RENAME_AND_SHIP.md`](../RENAME_AND_SHIP.md).
+- [ ] **GitHub Sponsors** (optional) — profile + `FUNDING.yml` per [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md) (**after** About fix).
 
 ## Phase 1 — Paste-ready PRs (no code change)
 
