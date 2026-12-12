@@ -2,9 +2,9 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ shipping — **168** tools, **128** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`2b390469`** — **168** tools, **128** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
-| **Stars** | **1** · **Forks** **0** · gap **999,999** · `main` shipping @ 22:40Z (was **`3912b0e`**) |
+| **Stars** | **1** · **Forks** **0** · gap **999,999** · `main` **`2b390469`** |
 | **GitHub About** | Still **Postgres blackboard** in API (`topics: []`, PATCH **403**) — owner paste per `docs/GITHUB_ABOUT.md` / rollup `docs/LAUNCH_BLOCKERS.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
