@@ -45,6 +45,8 @@ Distribution beats catalog length. Do these **in order**.
 - [ ] **Threads** — [`THREADS.md`](THREADS.md) (single post; **after** About fix).
 - [ ] **TikTok** — [`TIKTOK.md`](TIKTOK.md) (one short video; **≥24h** after IG Reels dup).
 - [ ] **Instagram** — [`INSTAGRAM.md`](INSTAGRAM.md) (carousel or Reels; link in bio).
+- [ ] **GitHub Discussions** — [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) (enable feature; pin announcement; **after** About fix).
+- [ ] **Stack Overflow** — [`STACKOVERFLOW.md`](STACKOVERFLOW.md) (contextual answers only; disclose affiliation).
 - [ ] **Issue #12** — paste [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md); reply **shipped** in Cursor automation thread.
 
 ## Phase 3 — Maintain
