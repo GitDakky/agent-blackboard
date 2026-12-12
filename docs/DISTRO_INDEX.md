@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T18:00Z · Timer `github-1m-stars`
+**Updated:** 2026-12-12T18:10Z · Timer `github-1m-stars`
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -39,6 +39,8 @@ Do **not** open awesome-list PRs or Show HN until About matches the README pitch
 | Newsletter / Substack | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) | Not same hour as Show HN |
 | Discord | [`DISCORD.md`](DISCORD.md) | One channel per server; read self-promo rules |
 | YouTube Community | [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) | After About fix; image + caption |
+| Telegram | [`TELEGRAM.md`](TELEGRAM.md) | One group/channel; read self-promo rules |
+| Slack | [`SLACK.md`](SLACK.md) | One channel per workspace; threads for Q&A |
 
 ## Ops & metrics (Phase 3)
 

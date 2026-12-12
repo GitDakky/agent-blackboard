@@ -1,6 +1,6 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T18:00Z:** `main` @ **`c92e955`** — **130** tools. Timer lever: **awesome-mcp PR paste** (`docs/AWESOME_MCP_PR.md`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (17:40Z, ~20m <1h) · **no** metrics refresh (17:41Z, <30m) · **no** Discord/YT dup (17:50Z) · About PATCH still **403** on integration.
+**Update — 2026-12-12T18:10Z:** `main` @ **`fc4a645`** — **130** tools. Timer lever: **Telegram + Slack** (`docs/TELEGRAM.md`, `docs/SLACK.md`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (17:40Z, ~30m <1h) · **no** metrics refresh (17:41Z, ~29m <30m) · **no** awesome-mcp dup (18:00Z) · About PATCH still **403** on integration.
 
 ---
 
@@ -9,6 +9,8 @@
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
 **Last entry batch (17:40Z):** Trae, RAGFlow, LanceDB, Devika, Helicone, Stagehand, Graphiti, Codegen.
+
+**Prior distro (18:10Z):** [`docs/TELEGRAM.md`](docs/TELEGRAM.md) · [`docs/SLACK.md`](docs/SLACK.md)
 
 **Prior distro (18:00Z):** [`docs/AWESOME_MCP_PR.md`](docs/AWESOME_MCP_PR.md) — punkpeye/awesome-mcp-servers companion link (after About fix).
 
