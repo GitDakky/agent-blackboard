@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T20:30Z:** `main` @ **`13af295`** — **146** tools. Timer lever: **Cursor Directory** — [`docs/CURSOR_DIRECTORY.md`](docs/CURSOR_DIRECTORY.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (19:40Z, <1h; eligible **20:40Z**) · **no** metrics refresh (<30m since 20:11) · **no** podcast dup (20:20Z, <1h) · **no** metrics-only dup (20:10Z, <1h) · stars **1** · About PATCH still **403** (`topics: []`, description *Postgres blackboard*).
+**Update — 2026-12-12T20:40Z:** `main` @ **`55012f8`** (pre-ship) — **153** tools. Timer lever: **+7 entry batch** (Qdrant, Tavily, Crawl4AI, Braintrust, AgentOps, Cognee, Arcade MCP) + `refresh-metrics.sh` + README/`LEADERBOARD` (`2026-12-12T20:42:49Z`) + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** Cursor Directory dup (20:30Z, <1h) · **no** podcast dup (20:20Z, <1h) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About PATCH still **403** (`topics: []`, description *Postgres blackboard*).
+
+**Prior — 2026-12-12T20:30Z:** **`c8dea90`** — **146** tools. Timer lever: **Cursor Directory** — [`docs/CURSOR_DIRECTORY.md`](docs/CURSOR_DIRECTORY.md) — **no** entry batch · stars **1**.
 
 **Prior — 2026-12-12T20:20Z:** **`4c8ed3e`** — **146** tools. Timer lever: **podcast outreach** — [`docs/PODCAST_OUTREACH.md`](docs/PODCAST_OUTREACH.md) — **no** entry batch · **no** metrics refresh · stars **1**.
 
@@ -32,11 +34,13 @@
 
 ---
 
-**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **146** · **GitHub-star tracked:** 106 · **Metrics:** `2026-12-12T20:11:22Z`
+**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **153** · **GitHub-star tracked:** 113 · **Metrics:** `2026-12-12T20:42:49Z`
 
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
-**Last entry batch (19:40Z):** Skyvern, Browserbase, Guardrails AI, HumanLayer, Eliza, Unstructured, Weaviate, CAMEL.
+**Last entry batch (20:40Z):** Qdrant, Tavily, Crawl4AI, Braintrust, AgentOps, Cognee, Arcade MCP.
+
+**Prior entry batch (19:40Z):** Skyvern, Browserbase, Guardrails AI, HumanLayer, Eliza, Unstructured, Weaviate, CAMEL.
 
 **Prior entry batch (18:40Z):** Promptfoo, Arize Phoenix, Opik, Daytona, Steel Browser, Pydantic Logfire, Marvin, Ultravox.
 

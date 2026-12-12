@@ -2,18 +2,58 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ shipping — **138** tools, **98** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ shipping — **153** tools, **113** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
-| **Stars** | **1** · **Forks** **0** · gap **999,999** · `main` **`84751a7`** |
+| **Stars** | **1** · **Forks** **0** · gap **999,999** · `main` **`55012f8`** (pre-ship) |
 | **GitHub About** | Still **Postgres blackboard** in API (PATCH **403**) — owner paste per `docs/GITHUB_ABOUT.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
 | **Rename** | User: **Settings → General → `awesome-ai-coding`** + description/topics (`RENAME_AND_SHIP.md`; API PATCH **403** on integration) |
 
+## Timer `github-1m-stars` @ 2026-12-12T20:40Z
+
+- **Verified:** `main` @ `55012f8` — **146** tools pre-batch, **106** tracked, stars **1**, forks **0**; About API: description *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`); metrics `2026-12-12T20:11:22Z` (>30m); last entry batch **19:40Z** (≥1h, eligible).
+- **Action:** +7 entries (Qdrant, Tavily, Crawl4AI, Braintrust, AgentOps, Cognee, Arcade MCP) + `refresh-metrics.sh` + README/`LEADERBOARD` (`2026-12-12T20:42:49Z`) + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** Cursor Directory dup (20:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged) → MCP `push_files` GitDakky (batch + status) · CG-Labs **`cursor/agent-blackboard-temporal-5f07`** @ `a68a9d1` parent → sync (if granted).
+
+## Timer `github-1m-stars` @ 2026-12-12T20:30Z
+
+- **Verified:** `main` @ `4c8ed3e` — **146** tools, **106** tracked, stars **1**, forks **0**; About API: description *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`); metrics `2026-12-12T20:11:22Z` (~19m, <30m); last entry batch **19:40Z** (<1h; eligible **20:40Z**); podcast lever **20:20Z** (<1h).
+- **Action:** **Cursor Directory** — `docs/CURSOR_DIRECTORY.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (<1h) · **no** metrics refresh (<30m) · **no** podcast dup (<1h) · **no** STARS_HISTORY row (stars unchanged) → MCP `push_files` GitDakky **`e334794`** + **`b083da4`** + **`5483513`** + **`13af295`** + **`c8dea90`** · CG-Labs **`f49af1e`** parent → sync shipping.
+
+## Timer `github-1m-stars` @ 2026-12-12T20:20Z
+
+- **Verified:** `main` @ `443d22d` — **146** tools, **106** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`); metrics `2026-12-12T20:11:22Z` (~9m, <30m); last entry batch **19:40Z** (<1h); metrics lever **20:10Z** (<1h).
+- **Action:** **Podcast outreach** — `docs/PODCAST_OUTREACH.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (<1h) · **no** metrics refresh (<30m) · **no** Quora dup (<1h) · **no** STARS_HISTORY row (stars unchanged) → MCP `push_files` GitDakky **`49207a4`** + **`c566186`** + **`48a6d20`** + **`4c8ed3e`** · CG-Labs **`96e3131`** (parent **`558f51a`**) → sync.
+
+## Timer `github-1m-stars` @ 2026-12-12T20:10Z
+
+- **Verified:** `main` @ `24e6ded` — **146** tools, **106** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`); metrics `2026-12-12T19:42:37Z` (~28m, **≥28m**); last entry batch **19:40Z** (<1h); Quora distro **20:00Z** (<1h).
+- **Action:** `refresh-metrics.sh` + README/`LEADERBOARD.md` regen (`2026-12-12T20:11:22Z`) + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (<1h) · **no** Quora dup (<1h) · **no** STARS_HISTORY row (stars unchanged) → MCP `push_files` GitDakky **`90b8c22`** + **`8b2c7ce`** + **`5f7a56f`** + **`443d22d`** · CG-Labs **`c1127fe`** (parent **`8d5f4e3`**) → sync.
+
+## Timer `github-1m-stars` @ 2026-12-12T20:00Z
+
+- **Verified:** `main` @ `8465006` — **146** tools, **106** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`); metrics `2026-12-12T19:42:37Z` (~18m, <30m); last entry batch **19:40Z** (<1h); awesome PR polish **19:50Z**.
+- **Action:** **Quora distro** — `docs/QUORA.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (<1h) · **no** metrics refresh (<30m since 19:42) · **no** awesome PR dup (19:50Z) · **no** STARS_HISTORY row (stars unchanged) → MCP `push_files` GitDakky **`ac7a2d3`** + **`778d162`** + **`0d09c8c`** + **`59b2be4`** + **`24e6ded`** · CG-Labs parent **`8775517`** → sync.
+
+## Timer `github-1m-stars` @ 2026-12-12T19:50Z
+
+- **Verified:** `main` @ `8c121ea` — **146** tools, **106** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`); metrics `2026-12-12T19:41:36Z` (~9m, <30m); last entry batch **19:40Z** (<1h).
+- **Action:** **awesome PR batch polish** — `AWESOME_MCP_PR.md`, `AWESOME_CURSORRULES_PR.md`, `AWESOME_AGENTIC_PR.md`, `AWESOME_README_PR.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (<1h) · **no** metrics refresh (<30m) · **no** awesome-mcp-only dup as sole lever (18:00Z; this is full batch @ **146**) → MCP `push_files` GitDakky **`0531822`** + **`4ab5cf2`** + **`96deb34`** + **`8465006`** · CG-Labs parent **`a34be0a`** → sync.
+
+## Timer `github-1m-stars` @ 2026-12-12T19:40Z
+
+- **Verified:** `main` @ `49c4bce` — **138** tools, **98** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`, `has_discussions: false`); entry batch eligible (≥1h since 18:40Z).
+- **Action:** +8 entries (Skyvern, Browserbase, Guardrails AI, HumanLayer, Eliza, Unstructured, Weaviate, CAMEL) + `refresh-metrics.sh` + README/`LEADERBOARD` regen (`2026-12-12T19:42:37Z`) + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** Lobsters dup (19:30Z) · **no** STARS_HISTORY row (stars unchanged) → MCP `push_files` GitDakky **`b9fd0f1`** + **`5e8b030`** · CG-Labs parent **`5950088`** → sync.
+
+## Timer `github-1m-stars` @ 2026-12-12T19:30Z
+
+- **Verified:** `main` @ `a77b0a9` — **138** tools, **98** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`, `has_discussions: false`); metrics `2026-12-12T19:11:35Z` (~19m, <30m).
+- **Action:** **STARS_HISTORY.md** goal log + **Lobsters / Indie Hackers** — `docs/STARS_HISTORY.md`, `docs/LOBSTERS.md`, `docs/INDIEHACKERS.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (18:40Z, 50m <1h; eligible **19:40Z**) · **no** metrics refresh (<30m) · **no** Medium/Hashnode dup (19:20Z) → MCP `push_files` GitDakky **`7281956`** + **`a8a88a8`** + **`49c4bce`** · CG-Labs parent **`02a8fd7`** → sync.
+
 ## Timer `github-1m-stars` @ 2026-12-12T19:20Z
 
 - **Verified:** `main` @ `fb9207d` — **138** tools, **98** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`, `has_discussions: false`); metrics `2026-12-12T19:11:35Z` (~9m, <30m).
-- **Action:** **Medium + Hashnode + Dev.to polish** — `docs/MEDIUM.md`, `docs/HASHNODE.md`, `docs/DEVTO.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (18:40Z, 40m <1h) · **no** metrics refresh (<30m) · **no** GH Discussions/SO dup (19:00Z) → MCP `push_files` GitDakky **`8526b0c`** + **`84751a7`** · CG-Labs parent **`9db7220`** → sync.
+- **Action:** **Medium + Hashnode + Dev.to polish** — `docs/MEDIUM.md`, `docs/HASHNODE.md`, `docs/DEVTO.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (18:40Z, 40m <1h) · **no** metrics refresh (<30m) · **no** GH Discussions/SO dup (19:00Z) → MCP `push_files` GitDakky **`8526b0c`** + **`84751a7`** + **`a77b0a9`** · CG-Labs parent **`9db7220`** → sync.
 
 ## Timer `github-1m-stars` @ 2026-12-12T19:10Z
 
@@ -168,5 +208,5 @@ python3 -c "import yaml,urllib.request; d=yaml.safe_load(urllib.request.urlopen(
 ## Temporal rebuild ([Temporal awesome list expansion](bc-6c148af9-9016-5f57-8c7e-e3cf4c0d5f07))
 
 - **Live:** [README](https://github.com/GitDakky/agent-blackboard/blob/main/README.md) · [LEADERBOARD.md](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) · [DAILY_REFRESH.md](https://github.com/GitDakky/agent-blackboard/blob/main/DAILY_REFRESH.md)
-- **CG-Labs mirror:** branch `cursor/agent-blackboard-temporal-5f07` parent **`9db7220`** → `awesome-ai-coding-ship/` + root `CLOUD_PUSH_STATUS.md` (sync @ 19:20Z)
+- **CG-Labs mirror:** branch `cursor/agent-blackboard-temporal-5f07` parent **`f49af1e`** → `awesome-ai-coding-ship/` + root `CLOUD_PUSH_STATUS.md` (sync @ 20:30Z)
 - **Cron:** `.github/workflows/daily-metrics.yml` (first run pending 06:15 UTC)

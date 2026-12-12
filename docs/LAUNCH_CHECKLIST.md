@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-12T20:11:22Z` (timer @ 20:10Z) · **146** entries · **106** tracked repos.
+**Last metrics refresh:** `2026-12-12T20:42:49Z` (timer @ 20:40Z) · **153** entries · **113** tracked repos.
 
-**Last lever (@ 20:30Z):** Cursor Directory listing — [`CURSOR_DIRECTORY.md`](CURSOR_DIRECTORY.md) — **no** entry batch (19:40Z, <1h; eligible **20:40Z**) · **no** metrics refresh (<30m since 20:11) · **no** podcast dup (20:20Z, <1h).
+**Last lever (@ 20:40Z):** +7 entry batch (Qdrant, Tavily, Crawl4AI, Braintrust, AgentOps, Cognee, Arcade MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) — **no** Cursor Directory dup (20:30Z, <1h) · **no** podcast dup (20:20Z, <1h).
+
+**Prior (@ 20:30Z):** Cursor Directory listing — [`CURSOR_DIRECTORY.md`](CURSOR_DIRECTORY.md).
 
 **Prior (@ 20:20Z):** Podcast guest outreach — [`PODCAST_OUTREACH.md`](PODCAST_OUTREACH.md).
 
