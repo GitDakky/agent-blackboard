@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T21:00Z:** `main` @ **`acd63bd`** — **153** tools. Timer lever: **GitHub Sponsors** — [`docs/GITHUB_SPONSORS.md`](docs/GITHUB_SPONSORS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h; next eligible **21:40Z**) · **no** metrics refresh (<30m since 20:42) · **no** awesome PR dup (20:50Z, <1h) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About API: *Postgres blackboard*, `topics: []`, `has_discussions: false`.
+**Update — 2026-12-12T21:10Z:** `main` @ **`9fc26e3`** (prior tip) — **153** tools. Timer lever: **`refresh-metrics.sh` + README/LEADERBOARD** (`2026-12-12T21:11:37Z`) + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h; next eligible **21:40Z**) · **no** sponsors dup (21:00Z, <1h) · **no** awesome PR dup (20:50Z, <1h) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About API: *Durable shared Postgres memory…*, `topics: []`, `has_discussions: false`.
+
+**Prior — 2026-12-12T21:00Z:** `main` @ **`f356f5e`** — **153** tools. Timer lever: **GitHub Sponsors** — [`docs/GITHUB_SPONSORS.md`](docs/GITHUB_SPONSORS.md) — **no** entry batch · **no** metrics refresh (<28m since 20:42) · stars **1**.
 
 **Prior — 2026-12-12T20:50Z:** `main` @ **`91bdc7f`** — **153** tools. Timer lever: **awesome-list PR count sync** — all four [`AWESOME_*_PR.md`](docs/AWESOME_MCP_PR.md) @ **153** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h) · **no** metrics refresh (<30m since 20:42) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About PATCH still **403** (`topics: []`, description *Postgres blackboard*).
 
@@ -38,7 +40,7 @@
 
 ---
 
-**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **153** · **GitHub-star tracked:** 113 · **Metrics:** `2026-12-12T20:42:49Z`
+**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **153** · **GitHub-star tracked:** 113 · **Metrics:** `2026-12-12T21:11:37Z`
 
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 

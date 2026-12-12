@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T21:00Z (timer `github-1m-stars`) — Sponsors checklist [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md); **153** tools; ready after About fix.
+**Refreshed:** 2026-12-12T21:10Z (timer `github-1m-stars`) — metrics/README/[`LEADERBOARD.md`](../LEADERBOARD.md) regen `2026-12-12T21:11:37Z`; **153** tools; ready after About fix.
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
