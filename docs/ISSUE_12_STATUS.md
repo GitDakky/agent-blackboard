@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T19:30Z:** `main` @ **`7281956`** (ships `7281956` + status) — **138** tools. Timer lever: **STARS_HISTORY.md** goal log + **Lobsters / Indie Hackers** (`docs/LOBSTERS.md`, `docs/INDIEHACKERS.md`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` — **no** entry batch (18:40Z, 50m <1h; next eligible **19:40Z**) · **no** metrics refresh (<30m, last `19:11:35Z`) · **no** Medium/Hashnode dup (19:20Z) · **98** tracked · About PATCH still **403** · `has_discussions: false`.
+**Update — 2026-12-12T19:40Z:** `main` @ shipping — **146** tools. Timer lever: **+8 entry batch** (Skyvern, Browserbase, Guardrails AI, HumanLayer, Eliza, Unstructured, Weaviate, CAMEL) + metrics regen (`2026-12-12T19:41:36Z`) + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** Lobsters dup (19:30Z) · **no** STARS_HISTORY row (stars unchanged @ **1**) · **106** tracked · About PATCH still **403** · `has_discussions: false`.
+
+**Prior — 2026-12-12T19:30Z:** `49c4bce` — STARS_HISTORY + Lobsters / Indie Hackers (`7281956` / `a8a88a8` chain) — **138** tools.
 
 **Prior — 2026-12-12T19:20Z:** `84751a7` — Medium + Hashnode + Dev.to polish (`8526b0c` chain).
 
@@ -20,15 +22,17 @@
 
 ---
 
-**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **138** · **GitHub-star tracked:** 98 · **Metrics:** `2026-12-12T19:11:35Z`
+**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **146** · **GitHub-star tracked:** 106 · **Metrics:** `2026-12-12T19:41:36Z`
 
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
-**Last entry batch (18:40Z):** Promptfoo, Arize Phoenix, Opik, Daytona, Steel Browser, Pydantic Logfire, Marvin, Ultravox.
+**Last entry batch (19:40Z):** Skyvern, Browserbase, Guardrails AI, HumanLayer, Eliza, Unstructured, Weaviate, CAMEL.
+
+**Prior entry batch (18:40Z):** Promptfoo, Arize Phoenix, Opik, Daytona, Steel Browser, Pydantic Logfire, Marvin, Ultravox.
 
 **Prior entry batch (17:40Z):** Trae, RAGFlow, LanceDB, Devika, Helicone, Stagehand, Graphiti, Codegen.
 
-**Distro (19:30Z):** [`docs/STARS_HISTORY.md`](docs/STARS_HISTORY.md) · [`docs/LOBSTERS.md`](docs/LOBSTERS.md) · [`docs/INDIEHACKERS.md`](docs/INDIEHACKERS.md)
+**Prior distro (19:30Z):** [`docs/STARS_HISTORY.md`](docs/STARS_HISTORY.md) · [`docs/LOBSTERS.md`](docs/LOBSTERS.md) · [`docs/INDIEHACKERS.md`](docs/INDIEHACKERS.md)
 
 **Prior distro (19:20Z):** [`docs/MEDIUM.md`](docs/MEDIUM.md) · [`docs/HASHNODE.md`](docs/HASHNODE.md) · [`docs/DEVTO.md`](docs/DEVTO.md) (polish)
 
@@ -58,4 +62,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`02a8fd7`** → sync after ship
+**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`5950088`** → synced @ 19:40Z ship
