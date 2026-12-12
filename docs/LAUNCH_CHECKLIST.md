@@ -26,6 +26,9 @@ Distribution beats catalog length. Do these **in order**.
 ## Phase 2 — Show HN + social
 
 - [ ] **HN** — full draft [`HACKER_NEWS.md`](HACKER_NEWS.md) · short copy [`SHARE.md`](SHARE.md) (Tue–Thu AM US ET; **after** About fix).
+- [ ] **Reddit** — [`REDDIT.md`](REDDIT.md) (one sub; **≥24h** before next sub).
+- [ ] **Product Hunt** — [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) (after About + optional social preview).
+- [ ] **Dev.to** — [`DEVTO.md`](DEVTO.md) (canonical + tags).
 - [ ] **Issue #12** — paste [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md); reply **shipped** in Cursor automation thread.
 
 ## Phase 3 — Maintain

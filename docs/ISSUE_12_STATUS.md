@@ -1,6 +1,6 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T16:40Z:** `main` @ `37a3307` — **122** tools (+8). Timer lever: **entry batch** (≥1h since 15:40Z) — Dify, Langfuse, BAML, Chainlit, Kilo Code, TaskWeaver, Chroma, Zep · **no** HN doc (dedupe 16:30Z) · About PATCH still **403** on integration.
+**Update — 2026-12-12T16:50Z:** `main` @ `c21b98c` — **122** tools. Timer lever: **distribution** (REDDIT, PRODUCT_HUNT, DEVTO paste docs) — **no** entry batch (dedupe 16:40Z, <1h) · **no** metrics-only (dedupe 16:41Z) · **no** HN doc (dedupe 16:30Z) · About PATCH still **403** on integration.
 
 ---
 
@@ -9,6 +9,8 @@
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
 **Last entry batch (16:40Z):** Dify, Langfuse, BAML, Chainlit, Kilo Code, TaskWeaver, Chroma, Zep.
+
+**New launch docs (16:50Z):** [`docs/REDDIT.md`](docs/REDDIT.md) · [`docs/PRODUCT_HUNT.md`](docs/PRODUCT_HUNT.md) · [`docs/DEVTO.md`](docs/DEVTO.md) · updated [`docs/SHARE.md`](docs/SHARE.md) / [`docs/LAUNCH_CHECKLIST.md`](docs/LAUNCH_CHECKLIST.md)
 
 **Prior batch (15:40Z):** OpenAI Codex CLI, DeerFlow, Google ADK, Auto-GPT, Letta, Portkey, PR-Agent, Promptflow.
 
@@ -20,4 +22,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent `ffd469c` — staging mirror + `CLOUD_PUSH_STATUS.md` (sync @ 16:40Z)
+**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)

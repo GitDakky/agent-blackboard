@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T16:30Z (timer `github-1m-stars`) — ready to paste after About fix.
+**Refreshed:** 2026-12-12T16:50Z (timer `github-1m-stars`) — ready to paste after About fix.
 
 **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
@@ -29,10 +29,16 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 
 **Do not:** ask for stars in the title; brigade upvotes; cross-post the same text to ten subs in one hour.
 
-## Reddit / X (optional)
+## Reddit / Product Hunt / Dev.to
 
-- r/cursor, r/LocalLLaMA, r/programming — one thread, link only, no duplicate essay.
-- X: single post + pin; thread the MCP table screenshot if you have one.
+| Channel | Paste-ready doc |
+|---------|-----------------|
+| **Reddit** (one sub at a time) | [`REDDIT.md`](REDDIT.md) |
+| **Product Hunt** | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) |
+| **Dev.to** article | [`DEVTO.md`](DEVTO.md) |
+
+- **X:** single post + pin; thread the MCP table screenshot if you have one.
+- Space channels **≥24h** apart; do not duplicate the HN first comment everywhere in one hour.
 
 ## Awesome-list PRs
 
