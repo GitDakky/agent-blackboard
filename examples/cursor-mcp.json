@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "agent-blackboard": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-postgres",
+        "postgresql://blackboard:blackboard@127.0.0.1:5433/blackboard"
+      ]
+    }
+  }
+}
