@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-12T20:11:22Z` (timer @ 20:10Z) · **146** entries · **106** tracked repos.
 
-**Last lever (@ 20:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) regen — **no** entry batch (19:40Z, <1h) · **no** Quora dup (20:00Z, <1h).
+**Last lever (@ 20:20Z):** Podcast guest outreach — [`PODCAST_OUTREACH.md`](PODCAST_OUTREACH.md) — **no** entry batch (19:40Z, <1h) · **no** metrics refresh (<30m since 20:11) · **no** Quora dup (20:00Z, <1h).
+
+**Prior (@ 20:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) regen (`2026-12-12T20:11:22Z`).
 
 **Prior distro (@ 20:00Z):** Quora — [`QUORA.md`](QUORA.md) (contextual answers; **146** tools cited).
 
@@ -58,6 +60,7 @@ Distribution beats catalog length. Do these **in order**.
 - [ ] **Lobsters** — [`LOBSTERS.md`](LOBSTERS.md) (after About fix; **≥24h** vs duplicate HN essay).
 - [ ] **Indie Hackers** — [`INDIEHACKERS.md`](INDIEHACKERS.md) (builder story; **≥24h** after Lobsters if same link).
 - [ ] **Quora** — [`QUORA.md`](QUORA.md) (one genuine answer/day; disclose maintainer).
+- [ ] **Podcast outreach** — [`PODCAST_OUTREACH.md`](PODCAST_OUTREACH.md) (targeted guest pitches; **after** About fix).
 - [ ] **Issue #12** — paste [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md); reply **shipped** in Cursor automation thread.
 
 ## Phase 3 — Maintain
