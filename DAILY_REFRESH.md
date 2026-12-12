@@ -1,0 +1,49 @@
+# Daily refresh
+
+This list is **temporal**: every tool has an **`added`** date, and GitHub **star counts** (plus ↑→↓ **trends**) are refreshed **once per day**.
+
+## Source of truth
+
+| File | Role |
+|------|------|
+| [`data/entries.yaml`](data/entries.yaml) | Canonical entries — names, categories, links, `github` slug (if any), `added: YYYY-MM-DD` |
+| [`data/metrics.json`](data/metrics.json) | Latest star counts keyed by entry `id` |
+| [`data/metrics/snapshots/YYYY-MM-DD.json`](data/metrics/snapshots/) | Historical snapshots for day-over-day trends |
+
+Generated (do not hand-edit):
+
+- [`README.md`](README.md) — category tables: **Name \| Stars \| Added \| Trend \| Link**
+- [`LEADERBOARD.md`](LEADERBOARD.md) — OSS projects ranked by stars
+
+## Run locally
+
+```bash
+# Requires GitHub CLI (`gh auth login`) for star counts
+chmod +x scripts/refresh-metrics.sh scripts/lint-links.sh
+./scripts/refresh-metrics.sh
+python3 scripts/generate-readme.py
+./scripts/lint-links.sh
+```
+
+## Automation
+
+The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-metrics.yml) runs on a **cron** schedule (UTC), executes the scripts above, and opens a commit on `main` when metrics change.
+
+## Adding an entry
+
+1. Append to `data/entries.yaml` with **`added: <today UTC>`**.
+2. Set `github: owner/repo` when the primary OSS repo exists (enables stars + leaderboard).
+3. Run refresh + generate (or wait for the daily Action).
+4. Open a PR; link check must pass.
+
+## Trend arrows
+
+| Symbol | Meaning |
+|--------|---------|
+| `new` | No prior snapshot for this repo |
+| `↑` | More stars than previous snapshot |
+| `→` | Unchanged |
+| `↓` | Fewer stars than previous snapshot |
+| `—` | Not a GitHub-tracked entry |
+
+Commercial and web-only assistants show **—** for stars by design.
