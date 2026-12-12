@@ -1245,3 +1245,54 @@ entries:
     github: neo4j-contrib/mcp-neo4j
     description: Graph queries from MCP clients — map services, deps, and code relationships for architecture agents.
     added: 2026-12-12
+
+  # --- Batch @ 2026-12-12T22:40Z (timer github-1m-stars) ---
+  - id: repomix
+    name: Repomix
+    category: memory_context
+    link: https://github.com/yamadashy/repomix
+    github: yamadashy/repomix
+    description: Pack whole repos into one LLM-friendly file — onboard coding agents without manual tree dumps.
+    added: 2026-12-12
+  - id: gitingest
+    name: Gitingest
+    category: memory_context
+    link: https://github.com/coderamp-labs/gitingest
+    github: coderamp-labs/gitingest
+    description: Turn any GitHub tree into a digest for prompts — fast context for PR review and refactor agents.
+    added: 2026-12-12
+  - id: neon-mcp
+    name: Neon MCP
+    category: mcp_servers
+    link: https://github.com/neondatabase/mcp-server-neon
+    github: neondatabase/mcp-server-neon
+    description: Serverless Postgres branches from MCP — spin dev databases for agent migrations and schema tests.
+    added: 2026-12-12
+  - id: motherduck-mcp
+    name: MotherDuck MCP
+    category: mcp_servers
+    link: https://github.com/motherduckdb/mcp-server-motherduck
+    github: motherduckdb/mcp-server-motherduck
+    description: DuckDB analytics via MCP — query logs and metrics warehouses from IDE agents without SQL clients.
+    added: 2026-12-12
+  - id: sentry-mcp
+    name: Sentry MCP
+    category: mcp_servers
+    link: https://github.com/getsentry/sentry-mcp
+    github: getsentry/sentry-mcp
+    description: Issues, traces, and releases in MCP — let agents triage prod errors while patching code.
+    added: 2026-12-12
+  - id: redis-mcp
+    name: Redis MCP
+    category: mcp_servers
+    link: https://github.com/redis/mcp-redis
+    github: redis/mcp-redis
+    description: Official Redis MCP — search keys, run commands, and debug agent session caches from the IDE.
+    added: 2026-12-12
+  - id: outlines
+    name: Outlines
+    category: agent_frameworks
+    link: https://github.com/dottxt-ai/outlines
+    github: dottxt-ai/outlines
+    description: Structured generation for tool JSON and schemas — reliable function calls in codegen pipelines.
+    added: 2026-12-12
