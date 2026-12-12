@@ -29,6 +29,8 @@ Distribution beats catalog length. Do these **in order**.
 - [ ] **Reddit** — [`REDDIT.md`](REDDIT.md) (one sub; **≥24h** before next sub).
 - [ ] **Product Hunt** — [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) (after About + optional social preview).
 - [ ] **Dev.to** — [`DEVTO.md`](DEVTO.md) (canonical + tags).
+- [ ] **LinkedIn** — [`LINKEDIN.md`](LINKEDIN.md) (feed post; pin if it hits).
+- [ ] **Bluesky** — [`BSKY.md`](BSKY.md) (**≥24h** after identical copy elsewhere).
 - [ ] **Issue #12** — paste [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md); reply **shipped** in Cursor automation thread.
 
 ## Phase 3 — Maintain
