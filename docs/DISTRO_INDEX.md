@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T22:50Z · Timer `github-1m-stars` (HN + Reddit pre-flight @ **168** tools)
+**Updated:** 2026-12-12T23:00Z · Timer `github-1m-stars` (BetaList + community CONTRIBUTING @ **168** tools)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -37,6 +37,7 @@ Polished as a set @ **19:50Z**; count synced @ **22:40Z** — all four cite **16
 | Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | **168**-tool titles + first comment; Tue–Thu AM US ET; **after** About fix |
 | Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | **168**-tool titles + comment; ≥24h between subs; **after** About fix |
 | Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **168**-tool maker draft (refreshed 22:30Z; re-polish after next batch); after About fix; **≥24h** vs duplicate Show HN hook |
+| BetaList | [`BETA_LIST.md`](BETA_LIST.md) | **168**-tool submit draft (23:00Z); after About fix; **≥24h** vs duplicate PH/HN hook |
 | Dev.to | [`DEVTO.md`](DEVTO.md) | Canonical URL + tags |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **≥48h** vs Dev.to if different canonical |
 | Hashnode | [`HASHNODE.md`](HASHNODE.md) | One canonical across trilogy |
