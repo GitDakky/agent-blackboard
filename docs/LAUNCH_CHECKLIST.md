@@ -33,6 +33,8 @@ Distribution beats catalog length. Do these **in order**.
 - [ ] **Reddit** — [`REDDIT.md`](REDDIT.md) (one sub; **≥24h** before next sub).
 - [ ] **Product Hunt** — [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) (after About + optional social preview).
 - [ ] **Dev.to** — [`DEVTO.md`](DEVTO.md) (canonical + tags).
+- [ ] **Medium** — [`MEDIUM.md`](MEDIUM.md) (long-form; **≥48h** vs Dev.to if different canonical).
+- [ ] **Hashnode** — [`HASHNODE.md`](HASHNODE.md) (dev blog; single canonical owner).
 - [ ] **LinkedIn** — [`LINKEDIN.md`](LINKEDIN.md) (feed post; pin if it hits).
 - [ ] **Bluesky** — [`BSKY.md`](BSKY.md) (**≥24h** after identical copy elsewhere).
 - [ ] **X (Twitter)** — [`X_TWITTER.md`](X_TWITTER.md) (single post or short thread; **after** About fix).

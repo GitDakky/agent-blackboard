@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T19:10Z:** `main` @ **`1954710`** (metrics + status; ships `e32df52` + docs) — **138** tools. Timer lever: **`refresh-metrics.sh`** + README/`LEADERBOARD.md` regen (`2026-12-12T19:11:35Z`) + `SHARE` / `LAUNCH_CHECKLIST` — **no** entry batch (18:40Z, 30m <1h) · **no** GH Discussions/SO dup (19:00Z) · **98** tracked repos · About PATCH still **403** · `has_discussions: false`.
+**Update — 2026-12-12T19:20Z:** `main` @ **`8526b0c`** — **138** tools. Timer lever: **Medium + Hashnode + Dev.to polish** — `docs/MEDIUM.md`, `docs/HASHNODE.md`, `docs/DEVTO.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` — **no** entry batch (18:40Z, 40m <1h) · **no** metrics refresh (<30m, last `19:11:35Z`) · **no** GH Discussions/SO dup (19:00Z) · **98** tracked repos · About PATCH still **403** · `has_discussions: false`.
+
+**Prior — 2026-12-12T19:10Z:** `1954710` — metrics regen (`2026-12-12T19:11:35Z`) + `SHARE` / `LAUNCH_CHECKLIST`.
 
 **Prior — 2026-12-12T19:00Z:** `6ab29c9` — GitHub Discussions + Stack Overflow (`docs/GITHUB_DISCUSSIONS.md`, `docs/STACKOVERFLOW.md`).
 
@@ -23,6 +25,8 @@
 **Last entry batch (18:40Z):** Promptfoo, Arize Phoenix, Opik, Daytona, Steel Browser, Pydantic Logfire, Marvin, Ultravox.
 
 **Prior entry batch (17:40Z):** Trae, RAGFlow, LanceDB, Devika, Helicone, Stagehand, Graphiti, Codegen.
+
+**Distro (19:20Z):** [`docs/MEDIUM.md`](docs/MEDIUM.md) · [`docs/HASHNODE.md`](docs/HASHNODE.md) · [`docs/DEVTO.md`](docs/DEVTO.md) (polish)
 
 **Prior distro (19:00Z):** [`docs/GITHUB_DISCUSSIONS.md`](docs/GITHUB_DISCUSSIONS.md) · [`docs/STACKOVERFLOW.md`](docs/STACKOVERFLOW.md)
 
@@ -50,4 +54,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`575d7e93`** — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)
+**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`9db7220`** — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)

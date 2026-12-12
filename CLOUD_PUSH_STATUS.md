@@ -2,13 +2,103 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ `0be8ffc` — **114** tools, **75** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ shipping — **138** tools, **98** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
-| **Stars** | **1** · **Forks** **0** · gap **999,999** |
+| **Stars** | **1** · **Forks** **0** · gap **999,999** · `main` **`8526b0c`** |
 | **GitHub About** | Still **Postgres blackboard** in API (PATCH **403**) — owner paste per `docs/GITHUB_ABOUT.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
 | **Rename** | User: **Settings → General → `awesome-ai-coding`** + description/topics (`RENAME_AND_SHIP.md`; API PATCH **403** on integration) |
+
+## Timer `github-1m-stars` @ 2026-12-12T19:20Z
+
+- **Verified:** `main` @ `fb9207d` — **138** tools, **98** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`, `has_discussions: false`); metrics `2026-12-12T19:11:35Z` (~9m, <30m).
+- **Action:** **Medium + Hashnode + Dev.to polish** — `docs/MEDIUM.md`, `docs/HASHNODE.md`, `docs/DEVTO.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (18:40Z, 40m <1h) · **no** metrics refresh (<30m) · **no** GH Discussions/SO dup (19:00Z) → MCP `push_files` GitDakky **`8526b0c`** · CG-Labs parent **`9db7220`** → sync.
+
+## Timer `github-1m-stars` @ 2026-12-12T19:10Z
+
+- **Verified:** `main` @ `500d2af` — **138** tools, **98** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`, `has_discussions: false`); metrics `2026-12-12T18:41:46Z` (~29m, **≥29m** threshold).
+- **Action:** `refresh-metrics.sh` + README/`LEADERBOARD.md` regen (`2026-12-12T19:11:35Z`) + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (18:40Z, 30m <1h) · **no** GH Discussions/SO dup (19:00Z) → MCP `push_files` GitDakky **`e32df52`** + **`1954710`** · CG-Labs parent **`575d7e93`** → sync.
+
+## Timer `github-1m-stars` @ 2026-12-12T19:00Z
+
+- **Verified:** `main` @ `3b4d453` — **138** tools, **90** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`, `has_discussions: false`); metrics `2026-12-12T18:41:46Z` (~19m, <30m).
+- **Action:** **GitHub Discussions + Stack Overflow** — `docs/GITHUB_DISCUSSIONS.md`, `docs/STACKOVERFLOW.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (18:40Z, 20m <1h) · **no** metrics refresh (<30m) · **no** TikTok/IG dup (18:50Z) → MCP `push_files` GitDakky **`6ab29c9`** (+ status) · CG-Labs parent **`4c223cc`** → sync.
+
+## Timer `github-1m-stars` @ 2026-12-12T18:50Z
+
+- **Verified:** `main` @ `c6b36a6` — **138** tools, **90** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`); metrics `2026-12-12T18:41:46Z` (~9m, <30m).
+- **Action:** **TikTok + Instagram** — `docs/TIKTOK.md`, `docs/INSTAGRAM.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (18:40Z, <1h) · **no** metrics refresh (<30m) · **no** Mastodon/Threads dup (18:30Z) → MCP `push_files` GitDakky **`7c43234`** (+ status) · CG-Labs parent **`fe5ae08`** → sync.
+
+## Timer `github-1m-stars` @ 2026-12-12T18:40Z
+
+- **Verified:** `main` @ `61edfb1` — **130** tools, **90** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`); entry batch eligible (≥1h since 17:40Z).
+- **Action:** +8 entries (Promptfoo, Phoenix, Opik, Daytona, Steel Browser, Logfire, Marvin, Ultravox) + `refresh-metrics.sh` + README/`LEADERBOARD` regen (`2026-12-12T18:41:46Z`) — **no** Mastodon/Threads dup (18:30Z) · **no** metrics-only lever alone → MCP `push_files` GitDakky **`0f12134`** (+ `4613d0a`) · CG-Labs parent **`4762b31`**.
+
+## Timer `github-1m-stars` @ 2026-12-12T18:30Z
+
+- **Verified:** `main` @ `6dde998` — **130** tools, **90** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`); metrics `2026-12-12T18:21:14Z` (~9m, <30m).
+- **Action:** **Mastodon + Threads** — `docs/MASTODON.md`, `docs/THREADS.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (17:40Z, 50m <1h) · **no** metrics refresh (<30m) · **no** metrics dup (18:20Z) → MCP `push_files` GitDakky **`e652636`** · CG-Labs parent **`552ff96`**.
+
+## Timer `github-1m-stars` @ 2026-12-12T18:20Z
+
+- **Verified:** `main` @ `2e2b06b` — **130** tools, **90** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`); metrics `2026-12-12T17:41:21Z` (~39m, **>30m stale**).
+- **Action:** `refresh-metrics.sh` + README/`LEADERBOARD.md` regen (`2026-12-12T18:21:14Z`) + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (17:40Z, ~40m <1h) · **no** Telegram/Slack dup (18:10Z) → MCP `push_files` GitDakky **`49ff3e9`** (+ `9ab23eb`) · CG-Labs parent **`34be2f9`**.
+
+## Timer `github-1m-stars` @ 2026-12-12T18:10Z
+
+- **Verified:** `main` @ `fc4a645` — **130** tools, **90** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`); metrics `2026-12-12T17:41:21Z` (~29m, <30m).
+- **Action:** **Telegram + Slack** — `docs/TELEGRAM.md`, `docs/SLACK.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (17:40Z, <1h) · **no** metrics refresh (<30m) · **no** awesome-mcp dup (18:00Z) → MCP `push_files` GitDakky **`116e055`** · CG-Labs parent `9819675`.
+
+## Timer `github-1m-stars` @ 2026-12-12T18:00Z
+
+- **Verified:** `main` @ `34e239d` — **130** tools, **90** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`); metrics `2026-12-12T17:41:21Z` (~19m, <30m).
+- **Action:** **awesome-mcp PR** — `docs/AWESOME_MCP_PR.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (17:40Z, <1h) · **no** metrics-only · **no** Discord/YT dup (17:50Z) → MCP `push_files` GitDakky `fc4a645` (+ `c92e955`) · CG-Labs parent `bf3732a`.
+
+## Timer `github-1m-stars` @ 2026-12-12T17:50Z
+
+- **Verified:** `main` @ `a1519db` — **130** tools, **90** tracked, stars **1**, forks **0**; About API still Postgres blackboard (`topics: []`); metrics `2026-12-12T17:41:21Z` (~9m, <30m).
+- **Action:** **Discord + YouTube Community** — `docs/DISCORD.md`, `docs/YOUTUBE_COMMUNITY.md` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (17:40Z, <1h) · **no** metrics-only · **no** DISTRO polish dup (17:30Z) → MCP `push_files` GitDakky `34e239d` (+ `400ac6d`) · CG-Labs parent `efd38b4` → `…`.
+
+## Timer `github-1m-stars` @ 2026-12-12T17:40Z
+
+- **Verified:** `main` @ `369c769` — **122** tools, **83** tracked, stars **1**, forks **0**; About API still Postgres blackboard; entry batch eligible (≥1h since 16:40Z).
+- **Action:** +8 entries (Trae, RAGFlow, LanceDB, Devika, Helicone, Stagehand, Graphiti, Codegen) + `refresh-metrics.sh` + README/LEADERBOARD regen (`2026-12-12T17:41:21Z`) — **no** DISTRO_INDEX dup (17:30Z) · **no** metrics-only lever alone → MCP `push_files` GitDakky `a17a777` + CG-Labs parent `0319ac8`.
+
+## Timer `github-1m-stars` @ 2026-12-12T17:30Z
+
+- **Verified:** `main` @ `fb4b422` — **122** tools, **83** tracked, stars **1**, forks **0**; About API still Postgres blackboard; metrics `2026-12-12T17:21:27Z` (~9m, <30m — skip refresh).
+- **Action:** **`docs/DISTRO_INDEX.md`** (catalog all launch docs) + `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (dedupe 16:40Z, ~50m <1h) · **no** metrics-only · **no** X/Newsletter (dedupe 17:10Z) → MCP `push_files` GitDakky `369c769` + CG-Labs parent `edfcd03`.
+
+## Timer `github-1m-stars` @ 2026-12-12T17:20Z
+
+- **Verified:** `main` @ `e3e483a` — **122** tools, **83** tracked, stars **1**, forks **0**; About API still Postgres blackboard; metrics `2026-12-12T16:41:26Z` (~39m, >30m stale).
+- **Action:** `refresh-metrics.sh` + README/LEADERBOARD regen (`2026-12-12T17:21:27Z`) + `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (dedupe 16:40Z, <1h) · **no** X/Newsletter (dedupe 17:10Z) → MCP `push_files` GitDakky `8902489` (+ `fb4b422`) + CG-Labs parent `0d2d482`.
+
+## Timer `github-1m-stars` @ 2026-12-12T17:10Z
+
+- **Verified:** `main` @ `100cf51` — **122** tools, **83** tracked, stars **1**, forks **0**; About API still Postgres blackboard; metrics `2026-12-12T16:41:26Z` (~29m, not >30m).
+- **Action:** **x/newsletter** — `docs/X_TWITTER.md`, `docs/NEWSLETTER_SUBSTACK.md` + `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (dedupe 16:40Z, <1h) · **no** metrics-only · **no** linkedin/bsky (dedupe 17:00Z) → MCP `push_files` GitDakky `e3e483a` + CG-Labs parent `6dd104c`.
+
+## Timer `github-1m-stars` @ 2026-12-12T17:00Z
+
+- **Verified:** `main` @ `9fa5295` — **122** tools, **83** tracked, stars **1**, forks **0**, watchers **1**; About API still Postgres blackboard; metrics `2026-12-12T16:41:26Z`.
+- **Action:** **linkedin/bsky** — `docs/LINKEDIN.md`, `docs/BSKY.md` + `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (dedupe 16:40Z, <1h) · **no** metrics-only (dedupe 16:41Z) · **no** REDDIT/PH/DEVTO (dedupe 16:50Z) → MCP `push_files` GitDakky + CG-Labs parent `529524e`.
+
+## Timer `github-1m-stars` @ 2026-12-12T16:50Z
+
+- **Verified:** `main` @ `c21b98c` — **122** tools, **83** tracked, stars **1**, forks **0**; About API still Postgres blackboard; metrics `2026-12-12T16:41:26Z`.
+- **Action:** **distribution** — `docs/REDDIT.md`, `PRODUCT_HUNT.md`, `DEVTO.md` + `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (dedupe 16:40Z, <1h) · **no** metrics-only (dedupe 16:41Z) · **no** HN (dedupe 16:30Z) → MCP `push_files` GitDakky `9fa5295` + CG-Labs parent `b54482a`.
+
+## Timer `github-1m-stars` @ 2026-12-12T16:40Z
+
+- **Verified:** `main` @ `ad7fa5e` — **114** tools, **75** tracked, stars **1**, forks **0**; About API still Postgres blackboard; metrics `2026-12-12T16:11:09Z`.
+- **Action:** +8 entries (Dify, Langfuse, BAML, Chainlit, Kilo Code, TaskWeaver, Chroma, Zep) + `refresh-metrics.sh` + README/LEADERBOARD regen (`2026-12-12T16:41:26Z`) — **no** HN (dedupe 16:30Z) · **no** metrics-only lever (batch includes refresh) → MCP `push_files` GitDakky `c21b98c` + CG-Labs parent `ffd469c`.
+
+## Timer `github-1m-stars` @ 2026-12-12T16:30Z
+
+- **Verified:** `main` @ `ad7fa5e` (lever ship `3062a87`) — **114** tools, **75** tracked, stars **1**, forks **0**; About API still Postgres blackboard; metrics `2026-12-12T16:11:09Z`.
+- **Action:** **`docs/HACKER_NEWS.md`** (Show HN polish) + `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** metrics-only (dedupe 16:10Z) · **no** entry batch (dedupe 15:40Z, <1h @16:30) · **no** AWESOME_AGENTIC_PR (dedupe 16:20Z) → MCP `push_files` GitDakky + CG-Labs parent `201416b`.
 
 ## Timer `github-1m-stars` @ 2026-12-12T16:20Z
 
@@ -78,5 +168,5 @@ python3 -c "import yaml,urllib.request; d=yaml.safe_load(urllib.request.urlopen(
 ## Temporal rebuild ([Temporal awesome list expansion](bc-6c148af9-9016-5f57-8c7e-e3cf4c0d5f07))
 
 - **Live:** [README](https://github.com/GitDakky/agent-blackboard/blob/main/README.md) · [LEADERBOARD.md](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) · [DAILY_REFRESH.md](https://github.com/GitDakky/agent-blackboard/blob/main/DAILY_REFRESH.md)
-- **CG-Labs mirror:** branch `cursor/agent-blackboard-temporal-5f07` parent `3ee7dce` → `awesome-ai-coding-ship/` + root `CLOUD_PUSH_STATUS.md` (sync @ 16:20Z)
+- **CG-Labs mirror:** branch `cursor/agent-blackboard-temporal-5f07` parent **`9db7220`** → `awesome-ai-coding-ship/` + root `CLOUD_PUSH_STATUS.md` (sync @ 19:20Z)
 - **Cron:** `.github/workflows/daily-metrics.yml` (first run pending 06:15 UTC)
