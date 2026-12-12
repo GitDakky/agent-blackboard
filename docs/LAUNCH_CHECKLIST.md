@@ -4,11 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-12T23:21:53Z` (timer @ 23:20Z) · **168** entries · **128** tracked repos.
+**Last metrics refresh:** `2026-12-12T23:43:07Z` (timer @ 23:40Z) · **174** entries · **134** tracked repos.
 
-**Next entry batch (≥23:40Z, +6 queued):** Notion MCP, Linear MCP, Stripe agent toolkit, Cloudflare MCP, Docker MCP, SQLite MCP (`entries.yaml` — run `refresh-metrics.sh` after land).
+**Last lever (@ 23:40Z):** **+6 entry batch** (Notion MCP, Linear MCP, Stripe Agent Toolkit, Cloudflare MCP, Docker MCP, SQLite MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) (`2026-12-12T23:43:07Z`) + awesome PR count sync @ **174** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** Discord/Slack dup (23:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
 
-**Last lever (@ 23:30Z):** [`DISCORD.md`](DISCORD.md) + [`SLACK.md`](SLACK.md) @ **168** tools (**128** tracked, metrics `2026-12-12T23:21:53Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (22:40Z, <1h; ship queue @ **23:40Z**) · **no** metrics refresh (<28m) · **no** DevCommunity dup (23:10Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+**Prior (@ 23:30Z):** [`DISCORD.md`](DISCORD.md) + [`SLACK.md`](SLACK.md) @ **168** tools (**128** tracked, metrics `2026-12-12T23:21:53Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (22:40Z, <1h; ship queue @ **23:40Z**) · **no** metrics refresh (<28m) · **no** DevCommunity dup (23:10Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 23:20Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) regen (`2026-12-12T23:21:53Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch · **no** DevCommunity dup · **no** STARS_HISTORY row (stars unchanged).
 

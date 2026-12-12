@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T23:30Z · Timer `github-1m-stars` (Discord + Slack playbooks @ **168** tools, metrics `2026-12-12T23:21:53Z`)
+**Updated:** 2026-12-12T23:40Z · Timer `github-1m-stars` (+6 MCP entry batch @ **174** tools, metrics `2026-12-12T23:43:07Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
