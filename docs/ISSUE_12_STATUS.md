@@ -1,6 +1,6 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T20:30Z:** `main` @ **`5483513`** — **146** tools. Timer lever: **Cursor Directory** — [`docs/CURSOR_DIRECTORY.md`](docs/CURSOR_DIRECTORY.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (19:40Z, <1h; eligible **20:40Z**) · **no** metrics refresh (<30m since 20:11) · **no** podcast dup (20:20Z, <1h) · **no** metrics-only dup (20:10Z, <1h) · stars **1** · About PATCH still **403** (`topics: []`, description *Postgres blackboard*).
+**Update — 2026-12-12T20:30Z:** `main` @ **`13af295`** — **146** tools. Timer lever: **Cursor Directory** — [`docs/CURSOR_DIRECTORY.md`](docs/CURSOR_DIRECTORY.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (19:40Z, <1h; eligible **20:40Z**) · **no** metrics refresh (<30m since 20:11) · **no** podcast dup (20:20Z, <1h) · **no** metrics-only dup (20:10Z, <1h) · stars **1** · About PATCH still **403** (`topics: []`, description *Postgres blackboard*).
 
 **Prior — 2026-12-12T20:20Z:** **`4c8ed3e`** — **146** tools. Timer lever: **podcast outreach** — [`docs/PODCAST_OUTREACH.md`](docs/PODCAST_OUTREACH.md) — **no** entry batch · **no** metrics refresh · stars **1**.
 
@@ -42,7 +42,9 @@
 
 **Prior entry batch (17:40Z):** Trae, RAGFlow, LanceDB, Devika, Helicone, Stagehand, Graphiti, Codegen.
 
-**Distro (20:20Z):** [`docs/PODCAST_OUTREACH.md`](docs/PODCAST_OUTREACH.md) (@ **146** tools)
+**Distro (20:30Z):** [`docs/CURSOR_DIRECTORY.md`](docs/CURSOR_DIRECTORY.md) (@ **146** tools)
+
+**Prior distro (20:20Z):** [`docs/PODCAST_OUTREACH.md`](docs/PODCAST_OUTREACH.md)
 
 **Prior distro (20:00Z):** [`docs/QUORA.md`](docs/QUORA.md)
 
@@ -78,4 +80,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/github-1m-quora-20z-df8d` parent **`8d5f4e3`** → sync @ 20:10Z ship
+**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`f49af1e`** → sync @ 20:30Z ship
