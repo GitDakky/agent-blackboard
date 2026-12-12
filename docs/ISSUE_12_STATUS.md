@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T21:30Z:** `main` @ **`707a6e5`** (prior tip) — **153** tools. Timer lever: **Smithery MCP registry** — [`docs/SMITHERY.md`](docs/SMITHERY.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h; next eligible **21:40Z**) · **no** metrics refresh (21:11Z, <30m) · **no** Glama dup (21:20Z, <1h) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.*, `topics: []`, `has_discussions: false`.
+**Update — 2026-12-12T21:40Z:** `main` @ **`f372b63`** (prior tip) — **161** tools. Timer lever: **+8 entry batch** (Vanna, FalkorDB, Ragas, Supabase MCP, Honcho, Julep, Agency Swarm, Neo4j MCP) + `refresh-metrics.sh` + README/`LEADERBOARD` (`2026-12-12T21:42:21Z`) + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` + awesome PR count sync @ **161** — **no** Smithery dup (21:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.*, `topics: []`, `has_discussions: false`.
+
+**Prior — 2026-12-12T21:30Z:** **`f372b63`** — **153** tools. Timer lever: **Smithery MCP registry** — [`docs/SMITHERY.md`](docs/SMITHERY.md) — **no** entry batch · stars **1**.
 
 **Prior — 2026-12-12T21:20Z:** **Glama MCP directory** — [`docs/GLAMA.md`](docs/GLAMA.md) + [`docs/ENABLE_DISCUSSIONS.md`](docs/ENABLE_DISCUSSIONS.md) → **`707a6e5`**.
 
@@ -44,11 +46,13 @@
 
 ---
 
-**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **153** · **GitHub-star tracked:** 113 · **Metrics:** `2026-12-12T21:11:37Z`
+**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Watchers:** 1 · **Entries:** **161** · **GitHub-star tracked:** 121 · **Metrics:** `2026-12-12T21:42:21Z`
 
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
-**Last entry batch (20:40Z):** Qdrant, Tavily, Crawl4AI, Braintrust, AgentOps, Cognee, Arcade MCP.
+**Last entry batch (21:40Z):** Vanna, FalkorDB, Ragas, Supabase MCP, Honcho, Julep, Agency Swarm, Neo4j MCP.
+
+**Prior entry batch (20:40Z):** Qdrant, Tavily, Crawl4AI, Braintrust, AgentOps, Cognee, Arcade MCP.
 
 **Prior entry batch (19:40Z):** Skyvern, Browserbase, Guardrails AI, HumanLayer, Eliza, Unstructured, Weaviate, CAMEL.
 

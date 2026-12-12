@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-12T21:11:37Z` (timer @ 21:10Z) · **153** entries · **113** tracked repos.
+**Last metrics refresh:** `2026-12-12T21:42:21Z` (timer @ 21:40Z) · **161** entries · **121** tracked repos.
 
-**Last lever (@ 21:30Z):** **Smithery MCP registry** — [`SMITHERY.md`](SMITHERY.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h; next eligible **21:40Z**) · **no** metrics refresh (21:11Z, <30m) · **no** Glama dup (21:20Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 21:40Z):** +8 entry batch (Vanna, FalkorDB, Ragas, Supabase MCP, Honcho, Julep, Agency Swarm, Neo4j MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR count sync @ **161** + `SHARE` / `ISSUE_12_STATUS` — **no** Smithery dup (21:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 21:30Z):** **Smithery MCP registry** — [`SMITHERY.md`](SMITHERY.md) — **no** entry batch · stars **1**.
 
 **Prior (@ 21:20Z):** **Glama MCP directory** — [`GLAMA.md`](GLAMA.md) + **Enable Discussions supplement** [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md).
 
