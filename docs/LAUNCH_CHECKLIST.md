@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-12T22:43:32Z` (timer @ 22:40Z) · **168** entries · **128** tracked repos.
 
-**Last lever (@ 22:50Z):** [`HACKER_NEWS.md`](HACKER_NEWS.md) + [`REDDIT.md`](REDDIT.md) pre-flight @ **168** tools (**128** tracked, metrics `2026-12-12T22:43:32Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (22:40Z, <1h) · **no** metrics refresh (<30m since 22:43) · **no** Product Hunt dup (22:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 23:00Z):** [`BETA_LIST.md`](BETA_LIST.md) + community polish [`CONTRIBUTING.md`](../CONTRIBUTING.md) @ **168** tools (**128** tracked, metrics `2026-12-12T22:43:32Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (22:40Z, <1h; next **23:40Z**) · **no** metrics refresh (<30m since 22:43) · **no** HN/Reddit dup (22:50Z, <1h) · **no** awesome PR dup (22:40Z count sync) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 22:50Z):** [`HACKER_NEWS.md`](HACKER_NEWS.md) + [`REDDIT.md`](REDDIT.md) pre-flight @ **168** tools (**128** tracked, metrics `2026-12-12T22:43:32Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (22:40Z, <1h) · **no** metrics refresh (<30m since 22:43) · **no** Product Hunt dup (22:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 22:40Z):** +7 entry batch (Repomix, Gitingest, Neon MCP, MotherDuck MCP, Sentry MCP, Redis MCP, Outlines) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR count sync @ **168** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** Product Hunt dup (22:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
 
