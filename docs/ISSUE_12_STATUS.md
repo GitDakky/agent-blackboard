@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T20:10Z:** `main` @ **`5f7a56f`** — **146** tools. Timer lever: **`refresh-metrics.sh` + README/LEADERBOARD** (`2026-12-12T20:11:22Z`) + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` (`90b8c22` / `8b2c7ce` chain) — **no** entry batch (19:40Z, <1h) · **no** Quora dup (20:00Z, <1h) · **no** awesome PR dup (19:50Z) · stars **1** · About PATCH still **403**.
+**Update — 2026-12-12T20:20Z:** `main` @ **`443d22d`** — **146** tools. Timer lever: **podcast outreach** — [`docs/PODCAST_OUTREACH.md`](docs/PODCAST_OUTREACH.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (19:40Z, <1h) · **no** metrics refresh (<30m since 20:11) · **no** Quora dup (20:00Z, <1h) · **no** metrics-only dup (20:10Z, <1h) · stars **1** · About PATCH still **403**.
+
+**Prior — 2026-12-12T20:10Z:** **`443d22d`** — **146** tools. Timer lever: **`refresh-metrics.sh` + README/LEADERBOARD** (`2026-12-12T20:11:22Z`) + status chain — **no** entry batch · **no** Quora dup · stars **1**.
 
 **Prior — 2026-12-12T20:00Z:** **`24e6ded`** — **146** tools. Timer lever: **Quora distro** — [`docs/QUORA.md`](docs/QUORA.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` (`ac7a2d3` / `778d162` / `0d09c8c` / `59b2be4` chain) — **no** entry batch (19:40Z, <1h) · **no** metrics refresh (<30m since 19:42) · **no** awesome PR dup (19:50Z) · stars **1** · About PATCH still **403**.
 
@@ -38,7 +40,9 @@
 
 **Prior entry batch (17:40Z):** Trae, RAGFlow, LanceDB, Devika, Helicone, Stagehand, Graphiti, Codegen.
 
-**Distro (20:00Z):** [`docs/QUORA.md`](docs/QUORA.md) (@ **146** tools)
+**Distro (20:20Z):** [`docs/PODCAST_OUTREACH.md`](docs/PODCAST_OUTREACH.md) (@ **146** tools)
+
+**Prior distro (20:00Z):** [`docs/QUORA.md`](docs/QUORA.md)
 
 **Prior distro (19:50Z):** awesome-list PR batch (four `AWESOME_*_PR.md` docs @ **146** tools)
 

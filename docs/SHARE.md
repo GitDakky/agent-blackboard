@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T20:10Z (timer `github-1m-stars`) — metrics regen (`2026-12-12T20:11:22Z`) + README/LEADERBOARD (**146** tools); ready to paste after About fix.
+**Refreshed:** 2026-12-12T20:20Z (timer `github-1m-stars`) — podcast guest outreach [`PODCAST_OUTREACH.md`](PODCAST_OUTREACH.md); **146** tools on `main`; ready after About fix.
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
@@ -42,6 +42,7 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 | **Bluesky** | [`BSKY.md`](BSKY.md) |
 | **X (Twitter)** | [`X_TWITTER.md`](X_TWITTER.md) |
 | **Newsletter / Substack** | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) |
+| **Podcast guest pitch** | [`PODCAST_OUTREACH.md`](PODCAST_OUTREACH.md) |
 
 - Space channels **≥24h** apart; do not duplicate the HN first comment everywhere in one hour.
 
