@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T21:20Z (timer `github-1m-stars`) — **Glama** [`GLAMA.md`](GLAMA.md) + **Enable Discussions** [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md); **153** tools; metrics fresh `2026-12-12T21:11:37Z`; ready after About fix.
+**Refreshed:** 2026-12-12T21:30Z (timer `github-1m-stars`) — **Smithery** [`SMITHERY.md`](SMITHERY.md); **153** tools; metrics fresh `2026-12-12T21:11:37Z`; ready after About fix.
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 

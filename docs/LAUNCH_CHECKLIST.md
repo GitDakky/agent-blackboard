@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-12T21:11:37Z` (timer @ 21:10Z) · **153** entries · **113** tracked repos.
 
-**Last lever (@ 21:20Z):** **Glama MCP directory** — [`GLAMA.md`](GLAMA.md) + **Enable Discussions supplement** [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h; next eligible **21:40Z**) · **no** metrics refresh (21:11Z, <30m) · **no** sponsors dup (21:00Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 21:30Z):** **Smithery MCP registry** — [`SMITHERY.md`](SMITHERY.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h; next eligible **21:40Z**) · **no** metrics refresh (21:11Z, <30m) · **no** Glama dup (21:20Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 21:20Z):** **Glama MCP directory** — [`GLAMA.md`](GLAMA.md) + **Enable Discussions supplement** [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md).
 
 **Prior (@ 21:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) regen + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch · **no** sponsors dup · **no** awesome PR dup.
 

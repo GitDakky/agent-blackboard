@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T21:20Z · Timer `github-1m-stars` (Glama + Enable Discussions @ **153**)
+**Updated:** 2026-12-12T21:30Z · Timer `github-1m-stars` (Smithery @ **153**)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -52,6 +52,7 @@ Polished as a set @ **19:50Z**; count synced @ **20:50Z** — all four cite **15
 | Instagram | [`INSTAGRAM.md`](INSTAGRAM.md) | Carousel or Reels; link in bio; after About fix |
 | GitHub Discussions | [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) | After [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md); pin announcement; after About fix |
 | Glama MCP directory | [`GLAMA.md`](GLAMA.md) | Per-server listings + companion link; **after** About fix |
+| Smithery MCP registry | [`SMITHERY.md`](SMITHERY.md) | Per-server publish; **≥1h** after Glama same day; **after** About fix |
 | Stack Overflow | [`STACKOVERFLOW.md`](STACKOVERFLOW.md) | Answer when relevant; disclose maintainer; no link-only spam |
 | Lobsters | [`LOBSTERS.md`](LOBSTERS.md) | Technical community; **after** About fix; **≥24h** vs duplicate HN copy |
 | Indie Hackers | [`INDIEHACKERS.md`](INDIEHACKERS.md) | Builder story post; **≥24h** after Lobsters if same URL |
