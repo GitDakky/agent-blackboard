@@ -1296,3 +1296,47 @@ entries:
     github: dottxt-ai/outlines
     description: Structured generation for tool JSON and schemas — reliable function calls in codegen pipelines.
     added: 2026-12-12
+
+  # --- Batch @ 2026-12-12T23:40Z (timer github-1m-stars) ---
+  - id: notion-mcp
+    name: Notion MCP
+    category: mcp_servers
+    link: https://github.com/makenotion/notion-mcp-server
+    github: makenotion/notion-mcp-server
+    description: Official Notion MCP — search pages, read blocks, and update docs from coding agents.
+    added: 2026-12-12
+  - id: linear-mcp
+    name: Linear MCP
+    category: mcp_servers
+    link: https://github.com/jerhadf/linear-mcp-server
+    github: jerhadf/linear-mcp-server
+    description: Issues, projects, and cycles from Linear — sync sprint work with IDE agents without tab switching.
+    added: 2026-12-12
+  - id: stripe-agent-toolkit
+    name: Stripe Agent Toolkit
+    category: mcp_servers
+    link: https://github.com/stripe/ai
+    github: stripe/ai
+    description: Stripe payments and billing tools for agent frameworks — customers, invoices, and checkout from MCP clients.
+    added: 2026-12-12
+  - id: cloudflare-mcp
+    name: Cloudflare MCP
+    category: mcp_servers
+    link: https://github.com/cloudflare/mcp-server-cloudflare
+    github: cloudflare/mcp-server-cloudflare
+    description: Workers, KV, R2, and DNS from MCP — deploy and debug edge code without leaving the agent session.
+    added: 2026-12-12
+  - id: docker-mcp
+    name: Docker MCP
+    category: mcp_servers
+    link: https://github.com/docker/mcp-gateway
+    github: docker/mcp-gateway
+    description: Docker MCP Gateway — run containerized MCP servers and discover tools from Cursor and Claude.
+    added: 2026-12-12
+  - id: sqlite-mcp
+    name: SQLite MCP
+    category: mcp_servers
+    link: https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite
+    github: modelcontextprotocol/servers-archived
+    description: Read-only SQLite queries from MCP — inspect local app databases and fixtures during agent debugging.
+    added: 2026-12-12
