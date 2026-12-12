@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-12T19:41:36Z` (timer @ 19:40Z) · **146** entries · **106** tracked repos.
 
-**Last distro lever (@ 19:50Z):** awesome-list PR batch — all four [`AWESOME_*_PR.md`](AWESOME_MCP_PR.md) docs aligned to **146** tools.
+**Last distro lever (@ 20:00Z):** Quora — [`QUORA.md`](QUORA.md) (contextual answers; **146** tools cited).
+
+**Prior (@ 19:50Z):** awesome-list PR batch — all four [`AWESOME_*_PR.md`](AWESOME_MCP_PR.md) docs aligned to **146** tools.
 
 **Timer:** `github-1m-stars` · verify with:
 
@@ -53,6 +55,7 @@ Distribution beats catalog length. Do these **in order**.
 - [ ] **Stack Overflow** — [`STACKOVERFLOW.md`](STACKOVERFLOW.md) (contextual answers only; disclose affiliation).
 - [ ] **Lobsters** — [`LOBSTERS.md`](LOBSTERS.md) (after About fix; **≥24h** vs duplicate HN essay).
 - [ ] **Indie Hackers** — [`INDIEHACKERS.md`](INDIEHACKERS.md) (builder story; **≥24h** after Lobsters if same link).
+- [ ] **Quora** — [`QUORA.md`](QUORA.md) (one genuine answer/day; disclose maintainer).
 - [ ] **Issue #12** — paste [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md); reply **shipped** in Cursor automation thread.
 
 ## Phase 3 — Maintain
