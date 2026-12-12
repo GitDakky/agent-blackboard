@@ -35,7 +35,7 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 | Channel | Paste-ready doc |
 |---------|-----------------|
 | **Reddit** (one sub at a time) | [`REDDIT.md`](REDDIT.md) |
-| **Product Hunt** (**161**-tool tagline) | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) |
+| **Product Hunt** (**168**-tool tagline; re-polish after 22:30Z PH pass if needed) | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) |
 | **Dev.to** article | [`DEVTO.md`](DEVTO.md) |
 | **Medium** | [`MEDIUM.md`](MEDIUM.md) |
 | **Hashnode** | [`HASHNODE.md`](HASHNODE.md) |

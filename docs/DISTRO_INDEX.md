@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T22:40Z · Timer `github-1m-stars` (+7 entry batch + awesome PR sync @ **168** tools)
+**Updated:** 2026-12-12T22:50Z · Timer `github-1m-stars` (HN + Reddit pre-flight @ **168** tools)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -35,7 +35,7 @@ Polished as a set @ **19:50Z**; count synced @ **22:40Z** — all four cite **16
 | Channel | Doc | Spacing / timing |
 |---------|-----|------------------|
 | Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | **168**-tool titles + first comment; Tue–Thu AM US ET; **after** About fix |
-| Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | ≥24h between subs |
+| Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | **168**-tool titles + comment; ≥24h between subs; **after** About fix |
 | Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **168**-tool maker draft (refreshed 22:30Z; re-polish after next batch); after About fix; **≥24h** vs duplicate Show HN hook |
 | Dev.to | [`DEVTO.md`](DEVTO.md) | Canonical URL + tags |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **≥48h** vs Dev.to if different canonical |
