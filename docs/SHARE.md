@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T19:50Z (timer `github-1m-stars`) — awesome-list PR batch polish (**146** tools); ready to paste after About fix.
+**Refreshed:** 2026-12-12T20:00Z (timer `github-1m-stars`) — Quora distro polish (**146** tools); ready to paste after About fix.
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
