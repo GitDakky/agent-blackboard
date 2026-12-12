@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T22:00Z (timer `github-1m-stars`) — [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) rollup; **161** tools; metrics `2026-12-12T21:42:21Z`; ready after About fix.
+**Refreshed:** 2026-12-12T22:10Z (timer `github-1m-stars`) — full HN polish @ **161** tools; metrics `2026-12-12T21:42:21Z`; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Blockers:** [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
@@ -11,7 +11,8 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 ## Hacker News
 
 **Title (Show HN):**  
-`Show HN: Awesome AI Coding – curated MCP, Cursor, and agent tools (CC0)`
+`Show HN: Awesome AI Coding – 161 curated MCP, Cursor, and agent tools (CC0)`  
+(alt titles in [`HACKER_NEWS.md`](HACKER_NEWS.md))
 
 **URL:**  
 `https://github.com/GitDakky/awesome-ai-coding`  
@@ -19,11 +20,11 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 
 **First comment (post immediately):**
 
-> I kept re-installing the same AI dev stack on every laptop, so I turned it into one CC0 README: editors (Cursor, Claude Code, Copilot…), official MCPs (GitHub, Playwright, Context7, Figma…), agent frameworks, memory/rules patterns.
+> I kept re-installing the same AI dev stack on every laptop, so I turned it into one CC0 README: **161** rows — editors, official MCPs, OSS agents, frameworks, memory, rules, review bots. Star counts refresh daily ([`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md)).
 >
 > Not a replacement for [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — more “what do I actually install for AI coding in 2026.”
 >
-> PRs welcome (one line + why it matters). Star = bookmark for the next machine migration.
+> PRs welcome (one line + why it matters).
 
 **Timing:** Tuesday–Thursday, morning US (ET). Avoid major Apple/Google keynotes.
 

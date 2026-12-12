@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T22:00Z · Timer `github-1m-stars` (launch blockers rollup)
+**Updated:** 2026-12-12T22:10Z · Timer `github-1m-stars` (HN polish @ **161** tools)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -34,7 +34,7 @@ Polished as a set @ **19:50Z**; count synced @ **21:40Z** — all four cite **16
 
 | Channel | Doc | Spacing / timing |
 |---------|-----|------------------|
-| Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | Tue–Thu AM US ET; **after** About fix |
+| Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | **161**-tool titles + first comment; Tue–Thu AM US ET; **after** About fix |
 | Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | ≥24h between subs |
 | Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | After About + optional social preview |
 | Dev.to | [`DEVTO.md`](DEVTO.md) | Canonical URL + tags |

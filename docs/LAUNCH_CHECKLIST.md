@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-12T21:42:21Z` (timer @ 21:40Z) · **161** entries · **121** tracked repos.
 
-**Last lever (@ 22:00Z):** [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) (About + rename + first awesome PRs rollup @ **161** tools) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (21:40Z, <1h; next **22:40Z**) · **no** metrics refresh (<30m since 21:42) · **no** SEO dup (21:50Z, <30m) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 22:10Z):** [`HACKER_NEWS.md`](HACKER_NEWS.md) polish @ **161** tools (titles, first comment, size FAQ) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (21:40Z, <1h; next **22:40Z**) · **no** metrics refresh (<30m since 21:42) · **no** LAUNCH_BLOCKERS dup (22:00Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 22:00Z):** [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) (About + rename + first awesome PRs rollup @ **161** tools) — **no** entry batch · **no** metrics refresh · **no** SEO dup (21:50Z, <30m).
 
 **Prior (@ 21:50Z):** [`SEO_METADATA.md`](SEO_METADATA.md) + README post-rename badge row + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (21:40Z, <1h) · **no** metrics refresh (<30m since 21:42) · **no** STARS_HISTORY row (stars unchanged).
 
