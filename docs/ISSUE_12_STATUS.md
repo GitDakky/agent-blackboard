@@ -1,21 +1,15 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Timer run (github-1m-stars):** 2026-12-12T14:32:47Z — **pivot landed on `main`** via GitHub MCP (GitDakky auth); tree matches `gitdakky-pivot.patch` (11 files, Awesome AI Coding README).
+**Update — 2026-12-12 ~14:42Z:** Temporal **Awesome AI Coding** on `main` @ `74cd2d54`.
 
 ---
 
-**Stars:** 0 · **Rename:** `awesome-ai-coding` **pending** (do in Settings — stars stay on repo) · **Gap:** 1,000,000 · **Goal:** not complete until ≥1M
+**Stars:** 1 · **Gap:** 999,999 · **Entries:** 89 (all `Added: 2026-12-12`) · **GitHub-star tracked:** 56
 
-**GitDakky `main`:** `2286559f` — https://github.com/GitDakky/agent-blackboard
+**Highlights:** `data/entries.yaml` source of truth · `scripts/refresh-metrics.sh` + `generate-readme.py` · [LEADERBOARD.md](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) · daily workflow 06:15 UTC · **Grok Bot (xAI)** in personal agents section
 
-**CG-Labs:** branch `cursor/agent-blackboard-ship-8fc6` — patch source + status docs.
+**Rename:** still **`agent-blackboard`** → target `awesome-ai-coding` ([RENAME_AND_SHIP.md](https://github.com/GitDakky/agent-blackboard/blob/main/RENAME_AND_SHIP.md))
 
-**Note:** `git push` from cloud VM still **403** for `cursor[bot]`; ship used **Cursor GitHub integration (GitDakky)**, not shell `GITDAKKY_GITHUB_PAT` (unset).
+**Launch:** [docs/SHARE.md](https://github.com/GitDakky/agent-blackboard/blob/main/docs/SHARE.md) · awesome-mcp: [docs/AWESOME_MCP_PR.md](https://github.com/GitDakky/agent-blackboard/blob/main/docs/AWESOME_MCP_PR.md)
 
-**After rename:**
-
-- Topics/description: `RENAME_AND_SHIP.md` on `main`
-- Launch: `docs/SHARE.md`, awesome-mcp: `docs/AWESOME_MCP_PR.md`
-- Triage: `ISSUE_TRIAGE_AFTER_SHIP.md`
-
-Reply **shipped** in Cursor when rename is done (or if keeping `agent-blackboard` name for now).
+**Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
