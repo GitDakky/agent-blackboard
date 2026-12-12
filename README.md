@@ -1,127 +1,115 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Agent Blackboard" width="640" />
+  <img src="https://img.shields.io/badge/Stars-goal%3A%201M-yellow?style=for-the-badge&logo=github" alt="Star goal" />
+  <img src="https://img.shields.io/github/stars/GitDakky/agent-blackboard?style=for-the-badge&logo=github&label=Stars" alt="Current stars (updates after rename)" />
 </p>
 
-<h1 align="center">Agent Blackboard</h1>
+<h1 align="center">Awesome AI Coding</h1>
 
 <p align="center">
-  <strong>Durable shared memory for AI coding agents — in one <code>docker compose up</code>.</strong>
-</p>
-
-<p align="center">
-  <a href="#quickstart">Quickstart</a> ·
-  <a href="docs/protocol.md">Protocol</a> ·
-  <a href="docs/mcp.md">MCP / Cursor</a> ·
-  <a href="LAUNCH.md">Go viral (seriously)</a>
+  <strong>The curated list of tools that make AI actually ship code — editors, MCP, agents, memory, and rules.</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Postgres-16-336791?style=flat-square&logo=postgresql&logoColor=white" alt="Postgres 16" />
-  <img src="https://img.shields.io/badge/MCP-ready-000?style=flat-square" alt="MCP ready" />
-  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT" />
-  <a href="https://github.com/GitDakky/agent-blackboard/stargazers"><img src="https://img.shields.io/github/stars/GitDakky/agent-blackboard?style=flat-square&logo=github" alt="GitHub stars" /></a>
+  <a href="#editors--ides">Editors</a> ·
+  <a href="#mcp-servers">MCP</a> ·
+  <a href="#agent-frameworks">Agents</a> ·
+  <a href="#memory--context">Memory</a> ·
+  <a href="#rules--prompts">Rules</a> ·
+  <a href="#testing--review">Review</a> ·
+  <a href="#contribute">Contribute</a>
 </p>
 
 ---
 
-<p align="center">
-  <a href="https://github.com/GitDakky/agent-blackboard"><img src="https://img.shields.io/github/stars/GitDakky/agent-blackboard?style=for-the-badge&logo=github&label=Stars" alt="Stars" /></a>
-</p>
+If this saves you an afternoon of tab-hunting, **leave a star** — it's how other builders find the list.
 
-Your agents forget. Chat context rots. Vector DBs hide provenance. **Agent Blackboard** is a small Postgres schema + SQL protocol so multiple agents (or sessions) can share:
+## Editors & copilots
 
-- **Runs & tasks** with leases and dependencies (`SKIP LOCKED` workers)
-- **Observations, decisions, artifacts** — structured working memory
-- **Claims with sources** — searchable knowledge with confidence, not anonymous blobs
-- **Append-only events** — replay what happened
+- [Cursor](https://cursor.com) — AI-native IDE (Composer, Cloud Agents, MCP)
+- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) — terminal agent from Anthropic
+- [GitHub Copilot](https://github.com/features/copilot) — inline + agent mode in VS Code / JetBrains
+- [Windsurf](https://codeium.com/windsurf) — agentic IDE (Codeium)
+- [Amazon Q Developer](https://aws.amazon.com/q/developer/) — AWS-integrated assistant
+- [Continue](https://continue.dev) — open-source copilot for VS Code / JetBrains
+- [Aider](https://aider.chat) — git-aware CLI pair programmer
+- [Cline](https://github.com/cline/cline) — autonomous coding agent extension for VS Code
+- [Roo Code](https://github.com/RooCodeInc/Roo-Code) — VS Code agent with architect / debug / orchestrator modes
+- [Goose](https://github.com/block/goose) — Block's local open-source agent (CLI + desktop)
+- [Sourcegraph Cody](https://sourcegraph.com/cody) — codebase-aware chat and autocomplete
+- [Zed](https://zed.dev) — fast editor with inline AI + assistant panel
+- [JetBrains AI Assistant](https://www.jetbrains.com/ai/) — inline chat across IDEs
 
-No SaaS. No custom server. **SQL functions agents call through MCP.**
+## MCP servers
 
-```text
-Cursor / Claude Code / Codex / Hermes
-        │
-        │  MCP (Postgres or Ghost)
-        ▼
-   Agent Blackboard (Postgres)
-        │
-        ├── workspace_start_run / workspace_finish_run
-        ├── workspace_claim_next_task / workspace_complete_task
-        ├── workspace_record_observation / workspace_record_decision
-        └── workspace_search_knowledge
-```
+> Model Context Protocol — plug tools into Cursor, Claude, VS Code, and more.  
+> Mega-lists: [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · [Glama MCP directory](https://glama.ai/mcp/servers) · [Smithery](https://smithery.ai)
 
-## Why not just use chat memory?
+| Server | What it does |
+|--------|----------------|
+| [@modelcontextprotocol/server-postgres](https://www.npmjs.com/package/@modelcontextprotocol/server-postgres) | SQL against Postgres (great with coordination schemas) |
+| [@modelcontextprotocol/server-github](https://www.npmjs.com/package/@modelcontextprotocol/server-github) | Issues, PRs, repos |
+| [@modelcontextprotocol/server-filesystem](https://www.npmjs.com/package/@modelcontextprotocol/server-filesystem) | Sandboxed file access |
+| [@modelcontextprotocol/server-slack](https://www.npmjs.com/package/@modelcontextprotocol/server-slack) | Search/post Slack (team workflows) |
+| [context7](https://context7.com) | Up-to-date library docs in the agent context |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser automation |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Debug live Chrome |
+| [Vercel MCP](https://vercel.com/docs/mcp) | Deployments, logs, docs |
+| [Cloudflare MCP](https://developers.cloudflare.com/agents/model-context-protocol/) | Workers, docs, account APIs |
+| [Sentry MCP](https://docs.sentry.io/product/sentry-mcp/) | Production errors |
+| [Linear MCP](https://linear.app/docs/mcp) | Issues and projects |
+| [Figma MCP](https://developers.figma.com/docs/figma-mcp-server/) | Design → code |
+| [Stripe MCP](https://docs.stripe.com/mcp) | Payments + test data from agents |
+| [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) | Search, scrape, and structured web research |
+| [Apify MCP](https://github.com/apify/actors-mcp-server) | Run Apify Actors (scraping & automation) from the agent |
+| [Exa MCP](https://github.com/exa-labs/exa-mcp-server) | Neural web search and page fetch for research agents |
 
-| | Chat / notes | Vector DB | Agent Blackboard |
-|---|:---:|:---:|:---:|
-| Multi-agent task queue | ❌ | ❌ | ✅ |
-| Leases & dependencies | ❌ | ❌ | ✅ |
-| Provenance + confidence | ❌ | ⚠️ | ✅ |
-| Replayable audit trail | ❌ | ❌ | ✅ |
-| Query with SQL | ❌ | ⚠️ | ✅ |
-| Self-host in 30s | ✅ | ❌ | ✅ |
+**Pattern:** [Agent Blackboard](https://github.com/GitDakky/agent-blackboard) — Postgres `workspace_*` SQL protocol for multi-agent task queues + provenance (Docker + MCP). Separate repo; linked here only.
 
-## Quickstart
+## Agent frameworks
 
-**Requirements:** Docker, `psql` (optional, for demo)
+- [LangGraph](https://github.com/langchain-ai/langgraph) — graph-based multi-agent workflows
+- [CrewAI](https://github.com/crewAIInc/crewAI) — role-based agent crews
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) — agent loops + tools
+- [Vercel AI SDK](https://github.com/vercel/ai) — streaming UI + tool calling for web apps
+- [Mastra](https://github.com/mastra-ai/mastra) — TypeScript agent framework
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel) — Microsoft orchestration SDK (.NET / Python / Java)
+- [Pydantic AI](https://github.com/pydantic/pydantic-ai) — structured agents with validation
+- [OpenHands](https://github.com/OpenHands/OpenHands) — open-source software-engineering agent (Docker sandbox)
 
-```bash
-git clone https://github.com/GitDakky/agent-blackboard.git
-cd agent-blackboard
-./scripts/install.sh
-# or: docker compose up -d && ./scripts/demo.sh
-```
+## Memory & context
 
-Connection string:
+- [AGENTS.md](https://agents.md/) — convention for repo-local agent instructions
+- `.cursor/rules` — Cursor rule files (`.mdc`)
+- [Mem0](https://github.com/mem0ai/mem0) — memory layer for agents
+- Vector RAG (Pinecone, pgvector, etc.) — semantic recall; pair with **structured** blackboards for tasks/provenance
 
-```text
-postgresql://blackboard:blackboard@localhost:5433/blackboard
-```
+## Rules & prompts
 
-### Wire up Cursor (MCP)
+- [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) — community Cursor rules
+- [Cursor Directory](https://cursor.directory/) — searchable rules
+- [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) — leaked/reference prompts (educational)
 
-Copy [`examples/cursor-mcp.json`](examples/cursor-mcp.json) into your MCP config. Agents can then run SQL against `workspace_*` helpers — see [`docs/mcp.md`](docs/mcp.md).
+## Testing & review
 
-### Use hosted Ghost instead
+- [Qodo (Codium)](https://www.qodo.ai/) — AI test gen + PR review in IDE
+- [CodeRabbit](https://coderabbit.ai) — automated PR reviews
+- [Semgrep](https://semgrep.dev) — static analysis; pair with agent-generated patches
 
-Fork a Ghost database, apply `schema/*.sql`, and point Ghost MCP at it. Same protocol, managed Postgres. See [`docs/ghost.md`](docs/ghost.md).
+## Self-host & data
 
-## Protocol sketch
+- [Ghost](https://ghost.build) — forkable Postgres + MCP for agent workspaces
+- Docker Compose — run local Postgres for dev blackboards (see Agent Blackboard link above)
 
-```sql
--- Start work
-select workspace_start_run('coordinator', 'orchestrator', 'Ship v1') as run_id;
+## Contribute
 
--- Queue & claim (safe for concurrent workers)
-select workspace_create_task(:run_id, 'Review schema', null, 'reviewer', 10);
-select * from workspace_claim_next_task('reviewer', 15, :run_id);
+1. Fork → add link in the right section (one line, why it's useful).
+2. PR must pass link check (GitHub Action).
+3. No paid astroturf; no duplicate junk.
 
--- Remember with structure
-select workspace_record_observation(:run_id, :task_id, 'risk', 'Lease expiry may starve tasks', 'reviewer', 0.7);
-select workspace_upsert_claim('project', 'agent-blackboard', 'Protocol uses SQL functions', 'docs', 'protocol.md', 'README', :run_id, 0.95);
-
--- Finish
-select workspace_complete_task(:task_id, 'reviewer', 'LGTM');
-select workspace_finish_run(:run_id, 'succeeded', 'Shipped');
-```
-
-Full reference: [`docs/protocol.md`](docs/protocol.md)
-
-## Development
-
-```bash
-./tests/test_schema.sh
-./tests/test_protocol.sh
-```
-
-## Safety
-
-**Do not store secrets** in the blackboard. It is coordination state and curated knowledge — not a vault. See [SECURITY.md](SECURITY.md).
-
-## Star this repo?
-
-If it saved you from copy-pasting context between agent sessions, **a star helps the next person find it.** We're optimistically counting toward a million; see [LAUNCH.md](LAUNCH.md) for the honest playbook.
+See [CONTRIBUTING.md](CONTRIBUTING.md) · launch notes in [docs/SHARE.md](docs/SHARE.md) · rename checklist [RENAME_AND_SHIP.md](RENAME_AND_SHIP.md).
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+[![CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](LICENSE) — public domain list. Trademarks belong to their owners.
+
+<p align="center"><sub>⭐️ Star = bookmark for the next time you set up a new machine.</sub></p>
