@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T22:10Z:** `main` @ **`f84cdf9`** — **161** tools. Timer lever: **[`HACKER_NEWS.md`](docs/HACKER_NEWS.md)** polish @ **161** (titles, first comment, size FAQ) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (21:40Z, <1h; next **22:40Z**) · **no** metrics refresh (<30m since 21:42) · **no** LAUNCH_BLOCKERS dup (22:00Z, <1h) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.*, `topics: []`, `has_discussions: false`.
+**Update — 2026-12-12T22:20Z:** `main` @ **`TBD`** — **161** tools. Timer lever: **`refresh-metrics.sh` + README/LEADERBOARD** (`2026-12-12T22:21:53Z`) + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (21:40Z, <1h; next **22:40Z**) · **no** HN dup (22:10Z, <1h) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.*, `topics: []`, `has_discussions: false`.
+
+**Prior — 2026-12-12T22:10Z:** **`f39ac65`** (HN polish chain **`f84cdf9`**) — **161** tools. Timer lever: **[`HACKER_NEWS.md`](docs/HACKER_NEWS.md)** polish @ **161** — **no** entry batch · **no** metrics refresh (<30m since 21:42) · stars **1**.
 
 **Prior — 2026-12-12T22:00Z:** **`dcc27eb`** (chain **`491f3bd`** / **`5167ac0`**) — **161** tools. Timer lever: **[`LAUNCH_BLOCKERS.md`](docs/LAUNCH_BLOCKERS.md)** — **no** entry batch · **no** metrics refresh · **no** SEO dup (21:50Z, <30m) · stars **1**.
 

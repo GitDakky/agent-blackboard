@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T22:10Z (timer `github-1m-stars`) — full HN polish @ **161** tools; metrics `2026-12-12T21:42:21Z`; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
+**Refreshed:** 2026-12-12T22:20Z (timer `github-1m-stars`) — metrics + README/LEADERBOARD regen; metrics `2026-12-12T22:21:53Z`; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Blockers:** [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
