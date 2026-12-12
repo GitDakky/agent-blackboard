@@ -15,6 +15,8 @@ Generated (do not hand-edit):
 - [`README.md`](README.md) — category tables: **Name \| Stars \| Added \| Trend \| Link**
 - [`LEADERBOARD.md`](LEADERBOARD.md) — OSS projects ranked by stars
 
+**Entry count:** use `len(entries)` in YAML (`python3 -c "import yaml; print(len(yaml.safe_load(open('data/entries.yaml'))['entries']))"`). Do **not** `grep -c '^  - id:'` on the file — that also counts category `id` rows (off by +10).
+
 ## Run locally
 
 ```bash

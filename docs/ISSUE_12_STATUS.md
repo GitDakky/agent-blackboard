@@ -1,10 +1,10 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T15:20Z:** `main` @ `12725443` (**116** entries, **67** repos in `data/metrics.json`). Timer action: auto-refresh this paste block — **skipped** duplicate entry batch (15:10Z +8 already shipped).
+**Update — 2026-12-12T15:30Z:** `main` @ `13ed6cea` (**106** tools in `data/entries.yaml`, **67** GitHub-star tracked in `data/metrics.json`). Timer action: **entry-count drift fix** (timer docs wrongly used `grep -c '^  - id:'` → 116 incl. 10 category ids) — **no** duplicate +8 batch (15:10Z).
 
 ---
 
-**Stars:** 1 · **Gap:** 999,999 · **Entries:** 116 (all `Added: 2026-12-12`) · **GitHub-star tracked:** 67 · **Metrics:** refreshed `2026-12-12T15:11:52Z`
+**Stars:** 1 · **Gap:** 999,999 · **Entries:** **106** (all `Added: 2026-12-12`) · **GitHub-star tracked:** 67 · **Metrics:** refreshed `2026-12-12T15:11:52Z`
 
 **Last entry batch (15:10Z):** LiteLLM, browser-use, Sweep, Instructor, MetaGPT, GPT Researcher, Refact, MarkItDown.
 
@@ -18,4 +18,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` — staging mirror + `CLOUD_PUSH_STATUS.md` (synced @ 15:20Z)
+**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` — staging mirror + `CLOUD_PUSH_STATUS.md` (synced @ 15:30Z)
