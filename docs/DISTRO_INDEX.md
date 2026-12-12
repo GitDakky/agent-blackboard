@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T21:00Z · Timer `github-1m-stars` (GitHub Sponsors checklist @ **153**)
+**Updated:** 2026-12-12T21:20Z · Timer `github-1m-stars` (Glama + Enable Discussions @ **153**)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -10,7 +10,8 @@ One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **
 
 | Step | Doc | Notes |
 |------|-----|--------|
-| About + topics | [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) | API still shows *Postgres blackboard*; integration PATCH **403** |
+| About + topics | [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) | Integration PATCH **403**; owner paste |
+| Enable Discussions | [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md) | API `has_discussions: false` · ~60s UI |
 | Optional rename | [`RENAME_AND_SHIP.md`](../RENAME_AND_SHIP.md) | `agent-blackboard` → `awesome-ai-coding` (stars preserved) |
 | Progress thread | [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md) | Paste on [#12](https://github.com/GitDakky/agent-blackboard/issues/12) after each ship |
 
@@ -49,7 +50,8 @@ Polished as a set @ **19:50Z**; count synced @ **20:50Z** — all four cite **15
 | Threads | [`THREADS.md`](THREADS.md) | One post + optional reply; after About fix |
 | TikTok | [`TIKTOK.md`](TIKTOK.md) | Short video; **≥24h** after Instagram Reels duplicate |
 | Instagram | [`INSTAGRAM.md`](INSTAGRAM.md) | Carousel or Reels; link in bio; after About fix |
-| GitHub Discussions | [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) | Enable feature first; pin one announcement; after About fix |
+| GitHub Discussions | [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) | After [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md); pin announcement; after About fix |
+| Glama MCP directory | [`GLAMA.md`](GLAMA.md) | Per-server listings + companion link; **after** About fix |
 | Stack Overflow | [`STACKOVERFLOW.md`](STACKOVERFLOW.md) | Answer when relevant; disclose maintainer; no link-only spam |
 | Lobsters | [`LOBSTERS.md`](LOBSTERS.md) | Technical community; **after** About fix; **≥24h** vs duplicate HN copy |
 | Indie Hackers | [`INDIEHACKERS.md`](INDIEHACKERS.md) | Builder story post; **≥24h** after Lobsters if same URL |

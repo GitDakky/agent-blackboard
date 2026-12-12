@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-12T21:11:37Z` (timer @ 21:10Z) · **153** entries · **113** tracked repos.
 
-**Last lever (@ 21:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) regen + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h; next eligible **21:40Z**) · **no** sponsors dup (21:00Z, <1h) · **no** awesome PR dup (20:50Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 21:20Z):** **Glama MCP directory** — [`GLAMA.md`](GLAMA.md) + **Enable Discussions supplement** [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h; next eligible **21:40Z**) · **no** metrics refresh (21:11Z, <30m) · **no** sponsors dup (21:00Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 21:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) regen + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch · **no** sponsors dup · **no** awesome PR dup.
 
 **Prior (@ 21:00Z):** GitHub Sponsors — [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch · **no** metrics refresh (<28m since 20:42).
 
@@ -66,7 +68,9 @@ Distribution beats catalog length. Do these **in order**.
 - [ ] **Threads** — [`THREADS.md`](THREADS.md) (single post; **after** About fix).
 - [ ] **TikTok** — [`TIKTOK.md`](TIKTOK.md) (one short video; **≥24h** after IG Reels dup).
 - [ ] **Instagram** — [`INSTAGRAM.md`](INSTAGRAM.md) (carousel or Reels; link in bio).
-- [ ] **GitHub Discussions** — [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) (enable feature; pin announcement; **after** About fix).
+- [ ] **Enable Discussions** — [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md) (~60s owner UI; API `has_discussions: false`).
+- [ ] **GitHub Discussions** — [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) (pin announcement; **after** enable + About fix).
+- [ ] **Glama MCP directory** — [`GLAMA.md`](GLAMA.md) (per-server submit + companion link; **after** About fix).
 - [ ] **Stack Overflow** — [`STACKOVERFLOW.md`](STACKOVERFLOW.md) (contextual answers only; disclose affiliation).
 - [ ] **Lobsters** — [`LOBSTERS.md`](LOBSTERS.md) (after About fix; **≥24h** vs duplicate HN essay).
 - [ ] **Indie Hackers** — [`INDIEHACKERS.md`](INDIEHACKERS.md) (builder story; **≥24h** after Lobsters if same link).
