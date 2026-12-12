@@ -49,7 +49,7 @@ Add under **Contributing** (keep it short):
 
 Use in newsletter / LinkedIn **after** About fix, not same hour as Show HN:
 
-> **Awesome AI Coding** is a CC0 install list (**153** tools) with daily GitHub star leaderboard — MCPs, Cursor, agents, rules. If the list saves you setup time, [GitHub Sponsors](https://github.com/sponsors/GitDakky) helps keep the cron and triage sustainable. No paid placements in the YAML.
+> **Awesome AI Coding** is a CC0 install list (**161** tools) with daily GitHub star leaderboard — MCPs, Cursor, agents, rules. If the list saves you setup time, [GitHub Sponsors](https://github.com/sponsors/GitDakky) helps keep the cron and triage sustainable. No paid placements in the YAML.
 
 ## Do not
 

@@ -21,7 +21,7 @@ Expect `true` within a minute.
 ## Immediately after enable
 
 1. Fix **About + topics** first if still wrong — [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md).
-2. Pin the announcement from [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) (update tool count to **153** in body).
+2. Pin the announcement from [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) (update tool count to **161** in body).
 3. Paste status on [#12](https://github.com/GitDakky/agent-blackboard/issues/12) via [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md).
 
 ## Do not

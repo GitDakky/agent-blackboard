@@ -18,7 +18,7 @@ Pick one high-traffic server from [`data/entries.yaml`](../data/entries.yaml) yo
 | **Server name** | (Official name from the upstream MCP repo) |
 | **Type** | MCP server (stdio / HTTP per upstream) |
 | **Category** | Developer tools · Coding agents · (upstream category) |
-| **One-liner** | Upstream one-liner + “Also indexed in **Awesome AI Coding** (`entries.yaml`, **153** tools).” |
+| **One-liner** | Upstream one-liner + “Also indexed in **Awesome AI Coding** (`entries.yaml`, **161** tools).” |
 | **Repository** | Upstream MCP repo URL (required) |
 | **Companion / docs** | `https://github.com/GitDakky/agent-blackboard` — *curated CC0 list + star leaderboard, not a replacement server* |
 | **Tags** | `mcp`, `cursor`, `coding-agent`, `awesome-list` |
