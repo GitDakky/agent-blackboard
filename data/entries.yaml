@@ -1078,3 +1078,61 @@ entries:
     github: fixie-ai/ultravox
     description: Open multimodal speech LLM stack — voice pair-programming and hands-free coding assistant prototypes.
     added: 2026-12-12
+
+  # --- Batch @ 2026-12-12T19:40Z (timer github-1m-stars) ---
+  - id: skyvern
+    name: Skyvern
+    category: testing_review
+    link: https://github.com/Skyvern-AI/skyvern
+    github: Skyvern-AI/skyvern
+    description: LLM-driven browser automation — agents complete multi-step web workflows for QA and ops scripting.
+    added: 2026-12-12
+  - id: browserbase
+    name: Browserbase
+    category: self_host
+    link: https://github.com/browserbase/sdk-python
+    github: browserbase/sdk-python
+    description: Managed headless browsers for agents — session APIs that pair with Stagehand and coding copilots.
+    added: 2026-12-12
+  - id: guardrails-ai
+    name: Guardrails AI
+    category: agent_frameworks
+    link: https://github.com/guardrails-ai/guardrails
+    github: guardrails-ai/guardrails
+    description: Validation and structured outputs for LLM apps — keep codegen agents inside schema-safe contracts.
+    added: 2026-12-12
+  - id: humanlayer
+    name: HumanLayer
+    category: agent_frameworks
+    link: https://github.com/humanlayer/humanlayer
+    github: humanlayer/humanlayer
+    description: Human-in-the-loop approvals for tool calls — gate risky shell and deploy actions from IDE agents.
+    added: 2026-12-12
+  - id: eliza
+    name: Eliza
+    category: oss_coding_agents
+    link: https://github.com/elizaOS/eliza
+    github: elizaOS/eliza
+    description: TypeScript agent OS — plugin ecosystem for chat bots that can read repos and run integrations.
+    added: 2026-12-12
+  - id: unstructured
+    name: Unstructured
+    category: memory_context
+    link: https://github.com/Unstructured-IO/unstructured
+    github: Unstructured-IO/unstructured
+    description: Document parsing pipelines for RAG — PDFs and tickets into chunks coding agents can search.
+    added: 2026-12-12
+  - id: weaviate
+    name: Weaviate
+    category: memory_context
+    link: https://github.com/weaviate/weaviate
+    github: weaviate/weaviate
+    description: Vector database with hybrid search — long-term memory backend for multi-agent code assistants.
+    added: 2026-12-12
+  - id: camel
+    name: CAMEL
+    category: agent_frameworks
+    link: https://github.com/camel-ai/camel
+    github: camel-ai/camel
+    description: Communicative multi-agent framework — role-playing agents for research, codegen, and eval harnesses.
+    added: 2026-12-12
