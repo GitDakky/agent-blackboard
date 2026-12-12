@@ -1,10 +1,10 @@
 # Telegram — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-12T18:10Z (timer `github-1m-stars`). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-12T23:50Z (timer `github-1m-stars`) · **174** tools · **134** tracked repos · metrics `2026-12-12T23:43:07Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 
-- Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before posting in large groups (wrong *Postgres blackboard* copy kills click-through).
+- Fix GitHub **About + topics** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before posting in large groups (API description is still the old *agent-blackboard* pitch, `topics: []` — kills click-through vs README).
 - Post in **one** relevant group or channel; read pinned rules for self-promo / “Friday share” threads.
 - **≥24h** after identical long copy on Reddit, HN, X, or LinkedIn.
 - Never ask members to brigade stars or mass-forward bots.
@@ -36,7 +36,7 @@ Search for current invite links; do not spam cold DMs or add the link to unrelat
 
 > I kept rebuilding the same AI coding stack on every machine migrate, so I turned the install list into a repo:
 >
-> - **130+** curated tools in `entries.yaml` (editors, MCPs, agents, rules patterns)
+> - **174** curated tools in `entries.yaml` (editors, MCPs, agents, rules patterns)
 > - README + [`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) regen from GitHub stars daily
 > - CC0 — star = bookmark, PRs welcome
 >
