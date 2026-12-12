@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T19:00Z · Timer `github-1m-stars`
+**Updated:** 2026-12-12T19:20Z · Timer `github-1m-stars`
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -33,6 +33,8 @@ Do **not** open awesome-list PRs or Show HN until About matches the README pitch
 | Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | ≥24h between subs |
 | Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | After About + optional social preview |
 | Dev.to | [`DEVTO.md`](DEVTO.md) | Canonical URL + tags |
+| Medium | [`MEDIUM.md`](MEDIUM.md) | **≥48h** vs Dev.to if different canonical |
+| Hashnode | [`HASHNODE.md`](HASHNODE.md) | One canonical across trilogy |
 | LinkedIn | [`LINKEDIN.md`](LINKEDIN.md) | Feed; pin if it hits |
 | Bluesky | [`BSKY.md`](BSKY.md) | ≥24h after duplicate copy elsewhere |
 | X (Twitter) | [`X_TWITTER.md`](X_TWITTER.md) | **After** About fix |

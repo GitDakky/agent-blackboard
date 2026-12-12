@@ -1,16 +1,29 @@
 # Dev.to — Awesome AI Coding (article draft)
 
-**Refreshed:** 2026-12-12T16:50Z (timer `github-1m-stars`). Short social copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-12T19:20Z (timer `github-1m-stars` — polish with [`MEDIUM.md`](MEDIUM.md) + [`HASHNODE.md`](HASHNODE.md)). Short social copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 
 - Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before publishing (Dev.to og:image uses GitHub).
 - Tag suggestions: `#opensource` `#ai` `#mcp` `#cursor` `#devtools` `#awesome`
+- **Canonical:** pick Dev.to **or** GitHub README **or** Medium — only one primary; others use `canonical_url` / import after **≥48h**.
 
 ## Title options
 
 - `Awesome AI Coding: a daily-refreshed CC0 list for MCP, Cursor, and agents`
 - `What I reinstall on every laptop for AI coding (open YAML + generated README)`
+
+## Front matter (Dev.to UI)
+
+```yaml
+---
+title: Awesome AI Coding — daily-refreshed MCP, Cursor, and agent tools (CC0)
+published: false
+tags: opensource, ai, mcp, cursor, devtools, awesome
+canonical_url: https://github.com/GitDakky/agent-blackboard
+cover_image: # optional README screenshot
+---
+```
 
 ## Body (markdown — edit tags/front matter in Dev.to UI)
 
@@ -30,9 +43,14 @@ Contributions: one PR per tool, short "why it matters" line. No paid astroturf.
 If you maintain a tool in the list, open an issue — happy to fix links or categories.
 ```
 
-## Canonical URL
+## Long-form trilogy (optional)
 
-Point canonical to the GitHub README or a stable dev.to URL once published.
+Use the same core story across Dev.to, Medium, and Hashnode with **one** canonical URL:
+
+| Platform | Doc |
+|----------|-----|
+| Medium | [`MEDIUM.md`](MEDIUM.md) |
+| Hashnode | [`HASHNODE.md`](HASHNODE.md) |
 
 ## After publish
 
