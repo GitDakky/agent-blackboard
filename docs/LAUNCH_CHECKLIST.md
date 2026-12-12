@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-12T20:42:49Z` (timer @ 20:40Z) · **153** entries · **113** tracked repos.
 
-**Last lever (@ 20:40Z):** +7 entry batch (Qdrant, Tavily, Crawl4AI, Braintrust, AgentOps, Cognee, Arcade MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) — **no** Cursor Directory dup (20:30Z, <1h) · **no** podcast dup (20:20Z, <1h).
+**Last lever (@ 20:50Z):** awesome-list PR count sync — all four [`AWESOME_*_PR.md`](AWESOME_MCP_PR.md) @ **153** tools + `DISTRO_INDEX` / `ISSUE_12_STATUS` — **no** entry batch (20:40Z, <1h) · **no** metrics refresh (<30m since 20:42) · **no** full awesome batch dup (19:50Z; count-only refresh).
+
+**Prior (@ 20:40Z):** +7 entry batch (Qdrant, Tavily, Crawl4AI, Braintrust, AgentOps, Cognee, Arcade MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) — **no** Cursor Directory dup (20:30Z, <1h) · **no** podcast dup (20:20Z, <1h).
 
 **Prior (@ 20:30Z):** Cursor Directory listing — [`CURSOR_DIRECTORY.md`](CURSOR_DIRECTORY.md).
 
