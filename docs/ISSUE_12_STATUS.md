@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T20:20Z:** `main` @ **`48a6d20`** — **146** tools. Timer lever: **podcast outreach** — [`docs/PODCAST_OUTREACH.md`](docs/PODCAST_OUTREACH.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (19:40Z, <1h) · **no** metrics refresh (<30m since 20:11) · **no** Quora dup (20:00Z, <1h) · **no** metrics-only dup (20:10Z, <1h) · stars **1** · About PATCH still **403**.
+**Update — 2026-12-12T20:30Z:** `main` @ **`4c8ed3e`** (pre-ship) — **146** tools. Timer lever: **Cursor Directory** — [`docs/CURSOR_DIRECTORY.md`](docs/CURSOR_DIRECTORY.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (19:40Z, <1h; eligible **20:40Z**) · **no** metrics refresh (<30m since 20:11) · **no** podcast dup (20:20Z, <1h) · **no** metrics-only dup (20:10Z, <1h) · stars **1** · About PATCH still **403** (`topics: []`, description *Postgres blackboard*).
+
+**Prior — 2026-12-12T20:20Z:** **`4c8ed3e`** — **146** tools. Timer lever: **podcast outreach** — [`docs/PODCAST_OUTREACH.md`](docs/PODCAST_OUTREACH.md) — **no** entry batch · **no** metrics refresh · stars **1**.
 
 **Prior — 2026-12-12T20:10Z:** **`443d22d`** — **146** tools. Timer lever: **`refresh-metrics.sh` + README/LEADERBOARD** (`2026-12-12T20:11:22Z`) + status chain — **no** entry batch · **no** Quora dup · stars **1**.
 
