@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T18:40Z:** `main` @ **`0f12134`** — **138** tools. Timer lever: **entry batch** (+8) + `refresh-metrics.sh` + README/`LEADERBOARD` regen (`2026-12-12T18:41:46Z`) — **no** Mastodon/Threads dup (18:30Z) · **no** metrics-only alone · About PATCH still **403** on integration.
+**Update — 2026-12-12T18:50Z:** `main` @ **`7c43234`** (distro ship; base `c6b36a6`) — **138** tools. Timer lever: **TikTok + Instagram** (`docs/TIKTOK.md`, `docs/INSTAGRAM.md`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` — **no** entry batch (18:40Z, <1h) · **no** metrics refresh (<30m since 18:41Z) · **no** Mastodon/Threads dup (18:30Z) · About PATCH still **403** on integration.
+
+**Prior — 2026-12-12T18:40Z:** `0f12134` — entry batch (+8) + metrics regen (`2026-12-12T18:41:46Z`).
 
 **Prior — 2026-12-12T18:30Z:** `e652636` — Mastodon + Threads (`docs/MASTODON.md`, `docs/THREADS.md`).
 
@@ -17,6 +19,8 @@
 **Last entry batch (18:40Z):** Promptfoo, Arize Phoenix, Opik, Daytona, Steel Browser, Pydantic Logfire, Marvin, Ultravox.
 
 **Prior entry batch (17:40Z):** Trae, RAGFlow, LanceDB, Devika, Helicone, Stagehand, Graphiti, Codegen.
+
+**Prior distro (18:50Z):** [`docs/TIKTOK.md`](docs/TIKTOK.md) · [`docs/INSTAGRAM.md`](docs/INSTAGRAM.md)
 
 **Prior distro (18:30Z):** [`docs/MASTODON.md`](docs/MASTODON.md) · [`docs/THREADS.md`](docs/THREADS.md)
 
@@ -40,4 +44,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`4762b31`** — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)
+**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent **`fe5ae08`** — staging mirror + `CLOUD_PUSH_STATUS.md` (sync after ship)
