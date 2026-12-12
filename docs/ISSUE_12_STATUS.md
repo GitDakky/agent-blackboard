@@ -1,6 +1,6 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T18:40Z:** `main` @ **`61edfb1`** (ship pending) — **138** tools. Timer lever: **entry batch** (+8) + `refresh-metrics.sh` + README/`LEADERBOARD` regen (`2026-12-12T18:41:46Z`) — **no** Mastodon/Threads dup (18:30Z) · **no** metrics-only alone · About PATCH still **403** on integration.
+**Update — 2026-12-12T18:40Z:** `main` @ **`0f12134`** — **138** tools. Timer lever: **entry batch** (+8) + `refresh-metrics.sh` + README/`LEADERBOARD` regen (`2026-12-12T18:41:46Z`) — **no** Mastodon/Threads dup (18:30Z) · **no** metrics-only alone · About PATCH still **403** on integration.
 
 **Prior — 2026-12-12T18:30Z:** `e652636` — Mastodon + Threads (`docs/MASTODON.md`, `docs/THREADS.md`).
 
