@@ -2,13 +2,28 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ `1a2a25e` — **114** tools, **75** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ `fc55ffc` — **114** tools, **75** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
-| **Stars** | **1** (unchanged vs last timer) · gap **999,999** |
-| **GitHub About** | Still **Postgres blackboard** in API — owner paste per `docs/GITHUB_ABOUT.md` |
+| **Stars** | **1** · **Forks** **0** · gap **999,999** |
+| **GitHub About** | Still **Postgres blackboard** in API (PATCH **403**) — owner paste per `docs/GITHUB_ABOUT.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
 | **Rename** | User: **Settings → General → `awesome-ai-coding`** + description/topics (`RENAME_AND_SHIP.md`; API PATCH **403** on integration) |
+
+## Timer `github-1m-stars` @ 2026-12-12T16:10Z
+
+- **Verified:** `main` @ `3ecb201` — **114** tools, **75** tracked, stars **1**, forks **0**; About API still Postgres blackboard; metrics stale `2026-12-12T15:41:52Z`.
+- **Action:** `refresh-metrics.sh` + regen `README.md` / `LEADERBOARD.md` (`2026-12-12T16:11:09Z`) — **no** entry batch (dedupe 15:40Z) · **no** ISSUE_12-only (dedupe 16:00Z) → MCP `push_files` GitDakky + CG-Labs parent `a9b87ba`.
+
+## Timer `github-1m-stars` @ 2026-12-12T16:00Z
+
+- **Verified:** `main` @ `1056bf75` — **114** tools, **75** tracked, stars **1**, forks **0**; About API still Postgres blackboard; metrics `2026-12-12T15:41:52Z`.
+- **Action:** `#12` paste doc — `docs/ISSUE_12_STATUS.md` (PATCH About retried → **403**; **no** entry batch dedupe 15:40Z; **no** LAUNCH_CHECKLIST dedupe 15:50Z) → MCP `push_files` GitDakky + CG-Labs `b0623b3`.
+
+## Timer `github-1m-stars` @ 2026-12-12T15:50Z
+
+- **Verified:** `main` @ `d82a221` — **114** tools, **75** tracked, stars **1** (unchanged); About API still Postgres blackboard; metrics `2026-12-12T15:41:52Z`.
+- **Action:** Distribution lever — `LAUNCH_CHECKLIST.md`, `AWESOME_CURSORRULES_PR.md`, `AWESOME_README_PR.md`, `SHARE.md` + `ISSUE_12_STATUS.md` (**no** entry batch; dedupe 15:40Z) → shipped `1056bf75` via MCP `push_files`.
 
 ## Timer `github-1m-stars` @ 2026-12-12T15:40Z
 
@@ -58,5 +73,5 @@ python3 -c "import yaml,urllib.request; d=yaml.safe_load(urllib.request.urlopen(
 ## Temporal rebuild ([Temporal awesome list expansion](bc-6c148af9-9016-5f57-8c7e-e3cf4c0d5f07))
 
 - **Live:** [README](https://github.com/GitDakky/agent-blackboard/blob/main/README.md) · [LEADERBOARD.md](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) · [DAILY_REFRESH.md](https://github.com/GitDakky/agent-blackboard/blob/main/DAILY_REFRESH.md)
-- **CG-Labs mirror:** branch `cursor/agent-blackboard-temporal-5f07` → `awesome-ai-coding-ship/` + root `CLOUD_PUSH_STATUS.md` (synced @ 15:40Z)
+- **CG-Labs mirror:** branch `cursor/agent-blackboard-temporal-5f07` parent `a9b87ba` → `awesome-ai-coding-ship/` + root `CLOUD_PUSH_STATUS.md` (sync @ 16:10Z)
 - **Cron:** `.github/workflows/daily-metrics.yml` (first run pending 06:15 UTC)

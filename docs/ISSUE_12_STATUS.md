@@ -1,10 +1,10 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T16:00Z:** `main` @ `1056bf75` — **114** tools (unchanged). Timer lever: **#12 paste doc** refresh + PATCH About retried (**403** integration); **no** entry batch (dedupe 15:40Z) · **no** LAUNCH_CHECKLIST (shipped 15:50Z).
+**Update — 2026-12-12T16:10Z:** `main` @ `fc55ffc` — **114** tools (unchanged). Timer lever: **`refresh-metrics` + live `LEADERBOARD.md`** (dedupe ISSUE_12-only @ 16:00Z) · About PATCH still **403** on integration.
 
 ---
 
-**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Entries:** **114** · **GitHub-star tracked:** 75 · **Metrics:** `2026-12-12T15:41:52Z` (unchanged)
+**Stars:** 1 · **Gap:** 999,999 · **Forks:** 0 · **Entries:** **114** · **GitHub-star tracked:** 75 · **Metrics:** `2026-12-12T16:11:09Z`
 
 **About (API):** `Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.` — **mismatch** vs Awesome AI Coding README; owner paste [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
@@ -18,4 +18,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` @ `b0623b3` — staging mirror + `CLOUD_PUSH_STATUS.md` (sync @ 16:00Z)
+**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` parent `a9b87ba` — staging mirror + `CLOUD_PUSH_STATUS.md` (sync @ 16:10Z)
