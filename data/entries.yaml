@@ -1136,3 +1136,54 @@ entries:
     github: camel-ai/camel
     description: Communicative multi-agent framework — role-playing agents for research, codegen, and eval harnesses.
     added: 2026-12-12
+
+  # --- Batch @ 2026-12-12T20:40Z (timer github-1m-stars) ---
+  - id: qdrant
+    name: Qdrant
+    category: memory_context
+    link: https://github.com/qdrant/qdrant
+    github: qdrant/qdrant
+    description: Vector search engine with filtering — fast RAG backends for repo docs and agent memory tiers.
+    added: 2026-12-12
+  - id: tavily
+    name: Tavily
+    category: mcp_servers
+    link: https://github.com/tavily-ai/tavily-python
+    github: tavily-ai/tavily-python
+    description: Research API for agents — web search snippets tuned for coding copilots and deep-research loops.
+    added: 2026-12-12
+  - id: crawl4ai
+    name: Crawl4AI
+    category: memory_context
+    link: https://github.com/unclecode/crawl4ai
+    github: unclecode/crawl4ai
+    description: LLM-friendly web crawler — turn docs sites and changelogs into markdown chunks for RAG pipelines.
+    added: 2026-12-12
+  - id: braintrust
+    name: Braintrust
+    category: testing_review
+    link: https://github.com/braintrustdata/braintrust-sdk
+    github: braintrustdata/braintrust-sdk
+    description: Evals and logging SDK — score agent traces, compare prompts, and gate releases before prod deploys.
+    added: 2026-12-12
+  - id: agentops
+    name: AgentOps
+    category: testing_review
+    link: https://github.com/AgentOps-AI/agentops
+    github: AgentOps-AI/agentops
+    description: Session replay for LLM agents — cost, latency, and tool-call timelines for debugging IDE bots.
+    added: 2026-12-12
+  - id: cognee
+    name: Cognee
+    category: memory_context
+    link: https://github.com/topoteretes/cognee
+    github: topoteretes/cognee
+    description: Knowledge-graph memory layer — ingest code and chats so agents recall architecture decisions.
+    added: 2026-12-12
+  - id: arcade-mcp
+    name: Arcade MCP
+    category: mcp_servers
+    link: https://github.com/ArcadeAI/arcade-mcp
+    github: ArcadeAI/arcade-mcp
+    description: OAuth-backed tool platform — Gmail, GitHub, and SaaS actions for MCP and agent frameworks.
+    added: 2026-12-12
