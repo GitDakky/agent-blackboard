@@ -2,7 +2,7 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ `8823b98` — **114** tools, **75** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ `0be8ffc` — **114** tools, **75** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** |
 | **GitHub About** | Still **Postgres blackboard** in API (PATCH **403**) — owner paste per `docs/GITHUB_ABOUT.md` |
