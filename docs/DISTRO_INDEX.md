@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T19:20Z · Timer `github-1m-stars`
+**Updated:** 2026-12-12T19:30Z · Timer `github-1m-stars`
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -49,6 +49,8 @@ Do **not** open awesome-list PRs or Show HN until About matches the README pitch
 | Instagram | [`INSTAGRAM.md`](INSTAGRAM.md) | Carousel or Reels; link in bio; after About fix |
 | GitHub Discussions | [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) | Enable feature first; pin one announcement; after About fix |
 | Stack Overflow | [`STACKOVERFLOW.md`](STACKOVERFLOW.md) | Answer when relevant; disclose maintainer; no link-only spam |
+| Lobsters | [`LOBSTERS.md`](LOBSTERS.md) | Technical community; **after** About fix; **≥24h** vs duplicate HN copy |
+| Indie Hackers | [`INDIEHACKERS.md`](INDIEHACKERS.md) | Builder story post; **≥24h** after Lobsters if same URL |
 
 ## Ops & metrics (Phase 3)
 
@@ -58,6 +60,7 @@ Do **not** open awesome-list PRs or Show HN until About matches the README pitch
 | README / leaderboard regen | `./scripts/refresh-metrics.sh` · skip if metrics **<30m** fresh |
 | Daily cron | `.github/workflows/daily-metrics.yml` (06:15 UTC) |
 | Star gap | `./scripts/star-gap.sh GitDakky/agent-blackboard` |
+| Goal log | [`STARS_HISTORY.md`](STARS_HISTORY.md) — append each timer / star milestone |
 
 ## Quick verify
 
