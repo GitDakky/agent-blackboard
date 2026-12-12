@@ -2,7 +2,7 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ _pending_ — **114** tools, **75** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ `1a2a25e` — **114** tools, **75** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** (unchanged vs last timer) · gap **999,999** |
 | **GitHub About** | Still **Postgres blackboard** in API — owner paste per `docs/GITHUB_ABOUT.md` |
