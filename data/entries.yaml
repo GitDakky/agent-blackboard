@@ -844,3 +844,61 @@ entries:
     github: microsoft/markitdown
     description: Convert PDFs, Office, and HTML to Markdown for RAG and coding-agent context windows.
     added: 2026-12-12
+
+  # --- Batch @ 2026-12-12T15:40Z (timer github-1m-stars) ---
+  - id: openai-codex
+    name: OpenAI Codex (CLI)
+    category: oss_coding_agents
+    link: https://github.com/openai/codex
+    github: openai/codex
+    description: OpenAI terminal coding agent — local repo edits, tests, and PR flows from the shell.
+    added: 2026-12-12
+  - id: deer-flow
+    name: DeerFlow
+    category: agent_frameworks
+    link: https://github.com/bytedance/deer-flow
+    github: bytedance/deer-flow
+    description: ByteDance deep-research + coding workflow framework; multi-agent graphs for specs and implementation.
+    added: 2026-12-12
+  - id: google-adk
+    name: Google ADK
+    category: agent_frameworks
+    link: https://github.com/google/adk-python
+    github: google/adk-python
+    description: Google Agent Development Kit — build, evaluate, and deploy agents on Gemini with tool/MCP plugins.
+    added: 2026-12-12
+  - id: autogpt
+    name: Auto-GPT
+    category: oss_coding_agents
+    link: https://github.com/Significant-Gravitas/Auto-GPT
+    github: Significant-Gravitas/Auto-GPT
+    description: Pioneer autonomous agent stack — task loops, plugins, and benchmarks that shaped the coding-agent era.
+    added: 2026-12-12
+  - id: letta
+    name: Letta
+    category: memory_context
+    link: https://github.com/letta-ai/letta
+    github: letta-ai/letta
+    description: Stateful agents with durable memory (MemGPT lineage) for long-horizon coding and research sessions.
+    added: 2026-12-12
+  - id: portkey
+    name: Portkey AI Gateway
+    category: agent_frameworks
+    link: https://github.com/Portkey-AI/gateway
+    github: Portkey-AI/gateway
+    description: LLM routing, observability, and guardrails — production glue behind IDE agents and codegen pipelines.
+    added: 2026-12-12
+  - id: pr-agent
+    name: PR-Agent
+    category: testing_review
+    link: https://github.com/qodo-ai/pr-agent
+    github: qodo-ai/pr-agent
+    description: Open-source PR reviewer — descriptions, suggestions, and tests from diff context (Qodo ecosystem).
+    added: 2026-12-12
+  - id: promptflow
+    name: Promptflow
+    category: agent_frameworks
+    link: https://github.com/microsoft/promptflow
+    github: microsoft/promptflow
+    description: Microsoft DAG flows for eval + deployment of LLM apps — pairs with Azure and VS Code agent tooling.
+    added: 2026-12-12
