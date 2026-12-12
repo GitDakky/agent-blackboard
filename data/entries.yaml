@@ -786,3 +786,61 @@ entries:
     commercial: true
     description: Whole-repo review bot with learning across PRs.
     added: 2026-12-12
+
+  # --- Batch @ 2026-12-12T15:10Z (timer github-1m-stars) ---
+  - id: litellm
+    name: LiteLLM
+    category: agent_frameworks
+    link: https://github.com/BerriAI/litellm
+    github: BerriAI/litellm
+    description: OpenAI-compatible gateway across 100+ LLM providers — essential glue for agent toolchains.
+    added: 2026-12-12
+  - id: browser-use
+    name: browser-use
+    category: oss_coding_agents
+    link: https://github.com/browser-use/browser-use
+    github: browser-use/browser-use
+    description: Browser automation for computer-use agents; pairs with Playwright MCP and IDE agents.
+    added: 2026-12-12
+  - id: sweep
+    name: Sweep
+    category: oss_coding_agents
+    link: https://github.com/sweepai/sweep
+    github: sweepai/sweep
+    description: OSS GitHub agent that turns issues into draft PRs with tests.
+    added: 2026-12-12
+  - id: instructor
+    name: Instructor
+    category: agent_frameworks
+    link: https://github.com/instructor-ai/instructor
+    github: instructor-ai/instructor
+    description: Structured LLM outputs (Pydantic) for reliable tool args and codegen pipelines.
+    added: 2026-12-12
+  - id: metagpt
+    name: MetaGPT
+    category: oss_coding_agents
+    link: https://github.com/geekan/MetaGPT
+    github: geekan/MetaGPT
+    description: Multi-role software company sim — PM, architect, and dev agents shipping a repo from one prompt.
+    added: 2026-12-12
+  - id: gpt-researcher
+    name: GPT Researcher
+    category: agent_frameworks
+    link: https://github.com/assafelovic/gpt-researcher
+    github: assafelovic/gpt-researcher
+    description: Deep-research agent for specs, RFCs, and library comparisons before you open the IDE.
+    added: 2026-12-12
+  - id: refact
+    name: Refact
+    category: editors_ides
+    link: https://github.com/smallcloudai/refact
+    github: smallcloudai/refact
+    description: Self-hosted open copilot + agent for VS Code and JetBrains with on-prem models.
+    added: 2026-12-12
+  - id: markitdown
+    name: MarkItDown
+    category: mcp_servers
+    link: https://github.com/microsoft/markitdown
+    github: microsoft/markitdown
+    description: Convert PDFs, Office, and HTML to Markdown for RAG and coding-agent context windows.
+    added: 2026-12-12
