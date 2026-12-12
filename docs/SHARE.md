@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T22:40Z (timer `github-1m-stars`) — **168** tools after +7 entry batch; metrics `2026-12-12T22:43:32Z`; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
+**Refreshed:** 2026-12-12T23:00Z (timer `github-1m-stars`) — **168** tools; metrics `2026-12-12T22:43:32Z`; BetaList draft [`BETA_LIST.md`](BETA_LIST.md); ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Blockers:** [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
@@ -36,6 +36,7 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 |---------|-----------------|
 | **Reddit** (one sub at a time) | [`REDDIT.md`](REDDIT.md) |
 | **Product Hunt** (**168**-tool tagline; re-polish after 22:30Z PH pass if needed) | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) |
+| **BetaList** (submit after About fix; **≥24h** vs PH/HN) | [`BETA_LIST.md`](BETA_LIST.md) |
 | **Dev.to** article | [`DEVTO.md`](DEVTO.md) |
 | **Medium** | [`MEDIUM.md`](MEDIUM.md) |
 | **Hashnode** | [`HASHNODE.md`](HASHNODE.md) |
