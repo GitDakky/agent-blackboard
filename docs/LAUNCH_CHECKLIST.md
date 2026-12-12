@@ -49,13 +49,15 @@ Distribution beats catalog length. Do these **in order**.
 - [ ] **Instagram** — [`INSTAGRAM.md`](INSTAGRAM.md) (carousel or Reels; link in bio).
 - [ ] **GitHub Discussions** — [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) (enable feature; pin announcement; **after** About fix).
 - [ ] **Stack Overflow** — [`STACKOVERFLOW.md`](STACKOVERFLOW.md) (contextual answers only; disclose affiliation).
+- [ ] **Lobsters** — [`LOBSTERS.md`](LOBSTERS.md) (after About fix; **≥24h** vs duplicate HN essay).
+- [ ] **Indie Hackers** — [`INDIEHACKERS.md`](INDIEHACKERS.md) (builder story; **≥24h** after Lobsters if same link).
 - [ ] **Issue #12** — paste [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md); reply **shipped** in Cursor automation thread.
 
 ## Phase 3 — Maintain
 
 - [ ] **Entries** — `data/entries.yaml` + `./scripts/refresh-metrics.sh` (batch 6–8 tools, **≥1h apart** from prior timer batch).
 - [ ] **Daily cron** — `.github/workflows/daily-metrics.yml` (06:15 UTC).
-- [ ] **Progress** — `./scripts/star-gap.sh` · paste updates on [#12](https://github.com/GitDakky/agent-blackboard/issues/12).
+- [ ] **Progress** — `./scripts/star-gap.sh` · log in [`STARS_HISTORY.md`](STARS_HISTORY.md) · paste updates on [#12](https://github.com/GitDakky/agent-blackboard/issues/12).
 
 ## Do not
 
