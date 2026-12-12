@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T22:30Z · Timer `github-1m-stars` (Product Hunt polish @ **161** tools)
+**Updated:** 2026-12-12T22:40Z · Timer `github-1m-stars` (+7 entry batch + awesome PR sync @ **168** tools)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -21,7 +21,7 @@ Do **not** open awesome-list PRs or Show HN until About matches the README pitch
 
 ## Awesome-list PRs (Phase 1)
 
-Polished as a set @ **19:50Z**; count synced @ **21:40Z** — all four cite **161** tools on `main`; open after About fix.
+Polished as a set @ **19:50Z**; count synced @ **22:40Z** — all four cite **168** tools on `main`; open after About fix.
 
 | Audience | Target repo | Paste doc |
 |----------|-------------|-----------|
@@ -34,9 +34,9 @@ Polished as a set @ **19:50Z**; count synced @ **21:40Z** — all four cite **16
 
 | Channel | Doc | Spacing / timing |
 |---------|-----|------------------|
-| Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | **161**-tool titles + first comment; Tue–Thu AM US ET; **after** About fix |
+| Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | **168**-tool titles + first comment; Tue–Thu AM US ET; **after** About fix |
 | Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | ≥24h between subs |
-| Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **161**-tool maker draft; after About fix; **≥24h** vs duplicate Show HN hook |
+| Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **168**-tool maker draft (refreshed 22:30Z; re-polish after next batch); after About fix; **≥24h** vs duplicate Show HN hook |
 | Dev.to | [`DEVTO.md`](DEVTO.md) | Canonical URL + tags |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **≥48h** vs Dev.to if different canonical |
 | Hashnode | [`HASHNODE.md`](HASHNODE.md) | One canonical across trilogy |

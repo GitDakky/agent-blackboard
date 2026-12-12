@@ -1,6 +1,8 @@
 # Paste on [GitDakky/agent-blackboard#12](https://github.com/GitDakky/agent-blackboard/issues/12)
 
-**Update — 2026-12-12T22:30Z:** `main` @ **`c17f88ef`** (chain **`d78cd01`**) — **161** tools. Timer lever: **[`PRODUCT_HUNT.md`](docs/PRODUCT_HUNT.md)** polish @ **161** (tagline, description, maker comment) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (21:40Z, <1h; next **22:40Z**) · **no** metrics refresh (<30m since 22:21) · **no** HN dup (22:10Z, <1h) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.*, `topics: []`, `has_discussions: false`.
+**Update — 2026-12-12T22:40Z:** `main` @ **`3912b0e`** (pre-push) → shipping — **168** tools. Timer lever: **+7 entry batch** (Repomix, Gitingest, Neon MCP, MotherDuck MCP, Sentry MCP, Redis MCP, Outlines) + `refresh-metrics.sh` + README/`LEADERBOARD` (`2026-12-12T22:43:32Z`) + awesome PR count sync @ **168** + `SHARE` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** Product Hunt dup (22:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.*, `topics: []`, `has_discussions: false`.
+
+**Prior — 2026-12-12T22:30Z:** `main` @ **`3912b0e`** (chain **`d78cd01`** / **`c17f88ef`**) — **161** tools. Timer lever: **[`PRODUCT_HUNT.md`](docs/PRODUCT_HUNT.md)** polish @ **161** (tagline, description, maker comment) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** entry batch (21:40Z, <1h; next **22:40Z**) · **no** metrics refresh (<30m since 22:21) · **no** HN dup (22:10Z, <1h) · **no** STARS_HISTORY row (stars unchanged) · stars **1** · About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.*, `topics: []`, `has_discussions: false`.
 
 **Prior — 2026-12-12T22:20Z:** **`deda719`** — **`refresh-metrics.sh` + README/LEADERBOARD** (`2026-12-12T22:21:53Z`) — **no** entry batch · **no** HN dup · stars **1**.
 
@@ -108,4 +110,4 @@
 
 **Trend arrows:** meaningful after 2nd metrics snapshot (day-1 seeded `2026-12-11` for UX)
 
-**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` → sync @ 22:30Z ship (GitDakky **`c17f88ef`**)
+**CG-Labs:** branch `cursor/agent-blackboard-temporal-5f07` → sync @ 22:30Z ship (GitDakky **`08c7c8b`**)
