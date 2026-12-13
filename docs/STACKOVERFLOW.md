@@ -1,6 +1,6 @@
 # Stack Overflow — Awesome AI Coding (resource draft)
 
-**Refreshed:** 2026-12-13T05:50Z (timer `github-1m-stars`) · **210** tools · **170** tracked repos · metrics `2026-12-13T05:42:32Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-13T06:50Z (timer `github-1m-stars`) · **216** tools · **176** tracked repos · metrics `2026-12-13T06:42:19Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 

@@ -1,6 +1,6 @@
 # Smithery — MCP registry listing (Awesome AI Coding)
 
-**Refreshed:** 2026-12-13T05:50Z (timer `github-1m-stars`) · **210** tools · **170** tracked repos · metrics `2026-12-13T05:42:32Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · README mega-list beside Glama.
+**Refreshed:** 2026-12-13T06:50Z (timer `github-1m-stars`) · **216** tools · **176** tracked repos · metrics `2026-12-13T06:42:19Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · README mega-list beside Glama.
 
 ## Pre-flight
 
@@ -17,7 +17,7 @@ Choose one server from [`data/entries.yaml`](../data/entries.yaml) whose upstrea
 |-------|-----------------|
 | **Name** | Upstream MCP official name |
 | **Transport** | stdio / HTTP per upstream docs |
-| **Summary** | Upstream one-liner + “Indexed in **Awesome AI Coding** (**210** tools, CC0).” |
+| **Summary** | Upstream one-liner + “Indexed in **Awesome AI Coding** (**216** tools, CC0).” |
 | **Repository** | Upstream MCP GitHub URL (required) |
 | **Install / config** | Copy from upstream + Smithery CLI hints if listed |
 | **Discovery link** | `https://github.com/GitDakky/agent-blackboard` — *companion checklist, not the server binary* |
