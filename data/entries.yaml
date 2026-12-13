@@ -1340,3 +1340,47 @@ entries:
     github: modelcontextprotocol/servers-archived
     description: Read-only SQLite queries from MCP — inspect local app databases and fixtures during agent debugging.
     added: 2026-12-12
+
+  # --- Batch @ 2026-12-13T00:40Z (timer github-1m-stars) ---
+  - id: kubernetes-mcp
+    name: Kubernetes MCP
+    category: mcp_servers
+    link: https://github.com/containers/kubernetes-mcp-server
+    github: containers/kubernetes-mcp-server
+    description: Native Go MCP for Kubernetes and OpenShift — CRUD resources, pod logs, Helm, and Tekton without wrapping kubectl.
+    added: 2026-12-13
+  - id: mongodb-mcp
+    name: MongoDB MCP
+    category: mcp_servers
+    link: https://github.com/mongodb-js/mongodb-mcp-server
+    github: mongodb-js/mongodb-mcp-server
+    description: Official MongoDB MCP — query Atlas or self-hosted clusters and run aggregations from coding agents.
+    added: 2026-12-13
+  - id: grafana-mcp
+    name: Grafana MCP
+    category: mcp_servers
+    link: https://github.com/grafana/mcp-grafana
+    github: grafana/mcp-grafana
+    description: Official Grafana MCP — dashboards, Prometheus/Loki queries, alerting, and OnCall from IDE agents.
+    added: 2026-12-13
+  - id: terraform-mcp
+    name: Terraform MCP
+    category: mcp_servers
+    link: https://github.com/hashicorp/terraform-mcp-server
+    github: hashicorp/terraform-mcp-server
+    description: HashiCorp Terraform MCP — Registry providers/modules, HCP Terraform workspaces, and IaC automation.
+    added: 2026-12-13
+  - id: datadog-mcp
+    name: Datadog MCP
+    category: mcp_servers
+    link: https://github.com/datadog-labs/mcp-server
+    github: datadog-labs/mcp-server
+    description: Official Datadog MCP setup — connect agents to logs, metrics, traces, and incidents (hosted `mcp.datadoghq.com`).
+    added: 2026-12-13
+  - id: atlassian-mcp
+    name: Atlassian MCP (Jira)
+    category: mcp_servers
+    link: https://github.com/atlassian/atlassian-mcp-server
+    github: atlassian/atlassian-mcp-server
+    description: Official remote MCP for Jira, Confluence, and Bitbucket — search and update work via OAuth from Cursor/Claude.
+    added: 2026-12-13
