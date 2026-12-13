@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T06:22:24Z` (timer @ **06:20Z** manual fallback) · **210** entries · **170** tracked repos · **31↑** / **3↓** / **136→** vs `2026-12-13T05:42:32Z` refresh.
+**Last metrics refresh:** `2026-12-13T06:42:19Z` (timer @ **06:40Z**) · **216** entries · **176** tracked repos · **21↑** / **8↓** / **141→** / **6 new** vs `2026-12-13T06:22:24Z` refresh.
 
-**Last lever (@ 06:30Z):** all four `AWESOME_*_PR.md` @ **210** / **170** + re-finalize [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) (land **06:40Z**) + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **daily-metrics** fix **`51f9290`** · **no** metrics refresh (**06:20Z** dup) · **no** `entries.yaml` land (< **06:40Z**) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 06:40Z):** land [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) (+6 Railway/Google/IBM/Buildkite/Wix/Excalidraw MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync @ **216** / **176** + [`DISTRO_INDEX.md`](DISTRO_INDEX.md) plan + status chain — **no** full distro dup (05:50Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **21↑** / **8↓** / **141→** / **6 new** vs `2026-12-13T06:22:24Z`.
+
+**Prior (@ 06:30Z):** all four `AWESOME_*_PR.md` @ **210** / **170** + re-finalize [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) (land **06:40Z**) + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **daily-metrics** fix **`51f9290`** · **no** metrics refresh (**06:20Z** dup) · **no** `entries.yaml` land (< **06:40Z**) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 06:20Z):** **06:15 UTC** cron **missing** → manual `refresh-metrics.sh` @ **`2026-12-13T06:22:24Z`** + README/`LEADERBOARD` + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **06:40Z**) · **trends:** **31↑** / **3↓** / **136→** vs `2026-12-13T05:42:32Z` · **no** STARS_HISTORY row (stars unchanged).
 
