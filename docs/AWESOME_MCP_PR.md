@@ -1,6 +1,6 @@
 # PR draft — punkpeye/awesome-mcp-servers
 
-**Refreshed:** 2026-12-13T10:30Z (timer `github-1m-stars` — **`main`** @ **`a536f03`**, **234** / **194**; metrics `2026-12-13T10:22:12Z`)
+**Refreshed:** 2026-12-13T10:40Z (timer `github-1m-stars` — post-land **240** / **200**; metrics `2026-12-13T10:42:22Z`)
 
 ## Where to add
 
@@ -23,7 +23,7 @@ Until rename, use `https://github.com/GitDakky/agent-blackboard` in the URL (sam
 ```markdown
 ## Summary
 
-Adds a link to **Awesome AI Coding** — a CC0 curated list (**234** install picks on `main`, daily star trends) focused on what developers actually install for AI-assisted coding (IDEs, first-party MCPs, agent SDKs, rules/memory patterns), complementing this repo's exhaustive MCP server index.
+Adds a link to **Awesome AI Coding** — a CC0 curated list (**240** install picks on `main`, daily star trends) focused on what developers actually install for AI-assisted coding (IDEs, first-party MCPs, agent SDKs, rules/memory patterns), complementing this repo's exhaustive MCP server index.
 
 ## Checklist
 
