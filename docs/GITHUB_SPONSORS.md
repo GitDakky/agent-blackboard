@@ -1,6 +1,6 @@
 # GitHub Sponsors — Awesome AI Coding (owner checklist)
 
-**Refreshed:** 2026-12-13T10:20Z (timer `github-1m-stars`) · **234** tools · **194** tracked repos · metrics `2026-12-13T10:22:12Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
+**Refreshed:** 2026-12-13T10:50Z (timer `github-1m-stars`) · **240** tools · **200** tracked repos · metrics `2026-12-13T10:42:22Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
 
 ## Pre-flight
 
