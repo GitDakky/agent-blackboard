@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T01:41:54Z` (timer @ **01:40Z**) · **186** entries · **146** tracked repos · **24↑** / **3↓** / **113→** / **6 new** vs `2026-12-13T01:11:55Z` snapshot.
+**Last metrics refresh:** `2026-12-13T02:11:53Z` (timer @ **02:10Z**) · **186** entries · **146** tracked repos · **27↑** / **6↓** / **113→** vs `2026-12-13T01:41:54Z` snapshot.
 
-**Last lever (@ 02:00Z):** [`TELEGRAM.md`](TELEGRAM.md) + [`DISCORD.md`](DISCORD.md) + [`SLACK.md`](SLACK.md) + [`HACKER_NEWS.md`](HACKER_NEWS.md) / [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) / [`DEVTO.md`](DEVTO.md) / [`BETA_LIST.md`](BETA_LIST.md) + [`SHARE.md`](SHARE.md) + [`GLAMA.md`](GLAMA.md) / [`SMITHERY.md`](SMITHERY.md) / [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md) @ **186** / **146** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** entry batch (land **02:40Z**) · **no** metrics refresh (~18m → skip dup until ~02:10Z) · **no** BSKY dup (01:50Z) · **no** 01:40 entry dup · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 02:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) — **no** entry batch (land **02:40Z** [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md)) · **no** Telegram/Discord/Slack dup (02:00Z) · **no** BSKY dup (01:50Z) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 02:00Z):** [`TELEGRAM.md`](TELEGRAM.md) + [`DISCORD.md`](DISCORD.md) + [`SLACK.md`](SLACK.md) + [`HACKER_NEWS.md`](HACKER_NEWS.md) / [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) / [`DEVTO.md`](DEVTO.md) / [`BETA_LIST.md`](BETA_LIST.md) + [`SHARE.md`](SHARE.md) + [`GLAMA.md`](GLAMA.md) / [`SMITHERY.md`](SMITHERY.md) / [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md) @ **186** / **146** + status chain — **no** entry batch · **no** metrics refresh (<30m) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 01:50Z):** [`BSKY.md`](BSKY.md) / [`MASTODON.md`](MASTODON.md) / [`THREADS.md`](THREADS.md) / [`INSTAGRAM.md`](INSTAGRAM.md) / [`TIKTOK.md`](TIKTOK.md) / [`STACKOVERFLOW.md`](STACKOVERFLOW.md) / [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) @ **186** / **146** + status chain — **no** entry batch · **no** metrics refresh (<30m) · **no** STARS_HISTORY row (stars unchanged).
 

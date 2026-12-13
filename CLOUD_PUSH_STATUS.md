@@ -2,18 +2,28 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`87e6abf`** — **186** tools, **146** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`4a44cd2`** (pre-push) → metrics refresh pending — **186** tools, **146** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
-| **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T01:41:54Z` |
+| **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T02:11:53Z` |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
 | **Rename** | User: **Settings → General → `awesome-ai-coding`** + description/topics (`RENAME_AND_SHIP.md`; API PATCH **403** on integration) |
 
+## Timer `github-1m-stars` @ 2026-12-13T02:10Z
+
+- **Verified:** `main` @ **`4a44cd2`** — **186** tools, **146** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); entry batch SKIP until **02:40Z** ([`ENTRY_BATCH_0240Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0240Z.md)); metrics `2026-12-13T01:41:54Z` (~30m → refresh OK @ **`02:11:53Z`**).
+- **Action:** `refresh-metrics.sh` + README/`LEADERBOARD` (`2026-12-13T02:11:53Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](awesome-ai-coding-ship/DAILY_REFRESH.md) — **no** entry batch · **no** Telegram/Discord/Slack dup (02:00Z) · **no** BSKY dup (01:50Z) · **no** STARS_HISTORY row (stars unchanged; **27↑** / **6↓** / **113→** on tracked OSS) → MCP GitDakky (pending) · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** (mirror reconcile + metrics).
+
+## Timer `github-1m-stars` @ 2026-12-13T02:00Z
+
+- **Verified:** `main` @ **`4a44cd2`** — **186** tools, **146** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); entry batch SKIP until **02:40Z** ([`ENTRY_BATCH_0240Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0240Z.md)); metrics `2026-12-13T01:41:54Z` (~18m → skip dup until ~02:10Z).
+- **Action:** [`TELEGRAM.md`](awesome-ai-coding-ship/docs/TELEGRAM.md) + [`DISCORD.md`](awesome-ai-coding-ship/docs/DISCORD.md) + [`SLACK.md`](awesome-ai-coding-ship/docs/SLACK.md) + [`HACKER_NEWS.md`](awesome-ai-coding-ship/docs/HACKER_NEWS.md) / [`PRODUCT_HUNT.md`](awesome-ai-coding-ship/docs/PRODUCT_HUNT.md) / [`DEVTO.md`](awesome-ai-coding-ship/docs/DEVTO.md) / [`BETA_LIST.md`](awesome-ai-coding-ship/docs/BETA_LIST.md) + [`SHARE.md`](awesome-ai-coding-ship/docs/SHARE.md) + [`GLAMA.md`](awesome-ai-coding-ship/docs/GLAMA.md) / [`SMITHERY.md`](awesome-ai-coding-ship/docs/SMITHERY.md) / [`GITHUB_SPONSORS.md`](awesome-ai-coding-ship/docs/GITHUB_SPONSORS.md) @ **186** / **146** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** BSKY dup (01:50Z) · **no** 01:40 entry/metrics dup · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`e3bb305`** · **`cd9c781`** · **`1de21e5`** · **`6c7932e`** · **`ced51b1`** · **`4a44cd2`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** @ **`aeb9a29`**.
+
 ## Timer `github-1m-stars` @ 2026-12-13T01:50Z
 
 - **Verified:** `main` @ **`8984cf2`** — **186** tools, **146** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); entry batch SKIP until **02:40Z** ([`ENTRY_BATCH_0240Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0240Z.md)); metrics `2026-12-13T01:41:54Z` (~8m → skip dup).
-- **Action:** [`BSKY.md`](awesome-ai-coding-ship/docs/BSKY.md) / [`MASTODON.md`](awesome-ai-coding-ship/docs/MASTODON.md) / [`THREADS.md`](awesome-ai-coding-ship/docs/THREADS.md) / [`INSTAGRAM.md`](awesome-ai-coding-ship/docs/INSTAGRAM.md) / [`TIKTOK.md`](awesome-ai-coding-ship/docs/TIKTOK.md) / [`STACKOVERFLOW.md`](awesome-ai-coding-ship/docs/STACKOVERFLOW.md) / [`GITHUB_DISCUSSIONS.md`](awesome-ai-coding-ship/docs/GITHUB_DISCUSSIONS.md) @ **186** / **146** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** entry/metrics dup (01:40Z) · **no** hashnode dup (01:30Z) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`8f001b0`** · **`9bf6165`** · **`87e6abf`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** *(pending)*.
+- **Action:** [`BSKY.md`](awesome-ai-coding-ship/docs/BSKY.md) / [`MASTODON.md`](awesome-ai-coding-ship/docs/MASTODON.md) / [`THREADS.md`](awesome-ai-coding-ship/docs/THREADS.md) / [`INSTAGRAM.md`](awesome-ai-coding-ship/docs/INSTAGRAM.md) / [`TIKTOK.md`](awesome-ai-coding-ship/docs/TIKTOK.md) / [`STACKOVERFLOW.md`](awesome-ai-coding-ship/docs/STACKOVERFLOW.md) / [`GITHUB_DISCUSSIONS.md`](awesome-ai-coding-ship/docs/GITHUB_DISCUSSIONS.md) @ **186** / **146** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** entry/metrics dup (01:40Z) · **no** hashnode dup (01:30Z) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`8f001b0`** · **`9bf6165`** · **`87e6abf`** · **`2ca92f5`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** @ **`2f1265b`**.
 
 ## Timer `github-1m-stars` @ 2026-12-13T01:40Z
 
