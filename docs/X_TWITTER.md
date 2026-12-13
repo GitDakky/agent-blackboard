@@ -1,6 +1,6 @@
 # X (Twitter) — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-13T06:50Z (timer `github-1m-stars`) · **216** tools · **176** tracked repos · metrics `2026-12-13T06:42:19Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · short copy: [`SHARE.md`](SHARE.md) · Bluesky: [`BSKY.md`](BSKY.md).
+**Refreshed:** 2026-12-13T07:20Z (timer `github-1m-stars`) · **216** tools · **176** tracked repos · metrics `2026-12-13T07:12:01Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · short copy: [`SHARE.md`](SHARE.md) · Bluesky: [`BSKY.md`](BSKY.md).
 
 ## Pre-flight
 
