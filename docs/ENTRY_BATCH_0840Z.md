@@ -1,10 +1,8 @@
-# Entry batch prep — land @ 2026-12-13T08:40Z
+# Entry batch — landed @ 2026-12-13T08:40Z
 
-**Prepared:** 2026-12-13T07:00Z · **re-finalized** 2026-12-13T07:30Z · **re-finalized** 2026-12-13T08:00Z · **re-finalized** 2026-12-13T08:20Z · **re-finalized** 2026-12-13T08:30Z (timer `github-1m-stars`) · **Do not merge** until **08:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — assumes [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) landed @ **07:40Z**: **222** tools, **182** tracked; post-land: **228** / **188**.
+**Landed:** 2026-12-13T08:40Z (timer `github-1m-stars`) · **`main`** post-land **228** tools (**188** tracked) · metrics **`2026-12-13T08:42:19Z`**.
 
-**Verified:** `github` slugs checked against `data/entries.yaml`, prior entry batch docs through [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) (landed **07:40Z**) — **no duplicate** `id` or `github` values (re-finalized **2026-12-13T08:30Z**: `keephq/keep`, `GitGuardian/ggmcp`, `mem0ai/mem0-mcp`, `e2b-dev/mcp-server`, `tavily-ai/tavily-mcp`, `browserless/browserless-mcp` all **200**; batch **ready to land** @ **08:40Z** after [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) @ **07:40Z** — [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) **landed**)
-
-## Append to `data/entries.yaml`
+## Appended to `data/entries.yaml`
 
 ```yaml
   # --- Batch @ 2026-12-13T08:40Z (timer github-1m-stars) ---
