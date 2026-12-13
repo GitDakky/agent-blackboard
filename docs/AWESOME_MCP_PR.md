@@ -1,6 +1,6 @@
 # PR draft — punkpeye/awesome-mcp-servers
 
-**Refreshed:** 2026-12-13T01:40Z (timer `github-1m-stars`). List **186** tools (**146** tracked) on `main`; metrics `2026-12-13T01:41:54Z`. Submit after **About** matches README. Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before opening the PR so reviewers do not see a Postgres-only description. Registry companion drafts: [`GLAMA.md`](GLAMA.md) · [`SMITHERY.md`](SMITHERY.md).
+**Refreshed:** 2026-12-13T02:30Z (timer `github-1m-stars`). List **186** tools (**146** tracked) on `main`; metrics `2026-12-13T02:11:53Z`. Submit after **About** matches README. Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before opening the PR so reviewers do not see a Postgres-only description. Registry companion drafts: [`GLAMA.md`](GLAMA.md) · [`SMITHERY.md`](SMITHERY.md).
 
 ## Where to add
 
@@ -23,7 +23,7 @@ Until rename, use `https://github.com/GitDakky/agent-blackboard` in the URL (sam
 ```markdown
 ## Summary
 
-Adds a link to **Awesome AI Coding** — a CC0 curated list (**180** install picks on `main`, daily star trends) focused on what developers actually install for AI-assisted coding (IDEs, first-party MCPs, agent SDKs, rules/memory patterns), complementing this repo's exhaustive MCP server index.
+Adds a link to **Awesome AI Coding** — a CC0 curated list (**186** install picks on `main`, daily star trends) focused on what developers actually install for AI-assisted coding (IDEs, first-party MCPs, agent SDKs, rules/memory patterns), complementing this repo's exhaustive MCP server index.
 
 ## Checklist
 
