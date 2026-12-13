@@ -32,6 +32,8 @@ python3 scripts/generate-readme.py
 The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-metrics.yml) runs on a **cron** schedule (**06:15 UTC** daily), executes the scripts above, and opens a commit on `main` when metrics change.
 
 ### UTC day verification (timer `github-1m-stars`)
+**09:40Z verification:** land [`ENTRY_BATCH_0940Z.md`](docs/ENTRY_BATCH_0940Z.md) + `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T09:42:35Z`** (>28m since `2026-12-13T09:12:02Z`) · **234** / **194** · **trends:** **32↑** / **8↓** / **148→** / **6 new** vs `2026-12-13T09:12:02Z`.
+
 **09:10Z verification:** `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T09:12:02Z`** (>28m since `2026-12-13T08:42:19Z`) · **228** / **188** · **trends:** **32↑** / **1↓** / **155→** / **0 new** vs `2026-12-13T08:42:19Z` · **no** `entries.yaml` land (< **09:40Z**).
 
 **08:10Z verification:** `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T08:12:09Z`** (>28m since `2026-12-13T07:42:15Z`) · **222** / **182** · **trends:** **33↑** / **5↓** / **144→** / **0 new** vs `2026-12-13T07:42:15Z` · **no** `entries.yaml` land (< **08:40Z**).
