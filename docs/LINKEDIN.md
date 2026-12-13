@@ -1,6 +1,6 @@
 # LinkedIn — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-13T07:20Z (timer `github-1m-stars`) · **216** tools · **176** tracked repos · metrics `2026-12-13T07:12:01Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-13T07:50Z (timer `github-1m-stars`) · **222** tools · **182** tracked repos · metrics `2026-12-13T07:42:15Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · short copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 
@@ -14,7 +14,7 @@ I stopped reinstalling the same AI dev stack on every laptop.
 
 **Body:**
 
-> I turned our install list into one **CC0** repo: **Awesome AI Coding** (**216** tools, **176** tracked OSS repos) — editors (Cursor, Claude Code, Copilot…), official MCPs (GitHub, Playwright, Context7, Figma…), OSS agents, memory/rules patterns.
+> I turned our install list into one **CC0** repo: **Awesome AI Coding** (**222** tools, **182** tracked OSS repos) — editors (Cursor, Claude Code, Copilot…), official MCPs (GitHub, Playwright, Context7, Figma…), OSS agents, memory/rules patterns.
 >
 > Not a replacement for awesome-mcp-servers — more “what do I actually install for AI coding in 2026,” with daily star trends and an open `entries.yaml`.
 >

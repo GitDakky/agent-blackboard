@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T07:42:15Z` (timer @ **07:40Z**) · **222** entries · **182** tracked repos · **31↑** / **5↓** / **140→** / **6 new** vs `2026-12-13T07:12:01Z` refresh.
 
-**Last lever (@ 07:40Z):** land [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) (+6 Vercel/Postman/Figma/Fly×2/Shopify MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync @ **222** / **182** + status chain — **no** full distro dup (07:20Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **31↑** / **5↓** / **140→** / **6 new** vs `2026-12-13T07:12:01Z`.
+**Last lever (@ 07:50Z):** sync all distro paste docs → **222** / **182** @ `2026-12-13T07:42:15Z` + API verify [`HACKER_NEWS.md`](HACKER_NEWS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** entry dup (07:40Z land) · **no** metrics refresh (**<30m** · 07:42Z) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 07:40Z):** land [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) (+6 Vercel/Postman/Figma/Fly×2/Shopify MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync @ **222** / **182** + status chain — **no** full distro dup (07:20Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **31↑** / **5↓** / **140→** / **6 new** vs `2026-12-13T07:12:01Z`.
 
 **Prior (@ 07:30Z):** all four `AWESOME_*_PR.md` @ **216** / **176** (metrics `2026-12-13T07:12:01Z`) + finalize [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (07:20Z) · **no** metrics refresh (07:10Z · skip dup) · **no** `entries.yaml` land (< **07:40Z** [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md)) · **no** STARS_HISTORY row (stars unchanged).
 
