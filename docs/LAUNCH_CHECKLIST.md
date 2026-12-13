@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T10:42:22Z` (timer @ **10:40Z**) · **240** entries · **200** tracked repos · **27↑** / **3↓** / **164→** / **6 new** vs `2026-12-13T10:22:12Z` refresh.
 
-**Last lever (@ 10:40Z):** land [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) + `refresh-metrics.sh` + `generate-readme.py` + all four `AWESOME_*_PR.md` + `SHARE` @ **240** / **200** + status chain — **no** distro dup (10:30Z) · **no** awesome dup (10:30Z stale counts) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 10:50Z):** sync all distro paste docs → **240** / **200** @ `2026-12-13T10:42:22Z` + API verify [`HACKER_NEWS.md`](HACKER_NEWS.md) + status chain — **no** 10:40 dup (skip land batch · metrics refresh · awesome PR) · **no** metrics refresh (**<30m**) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 10:40Z):** land [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) + `refresh-metrics.sh` + `generate-readme.py` + all four `AWESOME_*_PR.md` + `SHARE` @ **240** / **200** + status chain — **no** distro dup (10:30Z) · **no** awesome dup (10:30Z stale counts) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 10:30Z):** all four `AWESOME_*_PR.md` @ **234** / **194** (metrics `2026-12-13T10:22:12Z`) + finalize [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) + status chain — **no** distro dup (10:20Z) · **no** awesome dup (09:40Z) · **no** metrics refresh (~8m · skip 10:20 dup) · **no** `entries.yaml` land (< **10:40Z**) · **no** STARS_HISTORY row (stars unchanged).
 
