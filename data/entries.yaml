@@ -1905,3 +1905,46 @@ entries:
     github: prisma/mcp
     description: Prisma MCP — schema, migrations, and database introspection for TypeScript data layers in agents.
     added: 2026-12-13
+  # --- Batch @ 2026-12-13T13:40Z (timer github-1m-stars) ---
+  - id: semgrep-mcp-server
+    name: Semgrep MCP
+    category: mcp_servers
+    link: https://github.com/semgrep/mcp
+    github: semgrep/mcp
+    description: Semgrep MCP — static analysis rules, supply-chain scans, and findings triage for secure coding agents.
+    added: 2026-12-13
+  - id: browserstack-mcp-server
+    name: BrowserStack MCP Server
+    category: mcp_servers
+    link: https://github.com/browserstack/mcp-server
+    github: browserstack/mcp-server
+    description: BrowserStack MCP — automate real-device and desktop browsers for agent-driven QA from the IDE.
+    added: 2026-12-13
+  - id: pinecone-assistant-mcp
+    name: Pinecone Assistant MCP
+    category: mcp_servers
+    link: https://github.com/pinecone-io/assistant-mcp
+    github: pinecone-io/assistant-mcp
+    description: Pinecone Assistant MCP — managed RAG assistants, file ingest, and chat over Pinecone hosted indexes.
+    added: 2026-12-13
+  - id: cloud-run-mcp
+    name: Cloud Run MCP
+    category: mcp_servers
+    link: https://github.com/GoogleCloudPlatform/cloud-run-mcp
+    github: GoogleCloudPlatform/cloud-run-mcp
+    description: Google Cloud Run MCP — deploy services, inspect revisions, and stream logs for GCP agent workflows.
+    added: 2026-12-13
+  - id: circleci-mcp-server
+    name: CircleCI MCP Server
+    category: mcp_servers
+    link: https://github.com/CircleCI-Public/mcp-server-circleci
+    github: CircleCI-Public/mcp-server-circleci
+    description: Official CircleCI MCP — pipelines, workflows, and job logs for CI-aware coding agents.
+    added: 2026-12-13
+  - id: socket-mcp
+    name: Socket MCP
+    category: mcp_servers
+    link: https://github.com/SocketDev/socket-mcp
+    github: SocketDev/socket-mcp
+    description: Socket MCP — dependency supply-chain risk, alerts, and SBOM context for agent security reviews.
+    added: 2026-12-13
