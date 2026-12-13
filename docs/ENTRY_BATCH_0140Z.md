@@ -1,8 +1,8 @@
 # Entry batch prep — land @ 2026-12-13T01:40Z
 
-**Prepared:** 2026-12-13T00:30Z (timer `github-1m-stars`) · **Do not merge** until **≥1h** after **00:40Z** batch (`main` post-land: **180** tools, **140** tracked).
+**Prepared:** 2026-12-13T00:30Z (timer `github-1m-stars`) · **Do not merge** until **01:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — `main` today: **180** tools, **140** tracked; post-land: **186** / **146**.
 
-**Verified:** `github` slugs checked against `data/entries.yaml` and [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) — **no duplicate** `id` or `github` values. All six repos are vendor-maintained MCP servers or official catalogs.
+**Verified:** `github` slugs checked against `data/entries.yaml` and [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) — **no duplicate** `id` or `github` values (re-checked **2026-12-13T01:20Z**: `awslabs/mcp`, `Azure/azure-mcp`, `Snowflake-Labs/mcp`, `elastic/mcp-server-elasticsearch`, `googleapis/mcp-toolbox`, `microsoft/mcp` all **200**). All six repos are vendor-maintained MCP servers or official catalogs.
 
 **On land:** append YAML below to end of `data/entries.yaml`, run `scripts/refresh-metrics.sh` && `scripts/generate-readme.py`, sync awesome PR counts → **186** tools (**146** tracked).
 
