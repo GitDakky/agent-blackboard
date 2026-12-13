@@ -1,17 +1,17 @@
 # Bluesky — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-12T17:00Z (timer `github-1m-stars`). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · HN: [`HACKER_NEWS.md`](HACKER_NEWS.md).
+**Refreshed:** 2026-12-13T00:00Z (timer `github-1m-stars`) · **174** tools · **134** tracked repos · metrics `2026-12-12T23:43:07Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · HN: [`HACKER_NEWS.md`](HACKER_NEWS.md).
 
 ## Pre-flight
 
-- Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before posting (metadata mismatch still says Postgres blackboard).
+- Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before posting (metadata mismatch vs README; `topics: []`).
 - Single post + optional short thread; **≥24h** after identical copy on LinkedIn/X.
 
 ## Post (≤300 chars — fits one skeet)
 
 **Option A (short):**
 
-> CC0 **Awesome AI Coding** — one bookmark for Cursor, MCP, and agent tools on every new machine. Daily star leaderboard, open `entries.yaml`. PRs welcome.  
+> CC0 **Awesome AI Coding** (**174** tools) — one bookmark for Cursor, MCP, and agent tools on every new machine. Daily star leaderboard, open `entries.yaml`. PRs welcome.  
 > https://github.com/GitDakky/agent-blackboard
 
 **Option B (with rename note):**

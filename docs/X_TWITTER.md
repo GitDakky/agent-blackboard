@@ -1,10 +1,10 @@
 # X (Twitter) — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-12T17:10Z (timer `github-1m-stars`). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · short copy: [`SHARE.md`](SHARE.md) · Bluesky: [`BSKY.md`](BSKY.md).
+**Refreshed:** 2026-12-13T00:00Z (timer `github-1m-stars`) · **174** tools · **134** tracked repos · metrics `2026-12-12T23:43:07Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · short copy: [`SHARE.md`](SHARE.md) · Bluesky: [`BSKY.md`](BSKY.md).
 
 ## Pre-flight
 
-- Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before amplifying (API still says *Postgres blackboard*).
+- Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before amplifying (API still says *Durable shared Postgres memory…* vs README awesome-list pitch; `topics: []`).
 - Post **after** About fix; Tue–Thu US business hours perform best for dev tools.
 - **≥24h** after identical long copy on LinkedIn; can be same day if the post is shorter and not a copy-paste of LinkedIn body.
 
@@ -30,7 +30,7 @@
 
 **Tools angle:**
 
-> 122-tool install list (and growing): which MCP + IDE + agent repos I actually star for AI coding. Open data, daily metrics.  
+> **174**-tool install list (and growing): which MCP + IDE + agent repos I actually star for AI coding. Open data, daily metrics.  
 > https://github.com/GitDakky/agent-blackboard
 
 **MCP angle:**

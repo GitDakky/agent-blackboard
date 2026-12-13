@@ -1,10 +1,10 @@
 # LinkedIn — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-12T17:00Z (timer `github-1m-stars`). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-13T00:00Z (timer `github-1m-stars`) · **174** tools · **134** tracked repos · metrics `2026-12-12T23:43:07Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · short copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 
-- **About + topics** fixed per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before amplifying (wrong *Postgres blackboard* copy hurts link CTR).
+- **About + topics** fixed per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before amplifying (API description still *Durable shared Postgres memory…* — hurts link CTR vs README).
 - Post **after** About fix; Tue–Thu US business hours; pin for 48h if it performs.
 
 ## Post (feed)
@@ -14,7 +14,7 @@ I stopped reinstalling the same AI dev stack on every laptop.
 
 **Body:**
 
-> I turned our install list into one **CC0** repo: **Awesome AI Coding** — editors (Cursor, Claude Code, Copilot…), official MCPs (GitHub, Playwright, Context7, Figma…), OSS agents, memory/rules patterns.
+> I turned our install list into one **CC0** repo: **Awesome AI Coding** (**174** tools, **134** tracked OSS repos) — editors (Cursor, Claude Code, Copilot…), official MCPs (GitHub, Playwright, Context7, Figma…), OSS agents, memory/rules patterns.
 >
 > Not a replacement for awesome-mcp-servers — more “what do I actually install for AI coding in 2026,” with daily star trends and an open `entries.yaml`.
 >
