@@ -2,14 +2,19 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`8d92921`** (timer **13:00Z** verify) — **252** tools, **214** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`6bf2280`** (timer **13:10Z** prep) — **252** tools, **214** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
-| **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T12:39:59Z` |
-| **Links CI** | **success** @ **`2a2f74e`** ([49111987013](https://github.com/GitDakky/agent-blackboard/actions/runs/49111987013)) · CG-Labs mirror this tick |
+| **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T13:12:41Z` |
+| **Links CI** | **re-run** this push (prior **failure** @ **`6bf2280`** [49112975017](https://github.com/GitDakky/agent-blackboard/actions/runs/49112975017) — glama 500) · CG-Labs mirror **pending** PAT |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
 | **Rename** | User: **Settings → General → `awesome-ai-coding`** + description/topics (`RENAME_AND_SHIP.md`; API PATCH **403** on integration) |
+
+## Timer `github-1m-stars` @ 2026-12-13T13:10Z
+
+- **Verified:** GitDakky `main` @ **`6bf2280`** — **252** tools, **214** tracked, stars **1**, forks **0**, gap **999,999**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); metrics `2026-12-13T12:39:59Z` → **`2026-12-13T13:12:41Z`** (`refresh-metrics.sh`, >30m); [`ENTRY_BATCH_1240Z.md`](docs/ENTRY_BATCH_1240Z.md) **landed** **12:40Z**; [`ENTRY_BATCH_1340Z.md`](docs/ENTRY_BATCH_1340Z.md) **ready** (**13:40Z**, land **≥13:38Z**, **~28m** — **no land**); [`ENTRY_BATCH_1440Z.md`](docs/ENTRY_BATCH_1440Z.md) **prepped** (**14:40Z**); **1340Z** slugs **6/6** **200**; local links lint **OK**; Links CI **failure** @ **`6bf2280`** ([49112975017](https://github.com/GitDakky/agent-blackboard/actions/runs/49112975017) — `glama.ai` **500**); lint **5xx retry/warn** fix; **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`).
+- **Action:** `refresh-metrics.sh` @ **`2026-12-13T13:12:41Z`** + Links hardening + status chain — **no** `entries.yaml` land · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky *(this push)* · CG-Labs **`cursor/agent-blackboard-temporal-5f07`** *(mirror pending PAT)*.
 
 ## Timer `github-1m-stars` @ 2026-12-13T13:00Z
 
