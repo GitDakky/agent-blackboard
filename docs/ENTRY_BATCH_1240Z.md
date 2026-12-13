@@ -6,7 +6,7 @@
 
 **Verified:** six slugs **200** pre-land; **no duplicate** `id` or `github` vs prior batches.
 
-**Next:** [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) @ **13:40Z**.
+**Next:** [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) @ **13:40Z** (land **≥13:38Z**) · then [`ENTRY_BATCH_1440Z.md`](ENTRY_BATCH_1440Z.md) **prepped** @ **14:40Z**.
 
 **Landed YAML** (append-only; now on `main`):
 
