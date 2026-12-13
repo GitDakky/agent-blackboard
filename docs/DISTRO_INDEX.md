@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T06:50Z · Timer `github-1m-stars` (**216** / **176** on `main` @ **`a69e3f8`**; [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) **landed** **06:40Z**; metrics `2026-12-13T06:42:19Z`; paste set @ **06:50Z**; external distro **blocked** — About `topics: []`)
+**Updated:** 2026-12-13T07:00Z · Timer `github-1m-stars` (**216** / **176** on `main` @ **`7e9f05d`**; [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) **landed** **06:40Z**; metrics `2026-12-13T06:42:19Z`; paste set @ **06:50Z**; external distro **blocked** — About `topics: []`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -46,6 +46,8 @@ Polished as a set @ **19:50Z**; count synced @ **06:50Z** — social paste set c
 | Entry batch (landed) | [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md) | +6 Heroku/DO/HubSpot/Salesforce/monday/Zapier MCP · **204** / **164** @ **04:40Z** |
 | Entry batch (landed) | [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) | +6 Okta/HuggingFace/CrowdStrike/JetBrains/PlanetScale/Upstash MCP · **210** / **170** @ **05:40Z** |
 | Entry batch (landed) | [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) | +6 Railway/Google/IBM/Buildkite/Wix/Excalidraw MCP · **216** / **176** @ **06:40Z** |
+| Entry batch (queued) | [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) | +6 Vercel/Postman/Figma/Fly/Shopify MCP · land **07:40Z** → **222** / **182** |
+| Entry batch (prepped) | [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) | +6 Keep/GitGuardian/Mem0/E2B/Tavily/Browserless MCP · land **08:40Z** → **228** / **188** |
 | Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | **216**-tool discussion draft (06:50Z sync); **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **216**-tool article draft (06:50Z sync); **≥48h** vs Dev.to if different canonical |
 | Hashnode | [`HASHNODE.md`](HASHNODE.md) | **216**-tool article draft (06:50Z sync); one canonical across trilogy |
