@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T02:42:06Z` (timer @ **02:40Z**) · **192** entries · **152** tracked repos · **25↑** / **2↓** / **119→** / **6 new** vs `2026-12-13T02:11:53Z` refresh.
+**Last metrics refresh:** `2026-12-13T03:12:00Z` (timer @ **03:10Z**) · **192** entries · **152** tracked repos · **27↑** / **2↓** / **123→** vs `2026-12-13T02:42:06Z` refresh.
 
-**Last lever (@ 03:00Z):** finalize [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) slugs (post-**0240Z** dedup, repos **200**) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) cron note (**06:15 UTC**) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** external distro ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md): `topics: []`) · **no** distro dup (02:50Z) · **no** `entries.yaml` land (< **03:40Z**) · **no** metrics refresh (~18m → skip dup until ~**03:10Z**) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 03:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) — **no** entry batch (land **03:40Z** [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md)) · **no** distro dup (02:50Z) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 03:00Z):** finalize [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) slugs (post-**0240Z** dedup, repos **200**) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) cron note (**06:15 UTC**) + status chain — **no** external distro ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md): `topics: []`) · **no** distro dup (02:50Z) · **no** `entries.yaml` land (< **03:40Z**) · **no** metrics refresh (~18m → skip dup until ~**03:10Z**) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 02:50Z):** sync HN / PH / Dev.to / BetaList / Telegram / Discord / Slack / Reddit / X / LinkedIn / Hashnode / Medium / Quora / YouTube / Bluesky / Mastodon / Threads / TikTok / Instagram / Stack Overflow / Discussions / Glama / Smithery / [`SHARE.md`](SHARE.md) @ **192** / **152** (metrics `02:42:06Z`) + status chain — **no** `entries.yaml` land (< **03:40Z**) · **no** metrics refresh (~8m → skip dup) · **no** entry/metrics dup (02:40Z) · **no** STARS_HISTORY row (stars unchanged).
 
