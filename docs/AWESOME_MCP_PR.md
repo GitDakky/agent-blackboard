@@ -2,6 +2,8 @@
 
 **Refreshed:** 2026-12-13T11:40Z (timer `github-1m-stars` — **246** / **208**; metrics `2026-12-13T11:49:02Z`)
 
+**Submission status @ 2026-12-13T12:00Z:** **Not opened** — blocked on Phase 0 ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)): API About still *Postgres blackboard*, `topics: []`. Open **after** owner paste from [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md).
+
 ## Where to add
 
 Open [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) and find a **Related lists**, **Ecosystem**, or **Community** section near the top. If none exists, add a short `## Related lists` before the server categories.

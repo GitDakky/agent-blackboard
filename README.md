@@ -28,7 +28,9 @@
 
 If this saves you an afternoon of tab-hunting, **leave a star** — it's how other builders find the list.
 
-Next scheduled entry batch: [`docs/ENTRY_BATCH_1240Z.md`](docs/ENTRY_BATCH_1240Z.md) (Browserbase, Slack, MySQL, Render, MATLAB, Prisma MCP).
+**Owner unblock (30s):** GitHub **Settings → General** — paste description + topics from [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md) so search/awesome-list reviewers see *Awesome AI Coding*, not the old Postgres pitch ([`docs/LAUNCH_BLOCKERS.md`](docs/LAUNCH_BLOCKERS.md)).
+
+Next scheduled entry batch: [`docs/ENTRY_BATCH_1240Z.md`](docs/ENTRY_BATCH_1240Z.md) (Browserbase, Slack, MySQL, Render, MATLAB, Prisma MCP) — lands **12:40Z**.
 
 ## Personal & assistant agents
 General assistants (open web or closed) useful for coding-adjacent work — research, specs, refactors, shell one-liners.

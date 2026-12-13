@@ -2,6 +2,8 @@
 
 **Refreshed:** 2026-12-13T11:40Z (timer `github-1m-stars` — **246** / **208**; metrics `2026-12-13T11:49:02Z`)
 
+**Submission status @ 2026-12-13T12:00Z:** **Not opened** — blocked on Phase 0 ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)); open **after** [`AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md) or in parallel once About matches README.
+
 **Why:** Rules/Cursor users overlap this list (MCP, memory, agents). **~41k★** on awesome-cursorrules = high-intent distribution.
 
 **When:** After GitHub **About** matches Awesome AI Coding — see [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md).
