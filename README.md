@@ -24,7 +24,7 @@
 
 **Temporal list:** every entry has an **Added** date; GitHub **Stars** and **Trend** (↑→↓) refresh daily from [`data/metrics.json`](data/metrics.json) (see [DAILY_REFRESH.md](DAILY_REFRESH.md)). **Source of truth:** [`data/entries.yaml`](data/entries.yaml).
 
-**Last metrics refresh:** 2026-12-13T11:12:13Z · **240** entries · **200** tracked GitHub repos.
+**Last metrics refresh:** 2026-12-13T11:12:13Z · **240** entries · **202** tracked GitHub repos.
 
 If this saves you an afternoon of tab-hunting, **leave a star** — it's how other builders find the list.
 
@@ -102,7 +102,7 @@ Self-hostable or local agents that edit repos, run terminals, and open PRs.
 | [ForgeCode](https://github.com/antinomyhq/forge) | 7,644 | 2026-12-12 | → | https://github.com/antinomyhq/forge | Rust-native terminal coding agent with workflow recipes. |
 | [TaskWeaver](https://github.com/microsoft/TaskWeaver) | 6,152 | 2026-12-12 | → | https://github.com/microsoft/TaskWeaver | Microsoft code-first agent for data analysis and repo automation via composable plugins. |
 | [Amazon Q CLI (open components)](https://github.com/aws/amazon-q-developer-cli) | 1,985 | 2026-12-12 | ↓ | https://github.com/aws/amazon-q-developer-cli | Local CLI pieces for Amazon Q Developer — scriptable agent hooks. |
-| [Mentat](https://github.com/AbanteAI/mentat) | — | 2026-12-12 | — | https://github.com/AbanteAI/mentat | Terminal agent focused on coordinated multi-file edits (upstream repo archived). |
+| [Mentat](https://github.com/AbanteAI/archive-old-cli-mentat) | — | 2026-12-12 | — | https://github.com/AbanteAI/archive-old-cli-mentat | Terminal agent focused on coordinated multi-file edits (upstream repo archived). |
 
 ## Agent frameworks
 Libraries to build multi-step agents, graphs, and tool loops (bring your own IDE).
@@ -161,7 +161,7 @@ Where most builders live — inline completion plus agent panels.
 | [Void](https://github.com/voideditor/void) | 28,683 | 2026-12-12 | ↓ | https://github.com/voideditor/void | Open-source Cursor-class fork of VS Code for local AI control. |
 | [Refact](https://github.com/smallcloudai/refact) | 3,530 | 2026-12-12 | → | https://github.com/smallcloudai/refact | Self-hosted open copilot + agent for VS Code and JetBrains with on-prem models. |
 | [JetBrains AI Assistant](https://www.jetbrains.com/ai/) | — | 2026-12-12 | — | https://www.jetbrains.com/ai/ | Inline chat and completion across JetBrains IDEs. |
-| [Supermaven](https://supermaven.com) | — | 2026-12-12 | — | https://supermaven.com | Ultra-fast inline completion across popular editors. |
+| [Supermaven](https://github.com/supermaven-inc/supermaven-nvim) | — | 2026-12-12 | — | https://github.com/supermaven-inc/supermaven-nvim | Ultra-fast inline completion — Neovim plugin (marketing site offline; org absorbed into Cursor). |
 
 ## MCP servers
 Model Context Protocol — plug databases, GitHub, browsers, and SaaS into Cursor, Claude, VS Code, and more.

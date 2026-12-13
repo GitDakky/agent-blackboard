@@ -379,8 +379,8 @@ entries:
   - id: mentat
     name: Mentat
     category: oss_coding_agents
-    link: https://github.com/AbanteAI/mentat
-    github: null
+    link: https://github.com/AbanteAI/archive-old-cli-mentat
+    github: AbanteAI/archive-old-cli-mentat
     description: Terminal agent focused on coordinated multi-file edits (upstream repo archived).
     added: 2026-12-12
   - id: plandex
@@ -609,10 +609,10 @@ entries:
   - id: supermaven
     name: Supermaven
     category: editors_ides
-    link: https://supermaven.com
-    github: null
+    link: https://github.com/supermaven-inc/supermaven-nvim
+    github: supermaven-inc/supermaven-nvim
     commercial: true
-    description: Ultra-fast inline completion across popular editors.
+    description: Ultra-fast inline completion — Neovim plugin (marketing site offline; org absorbed into Cursor).
     added: 2026-12-12
   - id: gemini-cli
     name: Gemini CLI
