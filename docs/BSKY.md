@@ -1,6 +1,6 @@
 # Bluesky — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-13T02:50Z (timer `github-1m-stars`) · **192** tools · **152** tracked repos · metrics `2026-12-13T02:42:06Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · HN: [`HACKER_NEWS.md`](HACKER_NEWS.md).
+**Refreshed:** 2026-12-13T03:50Z (timer `github-1m-stars`) · **198** tools · **158** tracked repos · metrics `2026-12-13T03:42:13Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · HN: [`HACKER_NEWS.md`](HACKER_NEWS.md).
 
 ## Pre-flight
 
@@ -11,7 +11,7 @@
 
 **Option A (short):**
 
-> CC0 **Awesome AI Coding** (**192** tools) — one bookmark for Cursor, MCP, and agent tools on every new machine. Daily star leaderboard, open `entries.yaml`. PRs welcome.  
+> CC0 **Awesome AI Coding** (**198** tools) — one bookmark for Cursor, MCP, and agent tools on every new machine. Daily star leaderboard, open `entries.yaml`. PRs welcome.  
 > https://github.com/GitDakky/agent-blackboard
 
 **Option B (with rename note):**
