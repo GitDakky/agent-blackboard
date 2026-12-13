@@ -1,6 +1,6 @@
 # PR draft — punkpeye/awesome-mcp-servers
 
-**Refreshed:** 2026-12-13T11:40Z (timer `github-1m-stars` — **246** / **208**; metrics `2026-12-13T11:49:02Z`)
+**Refreshed:** 2026-12-13T12:40Z (timer `github-1m-stars` — **252** / **214**; metrics `2026-12-13T12:39:59Z`)
 
 **Submission status @ 2026-12-13T12:00Z:** **Not opened** — blocked on Phase 0 ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)): API About still *Postgres blackboard*, `topics: []`. Open **after** owner paste from [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md).
 
@@ -25,7 +25,7 @@ Until rename, use `https://github.com/GitDakky/agent-blackboard` in the URL (sam
 ```markdown
 ## Summary
 
-Adds a link to **Awesome AI Coding** — a CC0 curated list (**246** install picks on `main`, daily star trends) focused on what developers actually install for AI-assisted coding (IDEs, first-party MCPs, agent SDKs, rules/memory patterns), complementing this repo's exhaustive MCP server index.
+Adds a link to **Awesome AI Coding** — a CC0 curated list (**252** install picks on `main`, daily star trends) focused on what developers actually install for AI-assisted coding (IDEs, first-party MCPs, agent SDKs, rules/memory patterns), complementing this repo's exhaustive MCP server index.
 
 ## Checklist
 

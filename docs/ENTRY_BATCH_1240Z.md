@@ -1,12 +1,14 @@
 # Entry batch prep — land @ 2026-12-13T12:40Z
 
-**Next timer:** **READY** for **12:40Z** — do not land until then ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)).
+**Status:** **LANDED** @ **2026-12-13T12:40Z** (timer `github-1m-stars` @ **12:30Z** tick, land **≥12:38Z**) — **252** tools, **214** tracked; metrics `2026-12-13T12:39:59Z`.
 
-**Prepared:** 2026-12-13T11:00Z · **finalized** 2026-12-13T11:30Z (timer `github-1m-stars`) · assumes [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) **landed** @ **11:40Z**: **246** tools, **208** tracked; post-land: **252** / **212**.
+**Prepared:** 2026-12-13T11:00Z · **finalized** 2026-12-13T11:30Z · [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) **landed** **11:40Z**.
 
-**Verified:** `github` slugs checked against `data/entries.yaml`, prior entry batch docs through [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) (**landed** **11:40Z**) — **no duplicate** `id` or `github` values (re-verified **2026-12-13T12:20Z** on `main` @ **`cebc3b9`**, metrics `2026-12-13T11:51:09Z`; **246**/**208** pre-land; six slugs **200**; batch **ready to land** @ **12:40Z** — **do not land before 12:38Z** (~**18m** from **12:20Z**))
+**Verified:** six slugs **200** pre-land; **no duplicate** `id` or `github` vs prior batches.
 
-**On land:** append YAML below to end of `data/entries.yaml`, run `scripts/refresh-metrics.sh` && `scripts/generate-readme.py`, sync awesome PR counts → **252** tools (**212** tracked).
+**Next:** [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) @ **13:40Z**.
+
+**Landed YAML** (append-only; now on `main`):
 
 ## Append to `data/entries.yaml`
 
