@@ -2,7 +2,7 @@
 
 **Prepared:** 2026-12-13T01:30Z (timer `github-1m-stars`) · **Do not merge** until **02:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — assumes [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) landed @ **01:40Z**: **186** tools, **146** tracked; post-land: **192** / **152**.
 
-**Verified:** `github` slugs checked against `data/entries.yaml`, [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md), and [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) — **no duplicate** `id` or `github` values (re-checked **2026-12-13T01:30Z**: `github/github-mcp-server`, `temporalio/temporal-mcp`, `modelcontextprotocol/python-sdk`, `modelcontextprotocol/typescript-sdk`, `modelcontextprotocol/inspector`, `clickhouse/mcp-clickhouse` all **200**).
+**Verified:** `github` slugs checked against `data/entries.yaml`, [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md), and [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) — **no duplicate** `id` or `github` values (re-checked **2026-12-13T02:20Z** (timer `github-1m-stars`): `github/github-mcp-server`, `temporalio/temporal-mcp`, `modelcontextprotocol/python-sdk`, `modelcontextprotocol/typescript-sdk`, `modelcontextprotocol/inspector`, `clickhouse/mcp-clickhouse` all **200**; `ClickHouse/mcp-clickhouse` resolves case-insensitively).
 
 **On land:** append YAML below to end of `data/entries.yaml`, run `scripts/refresh-metrics.sh` && `scripts/generate-readme.py`, sync awesome PR counts → **192** tools (**152** tracked).
 
