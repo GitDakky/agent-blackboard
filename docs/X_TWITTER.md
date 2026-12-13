@@ -1,6 +1,6 @@
 # X (Twitter) — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-13T02:20Z (timer `github-1m-stars`) · **186** tools · **146** tracked repos · metrics `2026-12-13T02:11:53Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · short copy: [`SHARE.md`](SHARE.md) · Bluesky: [`BSKY.md`](BSKY.md).
+**Refreshed:** 2026-12-13T02:50Z (timer `github-1m-stars`) · **192** tools · **152** tracked repos · metrics `2026-12-13T02:42:06Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · short copy: [`SHARE.md`](SHARE.md) · Bluesky: [`BSKY.md`](BSKY.md).
 
 ## Pre-flight
 
@@ -30,7 +30,7 @@
 
 **Tools angle:**
 
-> **186**-tool install list (and growing): which MCP + IDE + agent repos I actually star for AI coding. Open data, daily metrics.  
+> **192**-tool install list (and growing): which MCP + IDE + agent repos I actually star for AI coding. Open data, daily metrics.  
 > https://github.com/GitDakky/agent-blackboard
 
 **MCP angle:**
