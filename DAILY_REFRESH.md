@@ -32,6 +32,8 @@ python3 scripts/generate-readme.py
 The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-metrics.yml) runs on a **cron** schedule (**06:15 UTC** daily), executes the scripts above, and opens a commit on `main` when metrics change.
 
 ### UTC day verification (timer `github-1m-stars`)
+**07:10Z verification:** `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T07:12:01Z`** (>28m since `2026-12-13T06:42:19Z`) · **216** / **176** · **trends:** **28↑** / **8↓** / **140→** vs `2026-12-13T06:42:19Z` · **no** `entries.yaml` land (< **07:40Z**).
+
 
 **06:25Z fix (workflow **451200114**):** API confirmed `.github/workflows/daily-metrics.yml` on **`main`** (cron `15 6 * * *` = **06:15 UTC**, `workflow_dispatch`, `permissions: contents: write`) — **0** runs before fix because the workflow referenced **`cli/cli-action@v2`**, which **does not exist** on GitHub (404), and **`refresh-metrics.sh`** calls `gh api` without **`GH_TOKEN`** on the runner. Repair: drop the bogus action (use preinstalled `gh`), set `GH_TOKEN: ${{ github.token }}` on the refresh step. **Next scheduled run:** **2026-12-14 06:15 UTC**. Manual metrics @ **`2026-12-13T06:22:24Z`** remain valid until cron succeeds.
 
@@ -44,7 +46,7 @@ The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-met
 | Latest `data/metrics.json` stamp | `2026-12-13T06:22:24Z` (manual fallback) |
 | Latest snapshot file | `data/metrics/snapshots/2026-12-13.json` |
 | `2026-12-12.json` snapshot | Retained for day-over-day trends |
-| Manual refresh spacing | Refreshed **06:42:19Z** @ timer **06:40Z** (with entry land) · skip dup until ~**07:12Z** (**<30m** rule; timer @ **06:50Z**) |
+| Manual refresh spacing | Manual @ timer **07:10Z** (`2026-12-13T07:12:01Z`) · skip dup until ~**07:42Z** (**<30m**) |
 | Owner early run | GitHub **Actions → Daily metrics → Run workflow** (`workflow_dispatch` on `main`) |
 
 ## Adding an entry
