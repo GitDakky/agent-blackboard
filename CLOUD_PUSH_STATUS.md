@@ -2,14 +2,19 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`e99a153`** (timer **11:50Z** reconcile) — **246** tools, **208** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`PLACEHOLDER_SHA`** (timer **12:00Z**) — **246** tools, **208** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T11:51:09Z` |
-| **Links CI** | Run [**49106530119**](https://github.com/GitDakky/agent-blackboard/actions/runs/49106530119) @ **`e99a153`** → **success** |
+| **Links CI** | Run **PLACEHOLDER_RUN** @ **`PLACEHOLDER_SHA`** → **PLACEHOLDER_CI** |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
 | **Rename** | User: **Settings → General → `awesome-ai-coding`** + description/topics (`RENAME_AND_SHIP.md`; API PATCH **403** on integration) |
+
+## Timer `github-1m-stars` @ 2026-12-13T12:00Z
+
+- **Verified:** `main` @ **`710a65e`** — **246** tools, **208** tracked, stars **1**, forks **0**, gap **999,999**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); metrics `2026-12-13T11:51:09Z` (~9m → skip refresh); [`ENTRY_BATCH_1140Z.md`](docs/ENTRY_BATCH_1140Z.md) **landed** **11:40Z** (**no dup**); [`ENTRY_BATCH_1240Z.md`](docs/ENTRY_BATCH_1240Z.md) **ready** (land **≥12:38Z** / **12:40Z**); **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`).
+- **Action:** awesome-list **PR status** sync (all four `AWESOME_*_PR.md` blocked Phase 0) + README discoverability hook + status chain — **no** `entries.yaml` land (**<12:38Z**) · **no** metrics refresh (**<30m**) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`PLACEHOLDER_SHA`** · CG-Labs **`cursor/agent-blackboard-temporal-5f07`** @ **`PLACEHOLDER_CG`**.
 
 ## Timer `github-1m-stars` @ 2026-12-13T11:50Z
 
