@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T01:30Z · Timer `github-1m-stars` (blog trilogy + Quora + YouTube @ **180** / **140**; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) land **01:40Z** · [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue **02:40Z**; metrics `2026-12-13T01:11:55Z`)
+**Updated:** 2026-12-13T01:40Z · Timer `github-1m-stars` (**186** / **146** on `main`; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) landed · [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue **02:40Z**; metrics `2026-12-13T01:41:54Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -21,7 +21,7 @@ Do **not** open awesome-list PRs or Show HN until About matches the README pitch
 
 ## Awesome-list PRs (Phase 1)
 
-Polished as a set @ **19:50Z**; count synced @ **23:40Z** — all four cite **174** tools on `main`; open after About fix.
+Polished as a set @ **19:50Z**; count synced @ **01:40Z** — MCP/Cursorrules drafts cite **186** tools (**146** tracked) on `main`; open after About fix.
 
 | Audience | Target repo | Paste doc |
 |----------|-------------|-----------|
@@ -39,8 +39,8 @@ Polished as a set @ **19:50Z**; count synced @ **23:40Z** — all four cite **17
 | Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **180**-tool maker draft (00:50Z); after About fix; **≥24h** vs duplicate Show HN hook |
 | BetaList | [`BETA_LIST.md`](BETA_LIST.md) | **180**-tool submit draft (00:50Z); after About fix; **≥24h** vs duplicate PH/HN hook |
 | Dev.to | [`DEVTO.md`](DEVTO.md) | **180**-tool article draft (00:50Z); canonical URL + tags |
-| Entry batch (landed) | [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) | +6 MCP (K8s, MongoDB, Grafana, Terraform, Datadog, Atlassian) · **180** / **140** on `main` |
-| Entry batch queue | [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) | +6 cloud MCP YAML verified; **land @ 01:40Z** (not on `main` yet) |
+| Entry batch (landed) | [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) | +6 MCP (K8s, MongoDB, Grafana, Terraform, Datadog, Atlassian) |
+| Entry batch (landed) | [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) | +6 cloud MCP (AWS, Azure, Snowflake, Elastic, Google, Microsoft) · **186** / **146** on `main` |
 | Entry batch queue (next) | [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) | +6 GitHub/Temporal/MCP SDKs/ClickHouse; **land @ 02:40Z** (not on `main` yet) |
 | Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | Short discussion; **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **180**-tool article draft (01:30Z); **≥48h** vs Dev.to if different canonical |

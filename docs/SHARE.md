@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-13T01:30Z (timer `github-1m-stars`) — **180** tools (**140** tracked); metrics `2026-12-13T01:11:55Z`; **23↑** / **5↓** / **112→** on tracked OSS vs prior refresh; queue [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) **01:40Z** · next [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) **02:40Z**; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
+**Refreshed:** 2026-12-13T01:40Z (timer `github-1m-stars`) — **186** tools (**146** tracked); metrics `2026-12-13T01:41:54Z`; **24↑** / **3↓** / **113→** / **6 new** on tracked OSS vs `01:11:55Z` refresh; next queue [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) **02:40Z**; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Blockers:** [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
@@ -11,7 +11,7 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 ## Hacker News
 
 **Title (Show HN):**  
-`Show HN: Awesome AI Coding – 180 curated MCP, Cursor, and agent tools (CC0)`  
+`Show HN: Awesome AI Coding – 186 curated MCP, Cursor, and agent tools (CC0)`  
 (alt titles in [`HACKER_NEWS.md`](HACKER_NEWS.md))
 
 **URL:**  
@@ -20,7 +20,7 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 
 **First comment (post immediately):**
 
-> I kept re-installing the same AI dev stack on every laptop, so I turned it into one CC0 README: **180** rows — editors, official MCPs, OSS agents, frameworks, memory, rules, review bots. Star counts refresh daily ([`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md)).
+> I kept re-installing the same AI dev stack on every laptop, so I turned it into one CC0 README: **186** rows — editors, official MCPs, OSS agents, frameworks, memory, rules, review bots. Star counts refresh daily ([`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md)).
 >
 > Not a replacement for [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — more “what do I actually install for AI coding in 2026.”
 >

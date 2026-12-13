@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T01:11:55Z` (timer @ **01:10Z**) · **180** entries · **140** tracked repos · **23↑** / **5↓** / **112→** vs `2026-12-13T00:41:55Z` snapshot.
+**Last metrics refresh:** `2026-12-13T01:41:54Z` (timer @ **01:40Z**) · **186** entries · **146** tracked repos · **24↑** / **3↓** / **113→** / **6 new** vs `2026-12-13T01:11:55Z` snapshot.
 
-**Last lever (@ 01:30Z):** [`HASHNODE.md`](HASHNODE.md) / [`MEDIUM.md`](MEDIUM.md) / [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) / [`QUORA.md`](QUORA.md) / [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) @ **180** / **140** + [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue prep + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **01:40Z** [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md)) · **no** metrics refresh (<30m since **01:11:55Z**) · **no** Reddit/X dup (01:20Z) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 01:40Z):** land [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) (+6 AWS/Azure/Snowflake/Elastic/Google/Microsoft MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR count sync @ **186** / **146** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) — **no** blog trilogy dup (01:30Z) · **no** Reddit/X dup (01:20Z) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 01:30Z):** [`HASHNODE.md`](HASHNODE.md) / [`MEDIUM.md`](MEDIUM.md) / [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) / [`QUORA.md`](QUORA.md) / [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) @ **180** / **140** + [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue prep + status chain — **no** `entries.yaml` land (< **01:40Z**) · **no** metrics refresh (<30m) · **no** Reddit/X dup (01:20Z) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 01:20Z):** [`REDDIT.md`](REDDIT.md) / [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) / [`X_TWITTER.md`](X_TWITTER.md) / [`LINKEDIN.md`](LINKEDIN.md) @ **180** / **140** + [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) slug re-verify + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **01:40Z**) · **no** metrics refresh (<30m since **01:11:55Z**) · **no** Telegram/Discord/Slack dup (01:00Z) · **no** STARS_HISTORY row (stars unchanged).
 
