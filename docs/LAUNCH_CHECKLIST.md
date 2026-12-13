@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-12T23:43:07Z` (timer @ 23:40Z) · **174** entries · **134** tracked repos.
 
-**Last lever (@ 23:50Z):** [`TELEGRAM.md`](TELEGRAM.md) + [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) + [`QUORA.md`](QUORA.md) @ **174** (**134** tracked, metrics `2026-12-12T23:43:07Z`) + light [`HASHNODE.md`](HASHNODE.md) / [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) count touch + `SHARE` HN comment sync + **00:40Z entry queue** (below) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (23:40Z, <1h; ship **00:40Z**) · **no** metrics refresh (<28m) · **no** awesome PR dup (23:40Z) · **no** Discord/Slack dup (23:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 00:00Z):** [`X_TWITTER.md`](X_TWITTER.md) + [`LINKEDIN.md`](LINKEDIN.md) + [`BSKY.md`](BSKY.md) social trilogy @ **174** (**134** tracked, metrics `2026-12-12T23:43:07Z`) + [`STACKOVERFLOW.md`](STACKOVERFLOW.md) / [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) / [`MEDIUM.md`](MEDIUM.md) count polish + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) **2026-12-13** UTC-day workflow verify + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (23:40Z, <1h; ship **00:40Z**) · **no** metrics refresh (<28m; eligible ~**00:11Z**) · **no** Telegram/Quora/Discussions dup (23:50Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 23:50Z):** [`TELEGRAM.md`](TELEGRAM.md) + [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) + [`QUORA.md`](QUORA.md) @ **174** + [`HASHNODE.md`](HASHNODE.md) / [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) + `SHARE` HN comment sync — **no** entry batch · **no** metrics refresh · **no** STARS_HISTORY row (stars unchanged).
 
 **Next entry batch (@ 00:40Z, ≥1h from 23:40Z):** +6 candidates — **Kubernetes MCP**, **MongoDB MCP**, **Grafana MCP**, **Terraform MCP**, **Datadog MCP**, **Atlassian/Jira MCP** (verify official repos + `github` slugs in `entries.yaml` before timer lands).
 

@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-12T23:40Z (timer `github-1m-stars`) — **174** tools; metrics `2026-12-12T23:43:07Z`; +6 MCP batch landed; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
+**Refreshed:** 2026-12-13T00:00Z (timer `github-1m-stars`) — **174** tools (**134** tracked); metrics `2026-12-12T23:43:07Z`; social trilogy [`X_TWITTER.md`](X_TWITTER.md) / [`LINKEDIN.md`](LINKEDIN.md) / [`BSKY.md`](BSKY.md) polished @ **174**; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Blockers:** [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 

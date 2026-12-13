@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-12T23:50Z · Timer `github-1m-stars` (Telegram + Discussions + Quora playbooks @ **174** / **134** tracked, metrics `2026-12-12T23:43:07Z`)
+**Updated:** 2026-12-13T00:00Z · Timer `github-1m-stars` (X / LinkedIn / Bluesky + SO / YouTube / Medium polish @ **174** / **134** tracked; [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) UTC-day verify; metrics `2026-12-12T23:43:07Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -40,14 +40,14 @@ Polished as a set @ **19:50Z**; count synced @ **23:40Z** — all four cite **17
 | BetaList | [`BETA_LIST.md`](BETA_LIST.md) | **168**-tool submit draft (23:00Z); after About fix; **≥24h** vs duplicate PH/HN hook |
 | Dev.to | [`DEVTO.md`](DEVTO.md) | Canonical URL + tags |
 | Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | Short discussion; **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
-| Medium | [`MEDIUM.md`](MEDIUM.md) | **≥48h** vs Dev.to if different canonical |
+| Medium | [`MEDIUM.md`](MEDIUM.md) | **174**-tool article draft (00:00Z); **≥48h** vs Dev.to if different canonical |
 | Hashnode | [`HASHNODE.md`](HASHNODE.md) | **174**-tool article draft (23:50Z); one canonical across trilogy |
-| LinkedIn | [`LINKEDIN.md`](LINKEDIN.md) | Feed; pin if it hits |
-| Bluesky | [`BSKY.md`](BSKY.md) | ≥24h after duplicate copy elsewhere |
-| X (Twitter) | [`X_TWITTER.md`](X_TWITTER.md) | **After** About fix |
+| LinkedIn | [`LINKEDIN.md`](LINKEDIN.md) | **174**-tool feed draft (00:00Z); pin if it hits; **after** About fix |
+| Bluesky | [`BSKY.md`](BSKY.md) | **174**-tool skeet (00:00Z); ≥24h after duplicate copy elsewhere |
+| X (Twitter) | [`X_TWITTER.md`](X_TWITTER.md) | **174**-tool single post/thread (00:00Z); **after** About fix |
 | Newsletter / Substack | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) | **174**-tool subject lines (23:50Z); not same hour as Show HN |
 | Discord | [`DISCORD.md`](DISCORD.md) | **168**-tool copy (23:30Z); one channel per server; **≥24h** vs Dev.to community |
-| YouTube Community | [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) | After About fix; image + caption |
+| YouTube Community | [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) | **174**-tool caption (00:00Z); after About fix; image + caption |
 | Telegram | [`TELEGRAM.md`](TELEGRAM.md) | **174**-tool copy (23:50Z); one group/channel; read self-promo rules |
 | Slack | [`SLACK.md`](SLACK.md) | **168**-tool copy (refreshed 23:30Z); one channel per workspace; threads for Q&A |
 | Mastodon | [`MASTODON.md`](MASTODON.md) | One instance; **≥24h** after Bluesky duplicate |
@@ -57,7 +57,7 @@ Polished as a set @ **19:50Z**; count synced @ **23:40Z** — all four cite **17
 | GitHub Discussions | [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) | **174**-tool pin draft (23:50Z); after [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md); after About fix |
 | Glama MCP directory | [`GLAMA.md`](GLAMA.md) | Per-server listings + companion link; **after** About fix |
 | Smithery MCP registry | [`SMITHERY.md`](SMITHERY.md) | Per-server publish; **≥1h** after Glama same day; **after** About fix |
-| Stack Overflow | [`STACKOVERFLOW.md`](STACKOVERFLOW.md) | Answer when relevant; disclose maintainer; no link-only spam |
+| Stack Overflow | [`STACKOVERFLOW.md`](STACKOVERFLOW.md) | **174**-tool answer template (00:00Z); disclose maintainer; no link-only spam |
 | Lobsters | [`LOBSTERS.md`](LOBSTERS.md) | Technical community; **after** About fix; **≥24h** vs duplicate HN copy |
 | Indie Hackers | [`INDIEHACKERS.md`](INDIEHACKERS.md) | Builder story post; **≥24h** after Lobsters if same URL |
 | Quora | [`QUORA.md`](QUORA.md) | **174**-tool answer template (23:50Z); **≥48h** vs blog trilogy duplicate hook |
