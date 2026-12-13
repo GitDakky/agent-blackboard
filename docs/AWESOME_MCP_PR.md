@@ -1,6 +1,6 @@
 # PR draft — punkpeye/awesome-mcp-servers
 
-**Refreshed:** 2026-12-13T03:40Z (timer `github-1m-stars` — **`main`** @ **`60fa184`**, **198** / **158**)
+**Refreshed:** 2026-12-13T04:30Z (timer `github-1m-stars` — **`main`** @ **`dd84b82`**, **198** / **158**)
 
 ## Where to add
 
