@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T09:50Z · Timer `github-1m-stars` (**234** / **194** on `main`; [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) **landed** **09:40Z**; metrics `2026-12-13T09:42:35Z`; distro paste sync @ **09:50Z** (skip 09:40 dup) · [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) land **10:40Z** — external distro **blocked** — About `topics: []`)
+**Updated:** 2026-12-13T10:00Z · Timer `github-1m-stars` (**234** / **194** on `main` @ **`392b62b`**; [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) **landed** **09:40Z**; metrics `2026-12-13T09:42:35Z`; **no** distro dup (09:50Z skip) · [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) land **10:40Z** · [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) **prepped** **11:40Z** — external distro **blocked** — About `topics: []`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -47,7 +47,10 @@ Polished as a set @ **19:50Z**; count synced @ **08:50Z** — social paste set c
 | Entry batch (landed) | [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) | +6 Okta/HuggingFace/CrowdStrike/JetBrains/PlanetScale/Upstash MCP · **210** / **170** @ **05:40Z** |
 | Entry batch (landed) | [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) | +6 Railway/Google/IBM/Buildkite/Wix/Excalidraw MCP · **216** / **176** @ **06:40Z** |
 | Entry batch (landed) | [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) | +6 Vercel/Postman/Figma/Fly/Shopify MCP · **222** / **182** @ **07:40Z** |
-| Entry batch (prepped) | [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) | +6 Keep/GitGuardian/Mem0/E2B/Tavily/Browserless MCP · land **08:40Z** → **234** / **194** |
+| Entry batch (landed) | [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) | +6 Keep/GitGuardian/Mem0/E2B/Tavily/Browserless MCP · **228** / **188** @ **08:40Z** |
+| Entry batch (landed) | [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) | +6 Pinecone/Langfuse/Square/Confluent/Brave/LlamaCloud MCP · **234** / **194** @ **09:40Z** |
+| Entry batch (prepped) | [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) | +6 ElevenLabs/Docker Registry/Sanity/Supadata/Qdrant/Chroma MCP · land **10:40Z** → **240** / **200** |
+| Entry batch (prepped) | [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) | +6 Milvus/Weaviate/PostHog/Deepgram/Tinybird/Axiom MCP · land **11:40Z** → **246** / **206** |
 | Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | **234**-tool discussion draft (09:50Z sync); **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **234**-tool article draft (09:50Z sync); **≥48h** vs Dev.to if different canonical |
 | Hashnode | [`HASHNODE.md`](HASHNODE.md) | **234**-tool article draft (09:50Z sync); one canonical across trilogy |

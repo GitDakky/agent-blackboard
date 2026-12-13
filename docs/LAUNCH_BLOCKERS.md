@@ -1,6 +1,6 @@
 # Launch blockers — owner UI + first PRs (unblock distribution)
 
-**Updated:** 2026-12-13T09:50Z · Timer `github-1m-stars` · **234** tools on `main` · stars **1**
+**Updated:** 2026-12-13T10:00Z · Timer `github-1m-stars` · **234** tools on `main` @ **`392b62b`** · stars **1**
 
 Everything below is **human UI** or **paste-ready PRs**. The cloud agent cannot `PATCH` repo metadata (integration token → **403**). Distribution (HN, awesome lists, social) should wait until Phase 0 is green.
 
@@ -76,7 +76,9 @@ Short title + first comment: [`SHARE.md`](SHARE.md). Full checklist: [`LAUNCH_CH
 
 **Goal:** **1,000,000** stars — fix trust signals (About, rename, first PRs) before another catalog-only timer.
 
-**External distro check @ 2026-12-13T09:50Z (timer `github-1m-stars`):** API still *Durable shared Postgres memory…* · `topics: []` · `has_discussions: false` — **SKIP** HN/PH/social execution (Phase 0 not green) · HN preflight API verify **OK** @ **234**/**194** (`fbbc43f`).
+**External distro check @ 2026-12-13T10:00Z (timer `github-1m-stars`):** API still *Durable shared Postgres memory…* · `topics: []` · `has_discussions: false` — **SKIP** HN/PH/social execution (Phase 0 not green) · prior distro sync @ **09:50Z** (no dup).
+
+**Prior external distro check @ 2026-12-13T09:50Z (timer `github-1m-stars`):** API still *Durable shared Postgres memory…* · `topics: []` · `has_discussions: false` — **SKIP** HN/PH/social execution (Phase 0 not green) · HN preflight API verify **OK** @ **234**/**194** (`fbbc43f`).
 
 **Prior external distro check @ 2026-12-13T09:30Z (timer `github-1m-stars`):** API still *Durable shared Postgres memory…* · `topics: []` · `has_discussions: false` — **SKIP** HN/PH/social execution (Phase 0 not green).
 
