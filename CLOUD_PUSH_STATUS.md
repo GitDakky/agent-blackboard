@@ -2,7 +2,7 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`5d60408`** — **240** tools, **200** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`d47fcc4`** — **240** tools, **200** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T11:12:13Z` |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
@@ -13,7 +13,7 @@
 ## Timer `github-1m-stars` @ 2026-12-13T11:10Z
 
 - **Verified:** `main` @ **`5d60408`** — **240** tools, **200** tracked, stars **1**, forks **0**, gap **999,999**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); metrics `2026-12-13T10:42:22Z` (>28m → refresh); [`ENTRY_BATCH_1040Z.md`](docs/ENTRY_BATCH_1040Z.md) **landed** **10:40Z**; [`ENTRY_BATCH_1140Z.md`](docs/ENTRY_BATCH_1140Z.md) land **11:40Z** — re-finalized **11:00Z**; [`ENTRY_BATCH_1240Z.md`](docs/ENTRY_BATCH_1240Z.md) **prepped** **12:40Z**; **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`).
-- **Action:** `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T11:12:13Z`** + `DAILY_REFRESH` / `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (11:00Z prep · 10:50Z skip) · **no** `entries.yaml` land (< **11:40Z**) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **33↑** / **5↓** / **162→** / **0 new** vs `2026-12-13T10:42:22Z` → MCP GitDakky *(this push)* · CG-Labs **`cursor/agent-blackboard-temporal-5f07`** *(this push)*.
+- **Action:** `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T11:12:13Z`** + `DAILY_REFRESH` / `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (11:00Z prep · 10:50Z skip) · **no** `entries.yaml` land (< **11:40Z**) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **33↑** / **5↓** / **162→** / **0 new** vs `2026-12-13T10:42:22Z` → MCP GitDakky **`97102e9`** · **`df98b1d`** · **`397ee7b`** · **`d47fcc4`** · CG-Labs **`cursor/agent-blackboard-temporal-5f07`** *(this push)*.
 
 ## Timer `github-1m-stars` @ 2026-12-13T11:00Z
 
