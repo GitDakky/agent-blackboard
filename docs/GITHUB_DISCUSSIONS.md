@@ -1,6 +1,6 @@
 # GitHub Discussions — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-13T08:20Z (timer `github-1m-stars`) · **222** tools · **182** tracked repos · metrics `2026-12-13T08:12:09Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-13T08:50Z (timer `github-1m-stars`) · **228** tools · **188** tracked repos · metrics `2026-12-13T08:42:19Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 
@@ -26,7 +26,7 @@
 
 > This repo is a **CC0 install list** for AI coding in 2026 — Cursor/Claude/Copilot, official MCPs, OSS agents, memory/rules — not a mega-list dump.
 >
-> - **222** tools in [`data/entries.yaml`](https://github.com/GitDakky/agent-blackboard/blob/main/data/entries.yaml) (**182** tracked repos)
+> - **228** tools in [`data/entries.yaml`](https://github.com/GitDakky/agent-blackboard/blob/main/data/entries.yaml) (**188** tracked repos)
 > - README + [`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) refresh from GitHub stars (workflow 06:15 UTC)
 > - PRs = one line + why it matters; no paid placement
 >
