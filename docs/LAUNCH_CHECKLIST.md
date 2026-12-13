@@ -6,13 +6,15 @@
 
 **Last metrics refresh:** `2026-12-13T00:11:37Z` (timer @ **00:10Z**) · **174** entries · **134** tracked repos · **27↑** / **3↓** / **104→** vs `2026-12-12` snapshot.
 
-**Last lever (@ 00:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) (`2026-12-13` snapshot `2026-12-13.json`) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) UTC-day table + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (23:40Z; queue **00:40Z**) · **no** social dup (00:00Z X/LI/BSKY) · **no** STARS_HISTORY row (repo stars unchanged).
+**Last lever (@ 00:20Z):** [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) prep (+6 MCP slugs verified) + [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) / [`DEVTO.md`](DEVTO.md) / [`BETA_LIST.md`](BETA_LIST.md) / [`HACKER_NEWS.md`](HACKER_NEWS.md) polish @ **174** / **134** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** `entries.yaml` land (< **00:40Z**) · **no** metrics dup (00:10Z) · **no** social dup (00:00Z) · **no** STARS_HISTORY row (stars unchanged).
+
+**Next entry batch (@ 00:40Z):** land YAML from [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) → **180** tools (**140** tracked) + metrics/README regen.
+
+**Prior (@ 00:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) (`2026-12-13` snapshot `2026-12-13.json`) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) UTC-day table + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (23:40Z; queue **00:40Z**) · **no** social dup (00:00Z X/LI/BSKY) · **no** STARS_HISTORY row (repo stars unchanged).
 
 **Prior (@ 00:00Z):** [`X_TWITTER.md`](X_TWITTER.md) + [`LINKEDIN.md`](LINKEDIN.md) + [`BSKY.md`](BSKY.md) social trilogy @ **174** + [`STACKOVERFLOW.md`](STACKOVERFLOW.md) / [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) / [`MEDIUM.md`](MEDIUM.md) count polish + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) **2026-12-13** UTC-day workflow verify — **no** entry batch · **no** metrics refresh (<28m) · **no** Telegram/Quora/Discussions dup (23:50Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 23:50Z):** [`TELEGRAM.md`](TELEGRAM.md) + [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) + [`QUORA.md`](QUORA.md) @ **174** + [`HASHNODE.md`](HASHNODE.md) / [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) + `SHARE` HN comment sync — **no** entry batch · **no** metrics refresh · **no** STARS_HISTORY row (stars unchanged).
-
-**Next entry batch (@ 00:40Z, ≥1h from 23:40Z):** +6 candidates — **Kubernetes MCP**, **MongoDB MCP**, **Grafana MCP**, **Terraform MCP**, **Datadog MCP**, **Atlassian/Jira MCP** (verify official repos + `github` slugs in `entries.yaml` before timer lands).
 
 **Prior (@ 23:40Z):** **+6 entry batch** (Notion MCP, Linear MCP, Stripe Agent Toolkit, Cloudflare MCP, Docker MCP, SQLite MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) (`2026-12-12T23:43:07Z`) + awesome PR count sync @ **174** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** Discord/Slack dup (23:30Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
 
