@@ -1,6 +1,6 @@
 # Quora — Awesome AI Coding (paste-ready)
 
-**Refreshed:** 2026-12-13T02:50Z (timer `github-1m-stars`) · **192** tools · **152** tracked repos · metrics `2026-12-13T02:42:06Z` (**25↑** / **2↓** / **119→**). Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **≥48h** vs blog trilogy if identical hook.
+**Refreshed:** 2026-12-13T03:50Z (timer `github-1m-stars`) · **198** tools · **158** tracked repos · metrics `2026-12-13T03:42:13Z` (**25↑** / **2↓** / **119→**). Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **≥48h** vs blog trilogy if identical hook.
 
 ## Pre-flight
 
@@ -22,7 +22,7 @@ Prefer questions with **few high-quality answers** and recent activity.
 ## Answer template (customize; do not copy verbatim to multiple threads)
 
 **Opening (no link):**  
-I maintain a CC0 **curated install checklist** for AI coding—editors, official MCPs, OSS agents, memory/rules patterns—not a mega-index of every GitHub repo. Source of truth is one YAML file; README and leaderboard refresh from GitHub stars daily (**192** tools on `main`, **152** tracked repos for metrics as of Dec 2026).
+I maintain a CC0 **curated install checklist** for AI coding—editors, official MCPs, OSS agents, memory/rules patterns—not a mega-index of every GitHub repo. Source of truth is one YAML file; README and leaderboard refresh from GitHub stars daily (**198** tools on `main`, **158** tracked repos for metrics as of Dec 2026).
 
 **Middle (specific to the question):**  
 Mention 2–3 real entries that match the ask (e.g. Playwright MCP, Context7, LangGraph, Cursor rules repos) without turning the answer into a product pitch.
