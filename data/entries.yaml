@@ -1862,3 +1862,46 @@ entries:
     github: axiomhq/mcp-server-axiom
     description: Axiom MCP — log search, datasets, and observability queries for debugging agent runs from the IDE.
     added: 2026-12-13
+  # --- Batch @ 2026-12-13T12:40Z (timer github-1m-stars) ---
+  - id: browserbase-mcp-server
+    name: Browserbase MCP Server
+    category: mcp_servers
+    link: https://github.com/browserbase/mcp-server-browserbase
+    github: browserbase/mcp-server-browserbase
+    description: Browserbase MCP — cloud headless browsers, sessions, and automation for agent scraping loops.
+    added: 2026-12-13
+  - id: slack-mcp-server
+    name: Slack MCP Server
+    category: mcp_servers
+    link: https://github.com/korotovsky/slack-mcp-server
+    github: korotovsky/slack-mcp-server
+    description: Slack MCP — channels, messages, and workspace search for coding agents coordinating in Slack.
+    added: 2026-12-13
+  - id: mysql-mcp-server
+    name: MySQL MCP Server
+    category: mcp_servers
+    link: https://github.com/benborla/mcp-server-mysql
+    github: benborla/mcp-server-mysql
+    description: MySQL MCP — schema introspection, queries, and safe read/write SQL from IDE coding agents.
+    added: 2026-12-13
+  - id: render-mcp-server
+    name: Render MCP Server
+    category: mcp_servers
+    link: https://github.com/render-oss/render-mcp-server
+    github: render-oss/render-mcp-server
+    description: Official Render MCP — services, deploys, and logs for agents shipping to Render infrastructure.
+    added: 2026-12-13
+  - id: matlab-mcp-server
+    name: MATLAB MCP Server
+    category: mcp_servers
+    link: https://github.com/matlab/matlab-mcp-server
+    github: matlab/matlab-mcp-server
+    description: Official MathWorks MATLAB MCP — run MATLAB code, toolboxes, and plots from agent tool loops.
+    added: 2026-12-13
+  - id: prisma-mcp
+    name: Prisma MCP
+    category: mcp_servers
+    link: https://github.com/prisma/mcp
+    github: prisma/mcp
+    description: Prisma MCP — schema, migrations, and database introspection for TypeScript data layers in agents.
+    added: 2026-12-13
