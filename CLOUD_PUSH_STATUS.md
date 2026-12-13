@@ -14,7 +14,7 @@
 
 - **Verified:** `main` @ **`3633fc9`** (pre-fix) — workflow **451200114** on `main`: cron **`15 6 * * *`** (**06:15 UTC**), `workflow_dispatch`, `contents: write` — **0** runs @ **06:15 UTC**; metrics `2026-12-13T06:22:24Z` (manual @ **06:20Z**).
 - **Broken:** `.github/workflows/daily-metrics.yml` used nonexistent **`cli/cli-action@v2`**; `refresh-metrics.sh` needs **`GH_TOKEN`** for `gh api` in CI.
-- **Action:** fix `daily-metrics.yml` + [`DAILY_REFRESH.md`](DAILY_REFRESH.md) / [`docs/ISSUE_12_STATUS.md`](docs/ISSUE_12_STATUS.md) / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **06:40Z**) · **no** ENTRY_BATCH_0640Z early · **next cron 2026-12-14 06:15 UTC** → MCP GitDakky *(this push)* · CG-Labs mirror **`cursor/agent-blackboard-temporal-5f07`**.
+- **Action:** fix `daily-metrics.yml` + [`DAILY_REFRESH.md`](DAILY_REFRESH.md) / [`docs/ISSUE_12_STATUS.md`](docs/ISSUE_12_STATUS.md) / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **06:40Z**) · **no** ENTRY_BATCH_0640Z early · **next cron 2026-12-14 06:15 UTC** → MCP GitDakky **`51f9290`** (workflow) · **`46f8b64`** (docs) · CG-Labs mirror **`cursor/agent-blackboard-temporal-5f07`**.
 
 ## Timer `github-1m-stars` @ 2026-12-13T06:20Z
 
