@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T11:50Z · Timer `github-1m-stars` (**246** / **208** @ **`4e90fb5`**; [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) **landed** **11:40Z**; metrics `2026-12-13T11:51:09Z`; [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) **ready** (land **12:40Z**) — external distro **blocked** — About `topics: []`)
+**Updated:** 2026-12-13T12:45Z · Timer `github-1m-stars` (**252** / **214** @ **`1746f0e`**; [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) **landed** **12:40Z**; metrics `2026-12-13T12:39:59Z`; [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) **prepped** (**13:40Z**) — external distro **blocked** — About `topics: []`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -21,7 +21,7 @@ Do **not** open awesome-list PRs or Show HN until About matches the README pitch
 
 ## Awesome-list PRs (Phase 1)
 
-Polished as a set @ **19:50Z**; count synced @ **11:40Z** — social paste set cites **246** tools (**208** tracked) on `main`; open after About fix.
+Polished as a set @ **19:50Z**; count synced @ **12:40Z** — social paste set cites **252** tools (**214** tracked) on `main`; open after About fix.
 
 | Audience | Target repo | Paste doc |
 |----------|-------------|-----------|
@@ -51,7 +51,8 @@ Polished as a set @ **19:50Z**; count synced @ **11:40Z** — social paste set c
 | Entry batch (landed) | [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) | +6 Pinecone/Langfuse/Square/Confluent/Brave/LlamaCloud MCP · **234** / **194** @ **09:40Z** |
 | Entry batch (landed) | [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) | +6 ElevenLabs/Docker Registry/Sanity/Supadata/Qdrant/Chroma MCP · **240** / **200** @ **10:40Z** |
 | Entry batch (landed) | [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) | +6 Milvus/Weaviate/PostHog/Deepgram/Tinybird/Axiom MCP · **246** / **208** @ **11:40Z** |
-| Entry batch (ready) | [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) | +6 Browserbase/Slack/MySQL/Render/MATLAB/Prisma MCP · land **12:40Z** → **252** / **212** |
+| Entry batch (landed) | [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) | +6 Browserbase/Slack/MySQL/Render/MATLAB/Prisma MCP · **252** / **214** @ **12:40Z** |
+| Entry batch (ready) | [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) | +6 Semgrep/Neon/Hasura/Docker Hub/Apify/Snyk MCP · land **13:40Z** → **258** / **220** |
 | Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | **240**-tool discussion draft (10:50Z sync); **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **240**-tool article draft (10:50Z sync); **≥48h** vs Dev.to if different canonical |
 | Hashnode | [`HASHNODE.md`](HASHNODE.md) | **240**-tool article draft (10:50Z sync); one canonical across trilogy |

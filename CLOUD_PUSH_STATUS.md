@@ -2,14 +2,19 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`f386677`** (timer **12:40Z** land **1240Z**) — **252** tools, **214** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`1746f0e`** (timer **12:40Z** land **1240Z** · [bc-77440980](https://cursor.com/agents/bc-77440980)) — **252** tools, **214** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T12:39:59Z` |
-| **Links CI** | Local lint **OK** @ **12:40Z** tick (prior **success** @ **`cebc3b9`**) |
+| **Links CI** | **success** @ **`1746f0e`** ([49110923829](https://github.com/GitDakky/agent-blackboard/actions/runs/49110923829)) · CG-Labs mirror tree **sync** @ **`a5e8d1e`** |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
 | **Rename** | User: **Settings → General → `awesome-ai-coding`** + description/topics (`RENAME_AND_SHIP.md`; API PATCH **403** on integration) |
+
+## Timer `github-1m-stars` @ 2026-12-13T12:40Z — reconcile ([bc-e620ef99](https://cursor.com/agents/bc-e620ef99))
+
+- **Verified:** GitDakky `main` @ **`1746f0e`** — **252** tools, **214** tracked, stars **1**, forks **0**, gap **999,999**; metrics `2026-12-13T12:39:59Z`; [`ENTRY_BATCH_1240Z.md`](docs/ENTRY_BATCH_1240Z.md) **landed** **12:40Z** — **6/6** slugs on `main` (**duplicate land prevented** for bc-e620ef99); [`ENTRY_BATCH_1340Z.md`](docs/ENTRY_BATCH_1340Z.md) **prepped** (**13:40Z**); CG-Labs **`cursor/agent-blackboard-temporal-5f07`** @ **`a5e8d1e`** — **same tree** as **`1746f0e`**; Links CI **success** @ **`1746f0e`** ([49110923829](https://github.com/GitDakky/agent-blackboard/actions/runs/49110923829)); prior land [bc-77440980](https://cursor.com/agents/bc-77440980) @ **`f386677`**…**`1746f0e`**; **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`).
+- **Action:** doc finalize `CLOUD_PUSH_STATUS` / `ISSUE_12_STATUS` @ **`1746f0e`** — **no** `entries.yaml` land · **no** metrics refresh · **no** STARS_HISTORY row → MCP GitDakky *(this push)* · CG-Labs **`cursor/agent-blackboard-temporal-5f07`** *(mirror)*.
 
 ## Timer `github-1m-stars` @ 2026-12-13T12:40Z
 
