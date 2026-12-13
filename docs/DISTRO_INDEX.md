@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T00:50Z · Timer `github-1m-stars` (HN/PH/Dev.to/BetaList/SHARE @ **180** / **140**; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) queue **01:40Z**; metrics `2026-12-13T00:41:55Z`)
+**Updated:** 2026-12-13T01:00Z · Timer `github-1m-stars` (Telegram/Discord/Slack @ **180** / **140**; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) queue **01:40Z**; metrics `2026-12-13T00:41:55Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -48,10 +48,10 @@ Polished as a set @ **19:50Z**; count synced @ **23:40Z** — all four cite **17
 | Bluesky | [`BSKY.md`](BSKY.md) | **174**-tool skeet (00:00Z); ≥24h after duplicate copy elsewhere |
 | X (Twitter) | [`X_TWITTER.md`](X_TWITTER.md) | **174**-tool single post/thread (00:00Z); **after** About fix |
 | Newsletter / Substack | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) | **174**-tool subject lines (23:50Z); not same hour as Show HN |
-| Discord | [`DISCORD.md`](DISCORD.md) | **168**-tool copy (23:30Z); one channel per server; **≥24h** vs Dev.to community |
+| Discord | [`DISCORD.md`](DISCORD.md) | **180**-tool copy (01:00Z); one channel per server; **≥24h** vs Dev.to community |
 | YouTube Community | [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) | **174**-tool caption (00:00Z); after About fix; image + caption |
-| Telegram | [`TELEGRAM.md`](TELEGRAM.md) | **174**-tool copy (23:50Z); one group/channel; read self-promo rules |
-| Slack | [`SLACK.md`](SLACK.md) | **168**-tool copy (refreshed 23:30Z); one channel per workspace; threads for Q&A |
+| Telegram | [`TELEGRAM.md`](TELEGRAM.md) | **180**-tool copy (01:00Z); one group/channel; read self-promo rules |
+| Slack | [`SLACK.md`](SLACK.md) | **180**-tool copy (01:00Z); one channel per workspace; threads for Q&A |
 | Mastodon | [`MASTODON.md`](MASTODON.md) | One instance; **≥24h** after Bluesky duplicate |
 | Threads | [`THREADS.md`](THREADS.md) | One post + optional reply; after About fix |
 | TikTok | [`TIKTOK.md`](TIKTOK.md) | Short video; **≥24h** after Instagram Reels duplicate |
