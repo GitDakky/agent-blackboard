@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T12:39:59Z` (timer @ **12:40Z** land) · **252** entries · **214** tracked repos · **48↑** / **3↓** / **157→** / **6 new** vs `2026-12-13T11:51:09Z` refresh.
+**Last metrics refresh:** `2026-12-13T13:42:42Z` (timer @ **13:40Z** land) · **258** entries · **220** tracked repos · **44↑** / **2↓** / **168→** / **6 new** vs `2026-12-13T13:12:41Z` refresh.
 
-**Last lever (@ 12:45Z):** reconcile **1240Z** on `main` @ **`1746f0e`** ([bc-77440980](https://cursor.com/agents/bc-77440980) landed; **no dup** this tick) + `CLOUD_PUSH_STATUS` / `ISSUE_12_STATUS` / `DISTRO_INDEX` + [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) count fix — **no** `entries.yaml` land · **no** metrics refresh · Links CI **success** @ **`1746f0e`** ([49110923829](https://github.com/GitDakky/agent-blackboard/actions/runs/49110923829)).
+**Last lever (@ 13:40Z):** land [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) (+6 Semgrep/BrowserStack/Pinecone Assistant/Cloud Run/CircleCI/Socket MCP) + `refresh-metrics.sh` + `generate-readme.py` + all four `AWESOME_*_PR.md` + `SHARE` @ **258** / **220** + status chain — **no** STARS_HISTORY row (stars unchanged) · next queue [`ENTRY_BATCH_1440Z.md`](ENTRY_BATCH_1440Z.md) **14:40Z**.
+
+**Prior (@ 12:45Z):** reconcile **1240Z** on `main` @ **`1746f0e`** ([bc-77440980](https://cursor.com/agents/bc-77440980) landed; **no dup** this tick) + `CLOUD_PUSH_STATUS` / `ISSUE_12_STATUS` / `DISTRO_INDEX` + [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) count fix — **no** `entries.yaml` land · **no** metrics refresh · Links CI **success** @ **`1746f0e`** ([49110923829](https://github.com/GitDakky/agent-blackboard/actions/runs/49110923829)).
 
 **Prior (@ 12:40Z):** land [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) (+6 Browserbase/Slack/MySQL/Render/MATLAB/Prisma MCP) + `refresh-metrics.sh` + `generate-readme.py` + all four `AWESOME_*_PR.md` + `SHARE` @ **252** / **214** + status chain — **no** STARS_HISTORY row (stars unchanged).
 
