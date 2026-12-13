@@ -33,20 +33,19 @@ The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-met
 
 ### UTC day verification (timer `github-1m-stars`)
 
-**06:20Z verification:** Cron **did not run** — confirmed **0** `Daily metrics` workflow runs after **06:15 UTC** · applied local `refresh-metrics.sh` + `generate-readme.py` · `main` still @ **`874e6a4`** until this MCP push · ENTRY_BATCH land **06:40Z** unchanged.
+**06:25Z fix (workflow **451200114**):** API confirmed `.github/workflows/daily-metrics.yml` on **`main`** (cron `15 6 * * *` = **06:15 UTC**, `workflow_dispatch`, `permissions: contents: write`) — **0** runs before fix because the workflow referenced **`cli/cli-action@v2`**, which **does not exist** on GitHub (404), and **`refresh-metrics.sh`** calls `gh api` without **`GH_TOKEN`** on the runner. Repair: drop the bogus action (use preinstalled `gh`), set `GH_TOKEN: ${{ github.token }}` on the refresh step. **Next scheduled run:** **2026-12-14 06:15 UTC**. Manual metrics @ **`2026-12-13T06:22:24Z`** remain valid until cron succeeds.
 
-**06:20Z verification (supersedes):** After **06:15 UTC** `daily-metrics.yml` runs, confirm `data/metrics.json` `generatedAt` advanced (or workflow noop) · snapshot `data/metrics/snapshots/2026-12-13.json` matches · README/**210** entries unchanged until **06:40Z** [`ENTRY_BATCH_0640Z.md`](docs/ENTRY_BATCH_0640Z.md) land · stars via `gh api repos/GitDakky/agent-blackboard --jq .stargazers_count` (expect **1** until distro).
-
-
+**06:20Z verification:** Cron **did not run** — **0** `Daily metrics` runs after **06:15 UTC** · manual `refresh-metrics.sh` + `generate-readme.py` · ENTRY_BATCH land **06:40Z** unchanged.
 
 | Check | State |
 |-------|--------|
-| **2026-12-13** cron | **06:15 UTC** `daily-metrics.yml` (workflow **451200114**) — **missing** @ **06:20Z** (0 runs in Actions; manual `refresh-metrics.sh` @ **`06:22:24Z`**) |
-| Latest `data/metrics.json` stamp | `2026-12-13T06:22:24Z` |
+| **2026-12-13** cron | **06:15 UTC** — **missed** (0 runs; workflow broken — see fix above) |
+| **Next cron** | **2026-12-14 06:15 UTC** after workflow fix on `main` |
+| Latest `data/metrics.json` stamp | `2026-12-13T06:22:24Z` (manual fallback) |
 | Latest snapshot file | `data/metrics/snapshots/2026-12-13.json` |
 | `2026-12-12.json` snapshot | Retained for day-over-day trends |
-| Manual refresh spacing | Manual fallback @ timer **06:20Z** (`2026-12-13T06:22:24Z`) · skip dup until ~**06:52Z** (**<30m**) |
-| Owner early run | **Actions → Daily metrics → Run workflow** (`workflow_dispatch`) |
+| Manual refresh spacing | Skip dup manual refresh **<30m** after **`06:22:24Z`** (~**06:52Z**) |
+| Owner early run | GitHub **Actions → Daily metrics → Run workflow** (`workflow_dispatch` on `main`) |
 
 ## Adding an entry
 
