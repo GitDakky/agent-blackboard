@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T11:49:02Z` (timer @ **11:40Z**) · **246** entries · **208** tracked repos · **37↑** / **4↓** / **159→** / **8 new** vs `2026-12-13T11:12:13Z` refresh.
+**Last metrics refresh:** `2026-12-13T11:51:09Z` (timer @ **11:40Z** land) · **246** entries · **208** tracked repos · **37↑** / **4↓** / **159→** / **8 new** vs `2026-12-13T11:12:13Z` refresh.
 
-**Last lever (@ 11:40Z):** land [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) + `refresh-metrics.sh` + `generate-readme.py` + all four `AWESOME_*_PR.md` + `SHARE` @ **246** / **208** + status chain — **no** STARS_HISTORY row (stars unchanged) · Links CI green @ **`21ed287`**.
+**Last lever (@ 11:50Z):** re-verify [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) + sync [`CURSOR_DIRECTORY.md`](CURSOR_DIRECTORY.md) @ **246** / **208** + status chain — **no** `entries.yaml` land (1140Z landed) · **no** metrics refresh (~1m) · **no** STARS_HISTORY row (stars unchanged) · Links CI green @ **`4e90fb5`**.
+
+**Prior (@ 11:40Z):** land [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) + `refresh-metrics.sh` + `generate-readme.py` + all four `AWESOME_*_PR.md` + `SHARE` @ **246** / **208** + status chain — **no** STARS_HISTORY row (stars unchanged) · Links CI green @ **`21ed287`**.
 
 **Prior (@ 11:30Z):** all four `AWESOME_*_PR.md` @ **240** / **200** (metrics `2026-12-13T11:12:13Z`) + finalize [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) + status chain — **no** distro dup (11:20Z) · **no** `entries.yaml` land (< **11:40Z**) · **no** metrics refresh (~18m) · **no** STARS_HISTORY row (stars unchanged).
 

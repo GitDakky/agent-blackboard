@@ -1,6 +1,6 @@
 # Cursor Directory — Awesome AI Coding (listing draft)
 
-**Refreshed:** 2026-12-12T20:30Z (timer `github-1m-stars`). Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
+**Refreshed:** 2026-12-13T11:50Z (timer `github-1m-stars`) · **246** tools (**208** tracked); metrics `2026-12-13T11:51:09Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
 
 ## Pre-flight
 
@@ -16,7 +16,7 @@
 | **Name** | Awesome AI Coding |
 | **Type** | Resource / curated list (not an MCP server binary) |
 | **Category** | Developer tools · AI · Open source |
-| **One-liner** | CC0 checklist of **146** Cursor-ready tools: MCPs, agents, rules, and memory patterns — `entries.yaml` + daily GitHub star leaderboard. |
+| **One-liner** | CC0 checklist of **246** Cursor-ready tools: MCPs, agents, rules, and memory patterns — `entries.yaml` + daily GitHub star leaderboard. |
 | **Link** | `https://github.com/GitDakky/agent-blackboard` |
 | **Tags** | `cursor`, `mcp`, `agents`, `awesome-list`, `developer-tools` |
 
