@@ -1,6 +1,6 @@
 # PR draft — PatrickJS/awesome-cursorrules
 
-**Refreshed:** 2026-12-13T12:40Z (timer `github-1m-stars` — **252** / **214**; metrics `2026-12-13T12:39:59Z`)
+**Refreshed:** 2026-12-13T13:40Z (timer `github-1m-stars` — **258** / **220**; metrics `2026-12-13T13:42:42Z`)
 
 **Submission status @ 2026-12-13T12:00Z:** **Not opened** — blocked on Phase 0 ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)); open **after** [`AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md) or in parallel once About matches README.
 

@@ -1,6 +1,6 @@
 # PR draft — e2b-dev/awesome-ai-agents
 
-**Refreshed:** 2026-12-13T12:40Z (timer `github-1m-stars` — **252** / **214**; metrics `2026-12-13T12:39:59Z`)
+**Refreshed:** 2026-12-13T13:40Z (timer `github-1m-stars` — **258** / **220**; metrics `2026-12-13T13:42:42Z`)
 
 **Submission status @ 2026-12-13T12:00Z:** **Not opened** — blocked on Phase 0 ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)); paste-ready when About + topics match [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md).
 
@@ -27,7 +27,7 @@ After rename → swap URL to `https://github.com/GitDakky/awesome-ai-coding` (sa
 ```markdown
 ## Summary
 
-Adds a link to **Awesome AI Coding** — a CC0 list (**252** curated installs, `data/entries.yaml` + daily metrics) focused on what builders install for AI-assisted coding (editors, first-party MCPs, agent SDKs, memory/rules patterns, review automation). It complements this repo’s autonomous-agent catalog without duplicating agent entries.
+Adds a link to **Awesome AI Coding** — a CC0 list (**258** curated installs, `data/entries.yaml` + daily metrics) focused on what builders install for AI-assisted coding (editors, first-party MCPs, agent SDKs, memory/rules patterns, review automation). It complements this repo’s autonomous-agent catalog without duplicating agent entries.
 
 ## Checklist
 
