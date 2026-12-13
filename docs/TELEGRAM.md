@@ -1,6 +1,6 @@
 # Telegram — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-13T05:50Z (timer `github-1m-stars`) · **210** tools (**170** tracked repos) · metrics `2026-12-13T05:42:32Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-13T06:50Z (timer `github-1m-stars`) · **216** tools (**176** tracked repos) · metrics `2026-12-13T06:42:19Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 
@@ -36,7 +36,7 @@ Search for current invite links; do not spam cold DMs or add the link to unrelat
 
 > I kept rebuilding the same AI coding stack on every machine migrate, so I turned the install list into a repo:
 >
-> - **210** curated tools in `entries.yaml` (**170** GitHub repos tracked for stars)
+> - **216** curated tools in `entries.yaml` (**176** GitHub repos tracked for stars)
 > - README + [`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) regen from GitHub stars daily
 > - CC0 — star = bookmark, PRs welcome
 >
