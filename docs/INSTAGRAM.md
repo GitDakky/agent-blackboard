@@ -1,6 +1,6 @@
 # Instagram — Awesome AI Coding (feed + Reels draft)
 
-**Refreshed:** 2026-12-13T06:50Z (timer `github-1m-stars`) · **216** tools (**176** tracked); metrics `2026-12-13T06:42:19Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · Threads twin: [`THREADS.md`](THREADS.md).
+**Refreshed:** 2026-12-13T07:20Z (timer `github-1m-stars`) · **216** tools (**176** tracked); metrics `2026-12-13T07:12:01Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · Threads twin: [`THREADS.md`](THREADS.md).
 
 ## Pre-flight
 
