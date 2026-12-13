@@ -1,6 +1,6 @@
 # Dev.to community — Awesome AI Coding (discussion draft)
 
-**Refreshed:** 2026-12-13T02:20Z (timer `github-1m-stars`) · **186** tools · **146** tracked repos · metrics `2026-12-13T02:11:53Z`. Long article: [`DEVTO.md`](DEVTO.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-13T02:50Z (timer `github-1m-stars`) · **192** tools · **152** tracked repos · metrics `2026-12-13T02:42:06Z`. Long article: [`DEVTO.md`](DEVTO.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 
@@ -26,7 +26,7 @@
 ```markdown
 I'm maintaining **Awesome AI Coding** — a CC0 install-order list (editors, official MCPs, OSS agents, memory/rules) with daily star metrics and an open `data/entries.yaml`.
 
-**186** rows today across **146** tracked GitHub repos. Not trying to replace [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers); more "what I actually wire up on day one."
+**192** rows today across **152** tracked GitHub repos. Not trying to replace [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers); more "what I actually wire up on day one."
 
 Repo: https://github.com/GitDakky/agent-blackboard (renaming to `awesome-ai-coding` — same stars)
 
