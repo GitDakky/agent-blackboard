@@ -29,7 +29,18 @@ python3 scripts/generate-readme.py
 
 ## Automation
 
-The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-metrics.yml) runs on a **cron** schedule (UTC), executes the scripts above, and opens a commit on `main` when metrics change.
+The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-metrics.yml) runs on a **cron** schedule (**06:15 UTC** daily), executes the scripts above, and opens a commit on `main` when metrics change.
+
+### UTC day verification (timer `github-1m-stars`)
+
+| Check | State |
+|-------|--------|
+| **2026-12-13** cron | Not fired yet at **00:00Z** — next scheduled **06:15 UTC** |
+| Latest `data/metrics.json` stamp | `2026-12-12T23:43:07Z` |
+| Latest snapshot file | `data/metrics/snapshots/2026-12-12.json` |
+| `2026-12-13.json` snapshot | Absent until refresh runs (Action or manual) |
+| Manual refresh spacing | Skip agent refresh if **<30m** since stamp (~**00:11Z** after `23:43:07Z`) |
+| Owner early run | **Actions → Daily metrics → Run workflow** (`workflow_dispatch`) |
 
 ## Adding an entry
 
