@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T11:51:09Z` (timer @ **11:40Z** land) · **246** entries · **208** tracked repos · **37↑** / **4↓** / **159→** / **8 new** vs `2026-12-13T11:12:13Z` refresh.
+**Last metrics refresh:** `2026-12-13T12:39:59Z` (timer @ **12:40Z** land) · **252** entries · **214** tracked repos · **48↑** / **3↓** / **157→** / **6 new** vs `2026-12-13T11:51:09Z` refresh.
 
-**Last lever (@ 12:20Z):** API verify + re-finalize [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) + prep [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) + status chain — **no** `entries.yaml` land (**<12:38Z** / next **12:40Z**, **~18m**) · **no** metrics refresh (~29m) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 12:40Z):** land [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) (+6 Browserbase/Slack/MySQL/Render/MATLAB/Prisma MCP) + `refresh-metrics.sh` + `generate-readme.py` + all four `AWESOME_*_PR.md` + `SHARE` @ **252** / **214** + status chain — **no** STARS_HISTORY row (stars unchanged) · links lint **OK** (local).
+
+**Prior (@ 12:20Z):** API verify + re-finalize [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) + prep [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) + status chain — **no** land (**<12:38Z**) · **no** metrics refresh (~29m).
 
 **Prior (@ 12:10Z):** timer **verify** + `CLOUD_PUSH_STATUS` / `ISSUE_12_STATUS` @ **`45cc4f1`** — **no** land · **no** refresh · Links CI green @ **`cebc3b9`** (post-merge).
 
