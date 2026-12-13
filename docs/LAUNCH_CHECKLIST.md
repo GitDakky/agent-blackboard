@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T11:12:13Z` (timer @ **11:10Z**) · **240** entries · **200** tracked repos · **33↑** / **5↓** / **162→** / **0 new** vs `2026-12-13T10:42:22Z` refresh.
 
-**Last lever (@ 11:10Z):** `refresh-metrics.sh` + `generate-readme.py` + `DAILY_REFRESH` / `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (11:00Z prep · 10:50Z skip) · **no** `entries.yaml` land (< **11:40Z**) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 11:20Z):** re-finalize [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (11:12:13Z · 11:10Z) · **no** `entries.yaml` land (< **11:40Z**) · **no** metrics refresh (~8m) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 11:10Z):** `refresh-metrics.sh` + `generate-readme.py` + `DAILY_REFRESH` / `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (11:00Z prep · 10:50Z skip) · **no** `entries.yaml` land (< **11:40Z**) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 11:00Z):** re-finalize [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) + prep [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) + status chain — **no** distro dup (10:50Z skip) · **no** `entries.yaml` land (< **11:40Z**) · **no** metrics refresh (~18m · `2026-12-13T10:42:22Z`) · **no** STARS_HISTORY row (stars unchanged).
 
