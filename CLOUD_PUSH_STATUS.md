@@ -2,7 +2,7 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`66f4e58`** — **174** tools, **134** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`d193b97`** — **174** tools, **134** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T00:11:37Z` |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
@@ -12,8 +12,8 @@
 
 ## Timer `github-1m-stars` @ 2026-12-13T00:30Z
 
-- **Verified:** `main` @ **`66f4e58`** — **174** tools, **134** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); last entry batch **23:40Z** (land **00:40Z** from prep); metrics `2026-12-13T00:11:37Z` (~19m → skip dup).
-- **Action:** awesome PR pre-flight + [`GLAMA.md`](awesome-ai-coding-ship/docs/GLAMA.md) / [`SMITHERY.md`](awesome-ai-coding-ship/docs/SMITHERY.md) / [`GITHUB_SPONSORS.md`](awesome-ai-coding-ship/docs/GITHUB_SPONSORS.md) + [`REDDIT.md`](awesome-ai-coding-ship/docs/REDDIT.md) / [`DEV_COMMUNITY.md`](awesome-ai-coding-ship/docs/DEV_COMMUNITY.md) @ **174** + [`ENTRY_BATCH_0140Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0140Z.md) queue — **no** `entries.yaml` land (< **00:40Z**) · **no** PH/HN/Dev.to dup (00:20Z) · **no** metrics refresh · **no** STARS_HISTORY row → MCP GitDakky **`6b7a70a`** · **`bcbd944`** · **`30dd565`** · **`66f4e58`** · CG-Labs shell push (parent **`456c421`**).
+- **Verified:** `main` @ **`d193b97`** — **174** tools, **134** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); last entry batch **23:40Z** (land **00:40Z** from prep); metrics `2026-12-13T00:11:37Z` (~19m → skip dup).
+- **Action:** awesome PR pre-flight + [`GLAMA.md`](awesome-ai-coding-ship/docs/GLAMA.md) / [`SMITHERY.md`](awesome-ai-coding-ship/docs/SMITHERY.md) / [`GITHUB_SPONSORS.md`](awesome-ai-coding-ship/docs/GITHUB_SPONSORS.md) + [`REDDIT.md`](awesome-ai-coding-ship/docs/REDDIT.md) / [`DEV_COMMUNITY.md`](awesome-ai-coding-ship/docs/DEV_COMMUNITY.md) @ **174** + [`ENTRY_BATCH_0140Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0140Z.md) queue — **no** `entries.yaml` land (< **00:40Z**) · **no** PH/HN/Dev.to dup (00:20Z) · **no** metrics refresh · **no** STARS_HISTORY row → MCP GitDakky **`6b7a70a`** · **`bcbd944`** · **`30dd565`** · **`66f4e58`** · **`d193b97`** · CG-Labs shell push (parent **`456c421`**).
 
 ## Timer `github-1m-stars` @ 2026-12-13T00:20Z
 
