@@ -1,8 +1,8 @@
 # Show HN — Awesome AI Coding (paste-ready)
 
-**Refreshed:** 2026-12-13T09:50Z (timer `github-1m-stars`) · **234** tools · **194** tracked repos · metrics `2026-12-13T09:42:35Z`. Companion: [`SHARE.md`](SHARE.md) · blockers first [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · checklist [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
+**Refreshed:** 2026-12-13T10:20Z (timer `github-1m-stars`) · **234** tools · **194** tracked repos · metrics `2026-12-13T10:22:12Z`. Companion: [`SHARE.md`](SHARE.md) · blockers first [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · checklist [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
 
-**API verified @ 2026-12-13T09:50Z:** `main` @ **`fbbc43f`** · **234** entries · **194** tracked · raw README = **Awesome AI Coding** + **234** entries (`2026-12-13T09:42:35Z`) · About API still *Durable shared Postgres memory…* · `topics: []` · `has_discussions: false` · stars **1** · gap **999,999**.
+**API verified @ 2026-12-13T10:20Z:** `main` @ **`22387ef`** · **234** entries · **194** tracked · raw README = **Awesome AI Coding** + **234** entries (`2026-12-13T10:22:12Z`) · About API still *Durable shared Postgres memory…* · `topics: []` · `has_discussions: false` · stars **1** · gap **999,999**.
 
 
 ## Pre-flight (do not post until done)
@@ -39,7 +39,7 @@
 
 ## If HN asks about size or maintenance
 
-> **234** tools across assistants, commercial/OSS coding agents, frameworks, MCP, memory, rules, testing, and self-host coordination. New rows land in `data/entries.yaml` with an **Added** date; metrics job updates stars without hand-editing the README. Today’s refresh: `2026-12-13T09:42:35Z`.
+> **234** tools across assistants, commercial/OSS coding agents, frameworks, MCP, memory, rules, testing, and self-host coordination. New rows land in `data/entries.yaml` with an **Added** date; metrics job updates stars without hand-editing the README. Today’s refresh: `2026-12-13T10:22:12Z`.
 
 ## If HN asks about the repo name
 
