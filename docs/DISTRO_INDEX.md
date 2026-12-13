@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T01:40Z · Timer `github-1m-stars` (**186** / **146** on `main`; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) landed · [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue **02:40Z**; metrics `2026-12-13T01:41:54Z`)
+**Updated:** 2026-12-13T01:50Z · Timer `github-1m-stars` (**186** / **146** on `main`; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) landed · [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue **02:40Z**; metrics `2026-12-13T01:41:54Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -46,21 +46,21 @@ Polished as a set @ **19:50Z**; count synced @ **01:40Z** — MCP/Cursorrules dr
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **180**-tool article draft (01:30Z); **≥48h** vs Dev.to if different canonical |
 | Hashnode | [`HASHNODE.md`](HASHNODE.md) | **180**-tool article draft (01:30Z); one canonical across trilogy |
 | LinkedIn | [`LINKEDIN.md`](LINKEDIN.md) | **180**-tool feed draft (01:20Z); pin if it hits; **after** About fix |
-| Bluesky | [`BSKY.md`](BSKY.md) | **174**-tool skeet (00:00Z); ≥24h after duplicate copy elsewhere |
+| Bluesky | [`BSKY.md`](BSKY.md) | **186**-tool skeet (01:50Z); ≥24h after duplicate copy elsewhere |
 | X (Twitter) | [`X_TWITTER.md`](X_TWITTER.md) | **180**-tool single post/thread (01:20Z); **after** About fix |
 | Newsletter / Substack | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) | **180**-tool subject lines (01:30Z); not same hour as Show HN |
 | Discord | [`DISCORD.md`](DISCORD.md) | **180**-tool copy (01:00Z); one channel per server; **≥24h** vs Dev.to community |
 | YouTube Community | [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) | **180**-tool caption (01:30Z); after About fix; image + caption |
 | Telegram | [`TELEGRAM.md`](TELEGRAM.md) | **180**-tool copy (01:00Z); one group/channel; read self-promo rules |
 | Slack | [`SLACK.md`](SLACK.md) | **180**-tool copy (01:00Z); one channel per workspace; threads for Q&A |
-| Mastodon | [`MASTODON.md`](MASTODON.md) | One instance; **≥24h** after Bluesky duplicate |
-| Threads | [`THREADS.md`](THREADS.md) | One post + optional reply; after About fix |
-| TikTok | [`TIKTOK.md`](TIKTOK.md) | Short video; **≥24h** after Instagram Reels duplicate |
-| Instagram | [`INSTAGRAM.md`](INSTAGRAM.md) | Carousel or Reels; link in bio; after About fix |
-| GitHub Discussions | [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) | **174**-tool pin draft (23:50Z); after [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md); after About fix |
+| Mastodon | [`MASTODON.md`](MASTODON.md) | **186**-tool toot (01:50Z); one instance; **≥24h** after Bluesky duplicate |
+| Threads | [`THREADS.md`](THREADS.md) | **186**-tool post (01:50Z); one post + optional reply; after About fix |
+| TikTok | [`TIKTOK.md`](TIKTOK.md) | **186**-tool script (01:50Z); short video; **≥24h** after Instagram Reels duplicate |
+| Instagram | [`INSTAGRAM.md`](INSTAGRAM.md) | **186**-tool caption (01:50Z); carousel or Reels; link in bio; after About fix |
+| GitHub Discussions | [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) | **186**-tool pin draft (01:50Z); after [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md); after About fix |
 | Glama MCP directory | [`GLAMA.md`](GLAMA.md) | Per-server listings + companion link; **after** About fix |
 | Smithery MCP registry | [`SMITHERY.md`](SMITHERY.md) | Per-server publish; **≥1h** after Glama same day; **after** About fix |
-| Stack Overflow | [`STACKOVERFLOW.md`](STACKOVERFLOW.md) | **174**-tool answer template (00:00Z); disclose maintainer; no link-only spam |
+| Stack Overflow | [`STACKOVERFLOW.md`](STACKOVERFLOW.md) | **186**-tool answer template (01:50Z); disclose maintainer; no link-only spam |
 | Lobsters | [`LOBSTERS.md`](LOBSTERS.md) | Technical community; **after** About fix; **≥24h** vs duplicate HN copy |
 | Indie Hackers | [`INDIEHACKERS.md`](INDIEHACKERS.md) | Builder story post; **≥24h** after Lobsters if same URL |
 | Quora | [`QUORA.md`](QUORA.md) | **180**-tool answer template (01:30Z); **≥48h** vs blog trilogy duplicate hook |
