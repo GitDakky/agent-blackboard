@@ -2,7 +2,7 @@
 
 **Prepared:** 2026-12-13T03:30Z (timer `github-1m-stars`) · **Do not merge** until **04:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — assumes [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) landed @ **03:40Z**: **198** tools, **158** tracked; post-land: **204** / **164**.
 
-**Verified:** `github` slugs checked against `data/entries.yaml`, [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md), [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md), [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md), and [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) (queue **03:40Z**) — **no duplicate** `id` or `github` values (re-checked **2026-12-13T03:30Z**: `heroku/heroku-mcp-server`, `digitalocean/digitalocean-mcp`, `HubSpot/mcp-server`, `salesforcecli/mcp`, `mondaycom/mcp`, `zapier/mcp` all **200**; batch **ready to land** @ **04:40Z**).
+**Verified:** `github` slugs checked against `data/entries.yaml`, [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md), [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md), [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md), and [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) (landed **03:40Z**) — **no duplicate** `id` or `github` values (re-finalized **2026-12-13T04:00Z**: `heroku/heroku-mcp-server`, `digitalocean/digitalocean-mcp`, `HubSpot/mcp-server`, `salesforcecli/mcp`, `mondaycom/mcp`, `zapier/mcp` all **200**; batch **ready to land** @ **04:40Z**).
 
 **On land:** append YAML below to end of `data/entries.yaml`, run `scripts/refresh-metrics.sh` && `scripts/generate-readme.py`, sync awesome PR counts → **204** tools (**164** tracked).
 

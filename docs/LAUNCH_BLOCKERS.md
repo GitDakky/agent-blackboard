@@ -1,6 +1,6 @@
 # Launch blockers — owner UI + first PRs (unblock distribution)
 
-**Updated:** 2026-12-12T22:00Z · Timer `github-1m-stars` · **161** tools on `main` · stars **1**
+**Updated:** 2026-12-13T04:00Z · Timer `github-1m-stars` · **198** tools on `main` · stars **1**
 
 Everything below is **human UI** or **paste-ready PRs**. The cloud agent cannot `PATCH` repo metadata (integration token → **403**). Distribution (HN, awesome lists, social) should wait until Phase 0 is green.
 
@@ -43,7 +43,7 @@ Stars and issue numbers stay on the repository; only the slug changes.
 
 ## Phase 2 — First awesome-list PRs (after About matches README)
 
-Open **one PR at a time**. All four docs are synced to **161** entries on `main`.
+Open **one PR at a time**. All four docs are synced to **198** entries on `main`.
 
 | Order | Target | Paste doc | Notes |
 |-------|--------|-----------|--------|
@@ -76,4 +76,4 @@ Short title + first comment: [`SHARE.md`](SHARE.md). Full checklist: [`LAUNCH_CH
 
 **Goal:** **1,000,000** stars — fix trust signals (About, rename, first PRs) before another catalog-only timer.
 
-**External distro check @ 2026-12-13T03:00Z (timer `github-1m-stars`):** API still *Durable shared Postgres memory…* · `topics: []` · `has_discussions: false` — **SKIP** HN/PH/social execution (Phase 0 not green).
+**External distro check @ 2026-12-13T04:00Z (timer `github-1m-stars`):** API still *Durable shared Postgres memory…* · `topics: []` · `has_discussions: false` — **SKIP** HN/PH/social execution (Phase 0 not green).
