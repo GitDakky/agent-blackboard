@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T03:12:00Z` (timer @ **03:10Z**) · **192** entries · **152** tracked repos · **27↑** / **2↓** / **123→** vs `2026-12-13T02:42:06Z` refresh.
 
-**Last lever (@ 03:20Z):** re-finalize [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) (slug dedup · repos **200**) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **03:40Z**) · **no** metrics refresh (03:10Z dup) · **no** distro sync (paste docs already **192** / **152**) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 03:30Z):** all four `AWESOME_*_PR.md` polish @ **192** / **152** + prep [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md) queue + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **03:40Z** [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md)) · **no** ENTRY_BATCH_0340Z dup (03:20Z) · **no** metrics refresh (03:10Z dup · ~18m since `03:12:00Z`) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 03:20Z):** re-finalize [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) (slug dedup · repos **200**) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **03:40Z**) · **no** metrics refresh (03:10Z dup) · **no** distro sync (paste docs already **192** / **152**) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 03:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) — **no** entry batch (land **03:40Z** [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md)) · **no** distro dup (02:50Z) · **no** STARS_HISTORY row (stars unchanged).
 
@@ -45,6 +47,8 @@
 **Queued (@ 02:40Z):** [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) → **192** tools (**152** tracked).
 
 **Queued (@ 03:40Z):** [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) → **198** tools (**158** tracked).
+
+**Queued (@ 04:40Z):** [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md) → **204** tools (**164** tracked).
 
 **Prior (@ 00:30Z):** awesome PR pre-flight @ **174** / **134** + [`GLAMA.md`](GLAMA.md) / [`SMITHERY.md`](SMITHERY.md) / [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md) + [`REDDIT.md`](REDDIT.md) / [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) + [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) queue — **no** `entries.yaml` land (< **00:40Z**) · **no** metrics dup (00:10Z) · **no** STARS_HISTORY row (stars unchanged).
 

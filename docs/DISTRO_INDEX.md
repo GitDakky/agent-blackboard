@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T03:20Z · Timer `github-1m-stars` (**192** / **152** on `main` @ **`87f8cde`**; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) + [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) landed · [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) **re-finalized** for **03:40Z** land; metrics `2026-12-13T03:12:00Z`; external distro **blocked** — About `topics: []`)
+**Updated:** 2026-12-13T03:30Z · Timer `github-1m-stars` (**192** / **152** on `main` @ **`4d21c95`**; [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) **queued** **03:40Z** · [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md) **prep** **04:40Z**; metrics `2026-12-13T03:12:00Z`; external distro **blocked** — About `topics: []`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -43,6 +43,7 @@ Polished as a set @ **19:50Z**; count synced @ **02:40Z** — MCP/Cursorrules dr
 | Entry batch (landed) | [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) | +6 cloud MCP (AWS, Azure, Snowflake, Elastic, Google, Microsoft) · **186** / **146** post-land |
 | Entry batch (landed) | [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) | +6 GitHub/Temporal/MCP SDKs/ClickHouse · **192** / **152** on `main` @ **02:40Z** |
 | Entry batch queue | [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) | +6 Netlify/Auth0/dbt/LaunchDarkly/New Relic/Twilio MCP; **land @ 03:40Z** |
+| Entry batch queue | [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md) | +6 Heroku/DO/HubSpot/Salesforce/monday/Zapier MCP; **land @ 04:40Z** |
 | Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | **192**-tool discussion draft (02:50Z sync); **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **192**-tool article draft (02:50Z sync); **≥48h** vs Dev.to if different canonical |
 | Hashnode | [`HASHNODE.md`](HASHNODE.md) | **192**-tool article draft (02:50Z sync); one canonical across trilogy |
