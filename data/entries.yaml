@@ -1647,3 +1647,46 @@ entries:
     github: excalidraw/excalidraw-mcp
     description: Excalidraw MCP — create and edit whiteboard diagrams from coding and planning agents.
     added: 2026-12-13
+  # --- Batch @ 2026-12-13T07:40Z (timer github-1m-stars) ---
+  - id: vercel-next-devtools-mcp
+    name: Vercel Next.js DevTools MCP
+    category: mcp_servers
+    link: https://github.com/vercel/next-devtools-mcp
+    github: vercel/next-devtools-mcp
+    description: Official Vercel Next.js DevTools MCP — App Router diagnostics and dev server context for coding agents.
+    added: 2026-12-13
+  - id: postman-mcp
+    name: Postman MCP Server
+    category: mcp_servers
+    link: https://github.com/postmanlabs/postman-mcp-server
+    github: postmanlabs/postman-mcp-server
+    description: Official Postman MCP — collections, OpenAPI specs, and environments for API testing from IDE agents.
+    added: 2026-12-13
+  - id: figma-mcp-guide
+    name: Figma MCP Server Guide
+    category: mcp_servers
+    link: https://github.com/figma/mcp-server-guide
+    github: figma/mcp-server-guide
+    description: Figma Dev Mode MCP reference — design context, variables, and Code Connect workflows for agents.
+    added: 2026-12-13
+  - id: fly-sprites-mcp
+    name: Fly Sprites MCP
+    category: mcp_servers
+    link: https://github.com/superfly/sprites-mcp
+    github: superfly/sprites-mcp
+    description: Official Fly.io Sprites MCP — remote agent sandboxes with exec, files, and checkpoints on Fly.
+    added: 2026-12-13
+  - id: fly-internal-dns-mcp
+    name: Fly Internal DNS MCP
+    category: mcp_servers
+    link: https://github.com/fly-apps/mcp-internal-dns
+    github: fly-apps/mcp-internal-dns
+    description: Fly.io internal DNS MCP — query 6PN records and service discovery from coding agents.
+    added: 2026-12-13
+  - id: shopify-dev-mcp-gemini
+    name: Shopify Dev MCP (Gemini)
+    category: mcp_servers
+    link: https://github.com/Shopify/dev-mcp-gemini-cli
+    github: Shopify/dev-mcp-gemini-cli
+    description: Shopify Dev MCP setup for Gemini CLI — Admin API, theme, and app extension tooling for agents.
+    added: 2026-12-13
