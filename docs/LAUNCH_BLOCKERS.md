@@ -75,3 +75,5 @@ Short title + first comment: [`SHARE.md`](SHARE.md). Full checklist: [`LAUNCH_CH
 - Ship more paste-ready distro docs.
 
 **Goal:** **1,000,000** stars — fix trust signals (About, rename, first PRs) before another catalog-only timer.
+
+**External distro check @ 2026-12-13T03:00Z (timer `github-1m-stars`):** API still *Durable shared Postgres memory…* · `topics: []` · `has_discussions: false` — **SKIP** HN/PH/social execution (Phase 0 not green).
