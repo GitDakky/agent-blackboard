@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T01:50Z · Timer `github-1m-stars` (**186** / **146** on `main`; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) landed · [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue **02:40Z**; metrics `2026-12-13T01:41:54Z`)
+**Updated:** 2026-12-13T02:00Z · Timer `github-1m-stars` (**186** / **146** on `main`; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) landed · [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue **02:40Z**; metrics `2026-12-13T01:41:54Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -34,11 +34,11 @@ Polished as a set @ **19:50Z**; count synced @ **01:40Z** — MCP/Cursorrules dr
 
 | Channel | Doc | Spacing / timing |
 |---------|-----|------------------|
-| Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | **180**-tool titles + first comment (00:50Z); Tue–Thu AM US ET; **after** About fix |
+| Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | **186**-tool titles + first comment (02:00Z sync); Tue–Thu AM US ET; **after** About fix |
 | Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | **180**-tool titles + comment (01:20Z); ≥24h between subs; **after** About fix |
-| Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **180**-tool maker draft (00:50Z); after About fix; **≥24h** vs duplicate Show HN hook |
-| BetaList | [`BETA_LIST.md`](BETA_LIST.md) | **180**-tool submit draft (00:50Z); after About fix; **≥24h** vs duplicate PH/HN hook |
-| Dev.to | [`DEVTO.md`](DEVTO.md) | **180**-tool article draft (00:50Z); canonical URL + tags |
+| Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **186**-tool maker draft (02:00Z sync); after About fix; **≥24h** vs duplicate Show HN hook |
+| BetaList | [`BETA_LIST.md`](BETA_LIST.md) | **186**-tool submit draft (02:00Z sync); after About fix; **≥24h** vs duplicate PH/HN hook |
+| Dev.to | [`DEVTO.md`](DEVTO.md) | **186**-tool article draft (02:00Z sync); canonical URL + tags |
 | Entry batch (landed) | [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) | +6 MCP (K8s, MongoDB, Grafana, Terraform, Datadog, Atlassian) |
 | Entry batch (landed) | [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) | +6 cloud MCP (AWS, Azure, Snowflake, Elastic, Google, Microsoft) · **186** / **146** on `main` |
 | Entry batch queue (next) | [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) | +6 GitHub/Temporal/MCP SDKs/ClickHouse; **land @ 02:40Z** (not on `main` yet) |
@@ -49,24 +49,24 @@ Polished as a set @ **19:50Z**; count synced @ **01:40Z** — MCP/Cursorrules dr
 | Bluesky | [`BSKY.md`](BSKY.md) | **186**-tool skeet (01:50Z); ≥24h after duplicate copy elsewhere |
 | X (Twitter) | [`X_TWITTER.md`](X_TWITTER.md) | **180**-tool single post/thread (01:20Z); **after** About fix |
 | Newsletter / Substack | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) | **180**-tool subject lines (01:30Z); not same hour as Show HN |
-| Discord | [`DISCORD.md`](DISCORD.md) | **180**-tool copy (01:00Z); one channel per server; **≥24h** vs Dev.to community |
+| Discord | [`DISCORD.md`](DISCORD.md) | **186**-tool copy (02:00Z sync); one channel per server; **≥24h** vs Dev.to community |
 | YouTube Community | [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) | **180**-tool caption (01:30Z); after About fix; image + caption |
-| Telegram | [`TELEGRAM.md`](TELEGRAM.md) | **180**-tool copy (01:00Z); one group/channel; read self-promo rules |
-| Slack | [`SLACK.md`](SLACK.md) | **180**-tool copy (01:00Z); one channel per workspace; threads for Q&A |
+| Telegram | [`TELEGRAM.md`](TELEGRAM.md) | **186**-tool copy (02:00Z sync); one group/channel; read self-promo rules |
+| Slack | [`SLACK.md`](SLACK.md) | **186**-tool copy (02:00Z sync); one channel per workspace; threads for Q&A |
 | Mastodon | [`MASTODON.md`](MASTODON.md) | **186**-tool toot (01:50Z); one instance; **≥24h** after Bluesky duplicate |
 | Threads | [`THREADS.md`](THREADS.md) | **186**-tool post (01:50Z); one post + optional reply; after About fix |
 | TikTok | [`TIKTOK.md`](TIKTOK.md) | **186**-tool script (01:50Z); short video; **≥24h** after Instagram Reels duplicate |
 | Instagram | [`INSTAGRAM.md`](INSTAGRAM.md) | **186**-tool caption (01:50Z); carousel or Reels; link in bio; after About fix |
 | GitHub Discussions | [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) | **186**-tool pin draft (01:50Z); after [`ENABLE_DISCUSSIONS.md`](ENABLE_DISCUSSIONS.md); after About fix |
-| Glama MCP directory | [`GLAMA.md`](GLAMA.md) | Per-server listings + companion link; **after** About fix |
-| Smithery MCP registry | [`SMITHERY.md`](SMITHERY.md) | Per-server publish; **≥1h** after Glama same day; **after** About fix |
+| Glama MCP directory | [`GLAMA.md`](GLAMA.md) | **186**-tool companion copy (02:00Z sync); per-server listings; **after** About fix |
+| Smithery MCP registry | [`SMITHERY.md`](SMITHERY.md) | **186**-tool companion copy (02:00Z sync); per-server publish; **≥1h** after Glama same day |
 | Stack Overflow | [`STACKOVERFLOW.md`](STACKOVERFLOW.md) | **186**-tool answer template (01:50Z); disclose maintainer; no link-only spam |
 | Lobsters | [`LOBSTERS.md`](LOBSTERS.md) | Technical community; **after** About fix; **≥24h** vs duplicate HN copy |
 | Indie Hackers | [`INDIEHACKERS.md`](INDIEHACKERS.md) | Builder story post; **≥24h** after Lobsters if same URL |
 | Quora | [`QUORA.md`](QUORA.md) | **180**-tool answer template (01:30Z); **≥48h** vs blog trilogy duplicate hook |
 | Podcast guest pitches | [`PODCAST_OUTREACH.md`](PODCAST_OUTREACH.md) | **After** About fix; **≥1 week** vs duplicate Show HN story |
 | Cursor Directory / showcase | [`CURSOR_DIRECTORY.md`](CURSOR_DIRECTORY.md) | **After** About fix; **≥24h** vs duplicate HN/X hook |
-| GitHub Sponsors + `FUNDING.yml` | [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md) | **After** About fix; funds ops, not paid list slots |
+| GitHub Sponsors + `FUNDING.yml` | [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md) | **186**-tool pitch (02:00Z sync); **after** About fix; funds ops, not paid list slots |
 
 ## Ops & metrics (Phase 3)
 
