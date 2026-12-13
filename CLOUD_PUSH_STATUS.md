@@ -2,13 +2,18 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`387825a`** — **234** tools, **194** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`387825a`** (HEAD **`fbbc43f`**) — **234** tools, **194** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T09:42:35Z` |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
 | **Rename** | User: **Settings → General → `awesome-ai-coding`** + description/topics (`RENAME_AND_SHIP.md`; API PATCH **403** on integration) |
+
+## Timer `github-1m-stars` @ 2026-12-13T09:50Z
+
+- **Verified:** `main` @ **`fbbc43f`** — **234** tools, **194** tracked, stars **1**, forks **0**, gap **999,999**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); metrics `2026-12-13T09:42:35Z` (~8m → skip refresh); [`ENTRY_BATCH_0940Z.md`](docs/ENTRY_BATCH_0940Z.md) **landed** **09:40Z**; **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`); API verify [`HACKER_NEWS.md`](docs/HACKER_NEWS.md) **OK** (**234** / **194**).
+- **Action:** sync all distro paste docs → **234**/**194** @ `2026-12-13T09:42:35Z` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** 09:40 dup (land batch · refresh · awesome) · **no** metrics refresh (**<30m**) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky *(this push)* · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** *(this push)*.
 
 ## Timer `github-1m-stars` @ 2026-12-13T09:40Z
 
