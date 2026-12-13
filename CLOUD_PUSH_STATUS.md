@@ -2,10 +2,10 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`954633c`** (timer **11:50Z** reconcile) — **246** tools, **208** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`e99a153`** (timer **11:50Z** reconcile) — **246** tools, **208** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T11:51:09Z` |
-| **Links CI** | Run [**49106192474**](https://github.com/GitDakky/agent-blackboard/actions/runs/49106192474) @ **`4e90fb5`** → **success** |
+| **Links CI** | Run [**49106530119**](https://github.com/GitDakky/agent-blackboard/actions/runs/49106530119) @ **`e99a153`** → **success** |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
@@ -13,8 +13,8 @@
 
 ## Timer `github-1m-stars` @ 2026-12-13T11:50Z
 
-- **Verified:** `main` @ **`4e90fb5`** — **246** tools, **208** tracked, stars **1**, forks **0**, gap **999,999**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); metrics `2026-12-13T11:51:09Z` (~1m → skip refresh); [`ENTRY_BATCH_1140Z.md`](docs/ENTRY_BATCH_1140Z.md) **landed** **11:40Z** (`557b452` chain — **no dup** this tick); [`ENTRY_BATCH_1240Z.md`](docs/ENTRY_BATCH_1240Z.md) **ready** (land **12:40Z**); Links CI **success** @ **`4e90fb5`**; **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`).
-- **Action:** re-verify [`ENTRY_BATCH_1240Z.md`](docs/ENTRY_BATCH_1240Z.md) + distro sync [`CURSOR_DIRECTORY.md`](docs/CURSOR_DIRECTORY.md) @ **246**/**208** + status chain — **no** `entries.yaml` land (1140Z done) · **no** metrics refresh (~1m) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`21768af`** · **`23f3f73`** · **`3e0cd9f`** · **`1704321`** · **`02197c6`** · **`954633c`** · CG-Labs **`cursor/agent-blackboard-temporal-5f07`** @ **`bf9a67d`**.
+- **Verified:** tick start `main` @ **`4e90fb5`** → post **`e99a153`** — **246** tools, **208** tracked, stars **1**, forks **0**, gap **999,999**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); metrics `2026-12-13T11:51:09Z` (~1m → skip refresh); [`ENTRY_BATCH_1140Z.md`](docs/ENTRY_BATCH_1140Z.md) **landed** **11:40Z** (**no dup** this tick); [`ENTRY_BATCH_1240Z.md`](docs/ENTRY_BATCH_1240Z.md) **ready** (land **12:40Z**); Links CI **success** @ **`e99a153`** ([49106530119](https://github.com/GitDakky/agent-blackboard/actions/runs/49106530119)); **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`).
+- **Action:** re-verify [`ENTRY_BATCH_1240Z.md`](docs/ENTRY_BATCH_1240Z.md) + distro sync [`CURSOR_DIRECTORY.md`](docs/CURSOR_DIRECTORY.md) @ **246**/**208** + status chain — **no** `entries.yaml` land (1140Z done) · **no** metrics refresh (~1m) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`21768af`** · **`23f3f73`** · **`3e0cd9f`** · **`1704321`** · **`02197c6`** · **`954633c`** · **`e99a153`** · CG-Labs **`cursor/agent-blackboard-temporal-5f07`** @ **`993e0ad`**.
 
 ## Timer `github-1m-stars` @ 2026-12-13T11:40Z
 
