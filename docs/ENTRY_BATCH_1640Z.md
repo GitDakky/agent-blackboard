@@ -1,6 +1,8 @@
 # Entry batch prep — land @ 2026-12-13T16:40Z
 
-**Next timer:** **PREP** for **16:40Z** — do not land until then ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)).
+> **PAUSED (owner 2026-12-13):** Hourly `ENTRY_BATCH_*` lands are **stopped**. Do **not** append this YAML via cloud timer. Revive only via an explicit owner-approved PR. See [`AGENT_SCHEDULE.md`](AGENT_SCHEDULE.md).
+
+**Next timer:** ~~**PREP** for **16:40Z**~~ **STOPPED**
 
 **Prepared:** 2026-12-13T14:50Z (timer `github-1m-stars`) · assumes [`ENTRY_BATCH_1540Z.md`](ENTRY_BATCH_1540Z.md) **landed** @ **15:40Z** (land **≥15:38Z**): **270** tools, **232** tracked; post-land: **276** / **238**.
 
