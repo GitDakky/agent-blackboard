@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T07:12:01Z` (timer @ **07:10Z**) · **216** entries · **176** tracked repos · **28↑** / **8↓** / **140→** / **0 new** vs `2026-12-13T06:42:19Z` refresh.
 
-**Last lever (@ 07:10Z):** `refresh-metrics.sh` + README/`LEADERBOARD` + `DAILY_REFRESH` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** distro dup (06:50Z) · **no** `entries.yaml` land (< **07:40Z**) · **trends:** **28↑** / **8↓** / **140→** vs `2026-12-13T06:42:19Z` · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 07:20Z):** finalize [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) slugs + sync all distro paste docs → **216** / **176** @ `2026-12-13T07:12:01Z` + API verify [`HACKER_NEWS.md`](HACKER_NEWS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** metrics refresh (~8m · 07:10Z dup skipped) · **no** `entries.yaml` land (< **07:40Z**) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 07:10Z):** `refresh-metrics.sh` + README/`LEADERBOARD` + `DAILY_REFRESH` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** distro dup (06:50Z) · **no** `entries.yaml` land (< **07:40Z**) · **trends:** **28↑** / **8↓** / **140→** vs `2026-12-13T06:42:19Z` · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 07:00Z):** re-finalize [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) + prep [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (06:50Z) · **no** `entries.yaml` land (< **07:40Z**) · **no** metrics refresh (~18m · `2026-12-13T06:42:19Z`) · **no** STARS_HISTORY row (stars unchanged).
 
