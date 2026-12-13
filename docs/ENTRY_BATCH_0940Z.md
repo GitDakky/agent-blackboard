@@ -1,8 +1,8 @@
 # Entry batch prep — land @ 2026-12-13T09:40Z
 
-**Prepared:** 2026-12-13T08:00Z · **re-finalized** 2026-12-13T08:30Z (timer `github-1m-stars`) · **Do not merge** until **09:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — assumes [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) landed @ **08:40Z**: **228** tools, **188** tracked; post-land: **234** / **194**.
+**Prepared:** 2026-12-13T08:00Z · **re-finalized** 2026-12-13T08:30Z · **re-finalized** 2026-12-13T09:00Z (timer `github-1m-stars`) · **Do not merge** until **09:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — assumes [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) landed @ **08:40Z**: **228** tools, **188** tracked; post-land: **234** / **194**.
 
-**Verified:** `github` slugs checked against `data/entries.yaml`, prior entry batch docs through [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) (landed **08:40Z**) — **no duplicate** `id` or `github` values (re-finalized **2026-12-13T08:30Z**: `pinecone-io/pinecone-mcp`, `langfuse/mcp-server-langfuse`, `square/square-mcp-server`, `confluentinc/mcp-confluent`, `brave/brave-search-mcp-server`, `run-llama/mcp-server-llamacloud` all **200**; batch **ready to land** @ **09:40Z** after [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) @ **08:40Z** — [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) **landed**)
+**Verified:** `github` slugs checked against `data/entries.yaml`, prior entry batch docs through [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) (landed **08:40Z**) — **no duplicate** `id` or `github` values (re-finalized **2026-12-13T09:00Z**: `pinecone-io/pinecone-mcp`, `langfuse/mcp-server-langfuse`, `square/square-mcp-server`, `confluentinc/mcp-confluent`, `brave/brave-search-mcp-server`, `run-llama/mcp-server-llamacloud` all **200**; batch **ready to land** @ **09:40Z** after [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) @ **08:40Z** — [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) **landed**)
 
 **On land:** append YAML below to end of `data/entries.yaml`, run `scripts/refresh-metrics.sh` && `scripts/generate-readme.py`, sync awesome PR counts → **234** tools (**194** tracked).
 
