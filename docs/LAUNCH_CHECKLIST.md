@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T04:42:05Z` (timer @ **04:40Z**) · **204** entries · **164** tracked repos · **30↑** / **2↓** / **126→** / **6 new** vs `2026-12-13T04:11:42Z` refresh.
+**Last metrics refresh:** `2026-12-13T05:12:00Z` (timer @ **05:10Z**) · **204** entries · **164** tracked repos · **28↑** / **1↓** / **135→** / **0 new** vs `2026-12-13T04:42:05Z` refresh.
 
-**Last lever (@ 05:00Z):** re-finalize [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) slugs + prep [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) (**06:15 UTC** cron) + status chain — **no** distro dup (04:50Z) · **no** `entries.yaml` land (< **05:40Z**) · **no** metrics refresh (~18m since `04:42:05Z`) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 05:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) + status chain — **no** `entries.yaml` land (< **05:40Z**) · **no** distro dup (04:50Z) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 05:00Z):** re-finalize [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) slugs + prep [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) (**06:15 UTC** cron) + status chain — **no** distro dup (04:50Z) · **no** `entries.yaml` land (< **05:40Z**) · **no** metrics refresh (~18m since `04:42:05Z`) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 04:50Z):** sync all distro paste docs → **204** / **164** (metrics `2026-12-13T04:42:05Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **05:40Z** [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md)) · **no** entry/metrics dup (04:40Z) · **no** STARS_HISTORY row (stars unchanged).
 
