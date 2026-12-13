@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T09:12:02Z` (timer @ **09:10Z**) · **228** entries · **188** tracked repos · **32↑** / **1↓** / **155→** / **0 new** vs `2026-12-13T08:42:19Z` refresh.
+**Last metrics refresh:** `2026-12-13T09:42:35Z` (timer @ **09:40Z**) · **234** entries · **194** tracked repos · **32↑** / **8↓** / **148→** / **6 new** vs `2026-12-13T09:12:02Z` refresh.
 
-**Last lever (@ 09:30Z):** all four `AWESOME_*_PR.md` @ **228** / **188** (metrics `2026-12-13T09:12:02Z`) + finalize [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (08:50Z) · **no** awesome dup (09:20Z) · **no** metrics refresh (~18m · `2026-12-13T09:12:02Z`) · **no** `entries.yaml` land (< **09:40Z**) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 09:40Z):** land [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) (+6 Pinecone/Langfuse/Square/Confluent/Brave/LlamaCloud MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync + `SHARE` @ **234** / **194** + status chain — **no** distro dup (08:50Z) · **no** awesome dup (09:30Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **32↑** / **8↓** / **148→** / **6 new** vs `2026-12-13T09:12:02Z`.
+
+**Prior (@ 09:30Z):** all four `AWESOME_*_PR.md` @ **228** / **188** (metrics `2026-12-13T09:12:02Z`) + finalize [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (08:50Z) · **no** awesome dup (09:20Z) · **no** metrics refresh (~18m · `2026-12-13T09:12:02Z`) · **no** `entries.yaml` land (< **09:40Z**) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 09:20Z):** all four `AWESOME_*_PR.md` @ **228** / **188** (metrics `2026-12-13T09:12:02Z`) + re-finalize [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) + status chain — **no** distro dup (08:50Z) · **no** metrics refresh (~8m) · **no** `entries.yaml` land (< **09:40Z**) · **no** STARS_HISTORY row (stars unchanged).
 
