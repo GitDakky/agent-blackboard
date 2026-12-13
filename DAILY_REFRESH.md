@@ -43,10 +43,10 @@ The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-met
 |-------|--------|
 | **2026-12-13** cron | **06:15 UTC** — **missed** (0 runs; workflow broken — see fix above) |
 | **Next cron** | **2026-12-14 06:15 UTC** after workflow fix on `main` |
-| Latest `data/metrics.json` stamp | `2026-12-13T06:22:24Z` (manual fallback) |
+| Latest `data/metrics.json` stamp | `2026-12-13T07:12:01Z` (timer **07:10Z**) |
 | Latest snapshot file | `data/metrics/snapshots/2026-12-13.json` |
 | `2026-12-12.json` snapshot | Retained for day-over-day trends |
-| Manual refresh spacing | Manual @ timer **07:10Z** (`2026-12-13T07:12:01Z`) · skip dup until ~**07:42Z** (**<30m**) |
+| Manual refresh spacing | Manual @ timer **07:10Z** (`2026-12-13T07:12:01Z`) · skip dup until ~**07:42Z** (**<30m**; timer @ **07:20Z** skipped refresh) |
 | Owner early run | GitHub **Actions → Daily metrics → Run workflow** (`workflow_dispatch` on `main`) |
 
 ## Adding an entry
