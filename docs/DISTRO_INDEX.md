@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T07:50Z · Timer `github-1m-stars` (**222** / **182** on `main` @ **`8bede86`**; [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) **landed** **07:40Z**; metrics `2026-12-13T07:42:15Z`; count synced @ **07:50Z** — social paste set cites **222** tools (**182** tracked); external distro **blocked** — About `topics: []`)
+**Updated:** 2026-12-13T08:00Z · Timer `github-1m-stars` (**222** / **182** on `main` @ **`da27f68`**; [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) **landed** **07:40Z**; [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) land **08:40Z**; [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) **prepped** **09:40Z**; metrics `2026-12-13T07:42:15Z`; external distro **blocked** — About `topics: []`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -46,7 +46,6 @@ Polished as a set @ **19:50Z**; count synced @ **07:50Z** — social paste set c
 | Entry batch (landed) | [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md) | +6 Heroku/DO/HubSpot/Salesforce/monday/Zapier MCP · **204** / **164** @ **04:40Z** |
 | Entry batch (landed) | [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) | +6 Okta/HuggingFace/CrowdStrike/JetBrains/PlanetScale/Upstash MCP · **210** / **170** @ **05:40Z** |
 | Entry batch (landed) | [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) | +6 Railway/Google/IBM/Buildkite/Wix/Excalidraw MCP · **216** / **176** @ **06:40Z** |
-| Entry batch (landed) | [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) | +6 Vercel/Postman/Figma/Fly/Shopify MCP · **222** / **182** @ **07:40Z** |
 | Entry batch (landed) | [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) | +6 Vercel/Postman/Figma/Fly/Shopify MCP · **222** / **182** @ **07:40Z** |
 | Entry batch (prepped) | [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) | +6 Keep/GitGuardian/Mem0/E2B/Tavily/Browserless MCP · land **08:40Z** → **228** / **188** |
 | Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | **222**-tool discussion draft (07:50Z sync); **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
