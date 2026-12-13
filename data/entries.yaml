@@ -1560,3 +1560,47 @@ entries:
     github: zapier/mcp
     description: Official Zapier MCP plugin distribution — wire hosted Zaps and app actions into MCP-capable clients.
     added: 2026-12-13
+
+  # --- Batch @ 2026-12-13T05:40Z (timer github-1m-stars) ---
+  - id: okta-mcp
+    name: Okta MCP Server
+    category: mcp_servers
+    link: https://github.com/okta/okta-mcp-server
+    github: okta/okta-mcp-server
+    description: Official Okta MCP — users, groups, and app assignments for identity-aware agent workflows.
+    added: 2026-12-13
+  - id: huggingface-mcp
+    name: Hugging Face MCP
+    category: mcp_servers
+    link: https://github.com/huggingface/hf-mcp-server
+    github: huggingface/hf-mcp-server
+    description: Official Hugging Face MCP — models, datasets, Spaces, and Hub context for ML coding agents.
+    added: 2026-12-13
+  - id: crowdstrike-mcp
+    name: CrowdStrike Falcon MCP
+    category: mcp_servers
+    link: https://github.com/CrowdStrike/falcon-mcp
+    github: CrowdStrike/falcon-mcp
+    description: CrowdStrike Falcon MCP — detections, incidents, and endpoint context for security automation agents.
+    added: 2026-12-13
+  - id: jetbrains-mcp
+    name: JetBrains MCP
+    category: mcp_servers
+    link: https://github.com/jetbrains/mcp-jetbrains
+    github: jetbrains/mcp-jetbrains
+    description: Official JetBrains MCP — IDE project context and tooling hooks for JetBrains-based coding agents.
+    added: 2026-12-13
+  - id: planetscale-mcp
+    name: PlanetScale MCP
+    category: mcp_servers
+    link: https://github.com/planetscale/mcp-server
+    github: planetscale/mcp-server
+    description: Official PlanetScale MCP — branches, schemas, and Vitess-backed MySQL ops from coding agents.
+    added: 2026-12-13
+  - id: upstash-mcp
+    name: Upstash MCP
+    category: mcp_servers
+    link: https://github.com/upstash/mcp-server
+    github: upstash/mcp-server
+    description: Official Upstash MCP — Redis, QStash, and serverless data APIs for agent backends.
+    added: 2026-12-13
