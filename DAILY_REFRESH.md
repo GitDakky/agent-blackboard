@@ -44,7 +44,7 @@ The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-met
 | Latest `data/metrics.json` stamp | `2026-12-13T06:22:24Z` (manual fallback) |
 | Latest snapshot file | `data/metrics/snapshots/2026-12-13.json` |
 | `2026-12-12.json` snapshot | Retained for day-over-day trends |
-| Manual refresh spacing | Refreshed **06:42:19Z** @ timer **06:40Z** (with entry land) · skip dup until ~**07:12Z** (**<30m** rule) |
+| Manual refresh spacing | Refreshed **06:42:19Z** @ timer **06:40Z** (with entry land) · skip dup until ~**07:12Z** (**<30m** rule; timer @ **06:50Z**) |
 | Owner early run | GitHub **Actions → Daily metrics → Run workflow** (`workflow_dispatch` on `main`) |
 
 ## Adding an entry
