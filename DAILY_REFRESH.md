@@ -33,13 +33,17 @@ The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-met
 
 ### UTC day verification (timer `github-1m-stars`)
 
+**06:20Z verification:** After **06:15 UTC** `daily-metrics.yml` runs, confirm `data/metrics.json` `generatedAt` advanced (or workflow noop) · snapshot `data/metrics/snapshots/2026-12-13.json` matches · README/**210** entries unchanged until **06:40Z** [`ENTRY_BATCH_0640Z.md`](docs/ENTRY_BATCH_0640Z.md) land · stars via `gh api repos/GitDakky/agent-blackboard --jq .stargazers_count` (expect **1** until distro).
+
+
+
 | Check | State |
 |-------|--------|
-| **2026-12-13** cron | Not fired yet at **05:50Z** — **next scheduled 06:15 UTC** (`daily-metrics.yml`; timer note @ **05:50Z**) |
+| **2026-12-13** cron | **06:15 UTC** ~**15m** after timer @ **06:00Z** — verify fired on next **`github-1m-stars` @ 06:20Z** (`daily-metrics.yml`) |
 | Latest `data/metrics.json` stamp | `2026-12-13T05:42:32Z` |
 | Latest snapshot file | `data/metrics/snapshots/2026-12-13.json` |
 | `2026-12-12.json` snapshot | Retained for day-over-day trends |
-| Manual refresh spacing | Refreshed **05:42:32Z** @ timer **05:40Z** · skip dup until ~**06:12Z** (**<30m** rule; timer @ **05:50Z**) |
+| Manual refresh spacing | Refreshed **05:42:32Z** @ timer **05:40Z** · skip dup until ~**06:12Z** (**<30m** rule; timer @ **06:00Z**) · **06:20Z** check: confirm **06:15 UTC** cron commit + snapshot stamp |
 | Owner early run | **Actions → Daily metrics → Run workflow** (`workflow_dispatch`) |
 
 ## Adding an entry
