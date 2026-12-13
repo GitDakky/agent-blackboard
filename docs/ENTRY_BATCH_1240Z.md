@@ -1,8 +1,8 @@
 # Entry batch prep — land @ 2026-12-13T12:40Z
 
-**Prepared:** 2026-12-13T11:00Z (timer `github-1m-stars`) · **Do not merge** until **12:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — assumes [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) landed @ **11:40Z**: **246** tools, **206** tracked; post-land: **252** / **212**.
+**Prepared:** 2026-12-13T11:00Z · **finalized** 2026-12-13T11:30Z (timer `github-1m-stars`) · **Do not merge** until **12:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — assumes [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) landed @ **11:40Z**: **246** tools, **206** tracked; post-land: **252** / **212**.
 
-**Verified:** `github` slugs checked against `data/entries.yaml`, prior entry batch docs through [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) (land **11:40Z**) — **no duplicate** `id` or `github` values (prepped **2026-12-13T11:00Z** on `main` @ **`745e9848`**, metrics `2026-12-13T10:42:22Z`; `browserbase/mcp-server-browserbase`, `korotovsky/slack-mcp-server`, `benborla/mcp-server-mysql`, `render-oss/render-mcp-server`, `matlab/matlab-mcp-server`, `prisma/mcp` all **200**; batch **ready to land** @ **12:40Z** after [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) @ **11:40Z**)
+**Verified:** `github` slugs checked against `data/entries.yaml`, prior entry batch docs through [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) (land **11:40Z**) — **no duplicate** `id` or `github` values (finalized **2026-12-13T11:30Z** on `main` @ **`2533f4b`**, metrics `2026-12-13T11:12:13Z`; `browserbase/mcp-server-browserbase`, `korotovsky/slack-mcp-server`, `benborla/mcp-server-mysql`, `render-oss/render-mcp-server`, `matlab/matlab-mcp-server`, `prisma/mcp` all **200**; batch **ready to land** @ **12:40Z** after [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) @ **11:40Z**)
 
 **On land:** append YAML below to end of `data/entries.yaml`, run `scripts/refresh-metrics.sh` && `scripts/generate-readme.py`, sync awesome PR counts → **252** tools (**212** tracked).
 
