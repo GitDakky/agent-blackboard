@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T01:10Z · Timer `github-1m-stars` (metrics refresh @ **180** / **140**; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) queue **01:40Z**; metrics `2026-12-13T01:11:55Z`)
+**Updated:** 2026-12-13T01:20Z · Timer `github-1m-stars` (social @ **180** / **140**; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) slugs re-verified · land **01:40Z**; metrics `2026-12-13T01:11:55Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -35,7 +35,7 @@ Polished as a set @ **19:50Z**; count synced @ **23:40Z** — all four cite **17
 | Channel | Doc | Spacing / timing |
 |---------|-----|------------------|
 | Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | **180**-tool titles + first comment (00:50Z); Tue–Thu AM US ET; **after** About fix |
-| Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | **174**-tool titles + comment; ≥24h between subs; **after** About fix |
+| Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | **180**-tool titles + comment (01:20Z); ≥24h between subs; **after** About fix |
 | Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **180**-tool maker draft (00:50Z); after About fix; **≥24h** vs duplicate Show HN hook |
 | BetaList | [`BETA_LIST.md`](BETA_LIST.md) | **180**-tool submit draft (00:50Z); after About fix; **≥24h** vs duplicate PH/HN hook |
 | Dev.to | [`DEVTO.md`](DEVTO.md) | **180**-tool article draft (00:50Z); canonical URL + tags |
@@ -44,9 +44,9 @@ Polished as a set @ **19:50Z**; count synced @ **23:40Z** — all four cite **17
 | Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | Short discussion; **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **174**-tool article draft (00:00Z); **≥48h** vs Dev.to if different canonical |
 | Hashnode | [`HASHNODE.md`](HASHNODE.md) | **174**-tool article draft (23:50Z); one canonical across trilogy |
-| LinkedIn | [`LINKEDIN.md`](LINKEDIN.md) | **174**-tool feed draft (00:00Z); pin if it hits; **after** About fix |
+| LinkedIn | [`LINKEDIN.md`](LINKEDIN.md) | **180**-tool feed draft (01:20Z); pin if it hits; **after** About fix |
 | Bluesky | [`BSKY.md`](BSKY.md) | **174**-tool skeet (00:00Z); ≥24h after duplicate copy elsewhere |
-| X (Twitter) | [`X_TWITTER.md`](X_TWITTER.md) | **174**-tool single post/thread (00:00Z); **after** About fix |
+| X (Twitter) | [`X_TWITTER.md`](X_TWITTER.md) | **180**-tool single post/thread (01:20Z); **after** About fix |
 | Newsletter / Substack | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) | **174**-tool subject lines (23:50Z); not same hour as Show HN |
 | Discord | [`DISCORD.md`](DISCORD.md) | **180**-tool copy (01:00Z); one channel per server; **≥24h** vs Dev.to community |
 | YouTube Community | [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) | **174**-tool caption (00:00Z); after About fix; image + caption |

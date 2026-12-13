@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T01:11:55Z` (timer @ **01:10Z**) · **180** entries · **140** tracked repos · **23↑** / **5↓** / **112→** vs `2026-12-13T00:41:55Z` snapshot.
 
-**Last lever (@ 01:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) — **no** entry batch (queue **01:40Z**) · **no** Telegram/Discord/Slack dup (01:00Z) · **no** HN/PH dup (00:50Z) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 01:20Z):** [`REDDIT.md`](REDDIT.md) / [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) / [`X_TWITTER.md`](X_TWITTER.md) / [`LINKEDIN.md`](LINKEDIN.md) @ **180** / **140** + [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) slug re-verify + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **01:40Z**) · **no** metrics refresh (<30m since **01:11:55Z**) · **no** Telegram/Discord/Slack dup (01:00Z) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 01:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) — **no** entry batch (queue **01:40Z**) · **no** Telegram/Discord/Slack dup (01:00Z) · **no** HN/PH dup (00:50Z) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 01:00Z):** [`TELEGRAM.md`](TELEGRAM.md) + [`DISCORD.md`](DISCORD.md) + [`SLACK.md`](SLACK.md) @ **180** / **140** + status chain — **no** entry batch (queue **01:40Z**) · **no** HN/PH/Dev.to/BetaList dup (00:50Z) · **no** metrics refresh (<28m until ~01:10Z) · **no** STARS_HISTORY row (stars unchanged).
 
