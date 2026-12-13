@@ -1,11 +1,11 @@
 # BetaList — Awesome AI Coding (submission draft)
 
-**Refreshed:** 2026-12-13T08:50Z (timer `github-1m-stars`) · **228** tools · **188** tracked repos · metrics `2026-12-13T08:42:19Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · blockers: [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md).
+**Refreshed:** 2026-12-13T09:50Z (timer `github-1m-stars`) · **234** tools · **194** tracked repos · metrics `2026-12-13T09:42:35Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · blockers: [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md).
 
 ## Pre-flight
 
 1. **GitHub About + topics** — BetaList preview cards pull GitHub metadata; paste [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before submit. Wrong *Postgres blackboard* About hurts clicks.
-2. **README** — raw `main` shows **Awesome AI Coding** and **228** entries.
+2. **README** — raw `main` shows **Awesome AI Coding** and **234** entries.
 3. **Spacing:** **≥24h** after Product Hunt ([`PRODUCT_HUNT.md`](PRODUCT_HUNT.md)) or Show HN ([`HACKER_NEWS.md`](HACKER_NEWS.md)) if using the same hook.
 
 ## Where to submit
@@ -17,8 +17,8 @@
 | Field | Suggested copy |
 |--------|----------------|
 | **Startup / product name** | Awesome AI Coding |
-| **One-liner** | **228** curated MCP, Cursor, and agent installs — CC0 list with daily GitHub star trends |
-| **Description** | Open **CC0** bookmark for every new laptop: which AI editor, which official MCPs, which OSS agents, memory/RAG patterns, rules, and review bots — **228** rows today across **188** tracked GitHub repos. Source of truth is `data/entries.yaml`; README and [`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) regenerate from metrics (latest refresh `2026-12-13T08:42:19Z`). Complements [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) with an **install-order** list for builders, not another agent product. PRs welcome (one line + why it matters). |
+| **One-liner** | **234** curated MCP, Cursor, and agent installs — CC0 list with daily GitHub star trends |
+| **Description** | Open **CC0** bookmark for every new laptop: which AI editor, which official MCPs, which OSS agents, memory/RAG patterns, rules, and review bots — **234** rows today across **194** tracked GitHub repos. Source of truth is `data/entries.yaml`; README and [`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) regenerate from metrics (latest refresh `2026-12-13T09:42:35Z`). Complements [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) with an **install-order** list for builders, not another agent product. PRs welcome (one line + why it matters). |
 | **Website** | `https://github.com/GitDakky/agent-blackboard` (update to `…/awesome-ai-coding` after optional rename) |
 | **Category** | Developer Tools · Open Source |
 | **Stage** | Live / open source (not fundraising) |
@@ -26,7 +26,7 @@
 
 ## Screenshot / logo
 
-- Use README header crop (**222** temporal table) or social preview once uploaded per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md).
+- Use README header crop (**234** temporal table) or social preview once uploaded per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md).
 - No trademark logos from third-party tools in the hero image.
 
 ## Do not
