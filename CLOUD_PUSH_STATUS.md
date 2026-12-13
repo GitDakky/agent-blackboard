@@ -2,14 +2,19 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`557b452`** (post **11:40Z** land) — **246** tools, **208** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`23f3f73`** (timer **11:50Z** docs) — **246** tools, **208** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
-| **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T11:49:02Z` |
-| **Links CI** | Run **#726** @ **`21ed287`** → **success** (lint-links fix) |
+| **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T11:51:09Z` |
+| **Links CI** | Run [**49106192474**](https://github.com/GitDakky/agent-blackboard/actions/runs/49106192474) @ **`4e90fb5`** → **success** |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
 | **Rename** | User: **Settings → General → `awesome-ai-coding`** + description/topics (`RENAME_AND_SHIP.md`; API PATCH **403** on integration) |
+
+## Timer `github-1m-stars` @ 2026-12-13T11:50Z
+
+- **Verified:** `main` @ **`4e90fb5`** — **246** tools, **208** tracked, stars **1**, forks **0**, gap **999,999**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); metrics `2026-12-13T11:51:09Z` (~1m → skip refresh); [`ENTRY_BATCH_1140Z.md`](docs/ENTRY_BATCH_1140Z.md) **landed** **11:40Z** (`557b452` chain — **no dup** this tick); [`ENTRY_BATCH_1240Z.md`](docs/ENTRY_BATCH_1240Z.md) **ready** (land **12:40Z**); Links CI **success** @ **`4e90fb5`**; **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`).
+- **Action:** re-verify [`ENTRY_BATCH_1240Z.md`](docs/ENTRY_BATCH_1240Z.md) + distro sync [`CURSOR_DIRECTORY.md`](docs/CURSOR_DIRECTORY.md) @ **246**/**208** + status chain — **no** `entries.yaml` land (1140Z done) · **no** metrics refresh (~1m) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`21768af`** · **`23f3f73`** · **`PLACEHOLDER_GD`** · CG-Labs **`cursor/agent-blackboard-temporal-5f07`** @ **`PLACEHOLDER_CG`**.
 
 ## Timer `github-1m-stars` @ 2026-12-13T11:40Z
 
