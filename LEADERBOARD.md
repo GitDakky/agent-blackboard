@@ -2,7 +2,7 @@
 
 Ranked by **GitHub stars** from the latest [`data/metrics.json`](data/metrics.json) snapshot. **Trend** compares against the previous daily snapshot in [`data/metrics/snapshots/`](data/metrics/snapshots/).
 
-**As of:** 2026-12-13T00:41:55Z · **140** ranked repos
+**As of:** 2026-12-13T01:11:55Z · **140** ranked repos
 
 ## External leaderboards
 
@@ -16,38 +16,38 @@ Ranked by **GitHub stars** from the latest [`data/metrics.json`](data/metrics.js
 | Rank | Name | Stars | Δ (day) | Trend | Added | Category | Link |
 |-----:|------|------:|--------:|:-----:|-------|----------|------|
 | 1 | n8n AI agents | 213,963 | +2 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/n8n-io/n8n |
-| 2 | MarkItDown | 201,256 | +5 | ↑ | 2026-12-12 | MCP servers | https://github.com/microsoft/markitdown |
-| 3 | VS Code + extensions | 195,537 | +1 | ↑ | 2026-12-12 | Editors & IDE copilots | https://code.visualstudio.com |
-| 4 | Ollama | 189,997 | +5 | ↑ | 2026-12-12 | Self-host & coordination | https://github.com/ollama/ollama |
-| 5 | Auto-GPT | 188,476 | +0 | → | 2026-12-12 | Open-source coding agents | https://github.com/Significant-Gravitas/Auto-GPT |
-| 6 | Dify | 162,923 | +2 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/langgenius/dify |
-| 7 | Open WebUI | 160,921 | +4 | ↑ | 2026-12-12 | Personal & assistant agents | https://github.com/open-webui/open-webui |
-| 8 | Claude Code | 159,092 | +6 | ↑ | 2026-12-12 | Editors & IDE copilots | https://docs.anthropic.com/en/docs/claude-code |
-| 9 | LangChain | 150,717 | +3 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/langchain-ai/langchain |
+| 2 | MarkItDown | 201,260 | +9 | ↑ | 2026-12-12 | MCP servers | https://github.com/microsoft/markitdown |
+| 3 | VS Code + extensions | 195,538 | +2 | ↑ | 2026-12-12 | Editors & IDE copilots | https://code.visualstudio.com |
+| 4 | Ollama | 189,998 | +6 | ↑ | 2026-12-12 | Self-host & coordination | https://github.com/ollama/ollama |
+| 5 | Auto-GPT | 188,477 | +1 | ↑ | 2026-12-12 | Open-source coding agents | https://github.com/Significant-Gravitas/Auto-GPT |
+| 6 | Dify | 162,925 | +4 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/langgenius/dify |
+| 7 | Open WebUI | 160,920 | +3 | ↑ | 2026-12-12 | Personal & assistant agents | https://github.com/open-webui/open-webui |
+| 8 | Claude Code | 159,094 | +8 | ↑ | 2026-12-12 | Editors & IDE copilots | https://docs.anthropic.com/en/docs/claude-code |
+| 9 | LangChain | 150,718 | +4 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/langchain-ai/langchain |
 | 10 | system-prompts-and-models-of-ai-tools | 145,141 | +0 | → | 2026-12-12 | Rules & prompts | https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools |
-| 11 | OpenAI Codex (CLI) | 138,100 | +7 | ↑ | 2026-12-12 | Open-source coding agents | https://github.com/openai/codex |
+| 11 | OpenAI Codex (CLI) | 138,103 | +10 | ↑ | 2026-12-12 | Open-source coding agents | https://github.com/openai/codex |
 | 12 | browser-use | 123,325 | +2 | ↑ | 2026-12-12 | Open-source coding agents | https://github.com/browser-use/browser-use |
 | 13 | Gemini CLI | 109,926 | +0 | → | 2026-12-12 | Editors & IDE copilots | https://github.com/google-gemini/gemini-cli |
-| 14 | Zed | 96,692 | +4 | ↑ | 2026-12-12 | Editors & IDE copilots | https://zed.dev |
+| 14 | Zed | 96,693 | +5 | ↑ | 2026-12-12 | Editors & IDE copilots | https://zed.dev |
 | 15 | RAGFlow | 95,481 | +1 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/infiniflow/ragflow |
 | 16 | OpenHands | 95,437 | +1 | ↑ | 2026-12-12 | Open-source coding agents | https://github.com/OpenHands/OpenHands |
 | 17 | MCP Postgres | 92,800 | +1 | ↑ | 2026-12-12 | MCP servers | https://www.npmjs.com/package/@modelcontextprotocol/server-postgres |
 | 18 | MCP GitHub | 92,800 | +1 | ↑ | 2026-12-12 | MCP servers | https://www.npmjs.com/package/@modelcontextprotocol/server-github |
 | 19 | MCP Filesystem | 92,800 | +1 | ↑ | 2026-12-12 | MCP servers | https://www.npmjs.com/package/@modelcontextprotocol/server-filesystem |
-| 20 | Crawl4AI | 88,919 | +2 | ↑ | 2026-12-12 | Memory & context | https://github.com/unclecode/crawl4ai |
-| 21 | LobeChat | 86,624 | +1 | ↑ | 2026-12-12 | Personal & assistant agents | https://github.com/lobehub/lobe-chat |
-| 22 | DeerFlow | 86,396 | +0 | → | 2026-12-12 | Agent frameworks | https://github.com/bytedance/deer-flow |
+| 20 | Crawl4AI | 88,920 | +3 | ↑ | 2026-12-12 | Memory & context | https://github.com/unclecode/crawl4ai |
+| 21 | LobeChat | 86,625 | +2 | ↑ | 2026-12-12 | Personal & assistant agents | https://github.com/lobehub/lobe-chat |
+| 22 | DeerFlow | 86,397 | +1 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/bytedance/deer-flow |
 | 23 | Cline | 72,209 | +0 | → | 2026-12-12 | Open-source coding agents | https://github.com/cline/cline |
-| 24 | MetaGPT | 71,632 | -1 | ↓ | 2026-12-12 | Open-source coding agents | https://github.com/geekan/MetaGPT |
+| 24 | MetaGPT | 71,633 | +0 | → | 2026-12-12 | Open-source coding agents | https://github.com/geekan/MetaGPT |
 | 25 | Daytona | 71,143 | +0 | → | 2026-12-12 | Self-host & coordination | https://github.com/daytonaio/daytona |
 | 26 | Mem0 | 70,411 | +3 | ↑ | 2026-12-12 | Memory & context | https://github.com/mem0ai/mem0 |
 | 27 | Open Interpreter | 69,065 | +0 | → | 2026-12-12 | Open-source coding agents | https://github.com/openinterpreter/openinterpreter |
-| 28 | Context7 | 66,311 | +4 | ↑ | 2026-12-12 | MCP servers | https://context7.com |
+| 28 | Context7 | 66,312 | +5 | ↑ | 2026-12-12 | MCP servers | https://context7.com |
 | 29 | LiteLLM | 65,007 | +3 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/BerriAI/litellm |
 | 30 | Chrome DevTools MCP | 63,497 | +2 | ↑ | 2026-12-12 | MCP servers | https://github.com/ChromeDevTools/chrome-devtools-mcp |
 | 31 | AutoGen | 61,991 | +0 | → | 2026-12-12 | Agent frameworks | https://github.com/microsoft/autogen |
 | 32 | CrewAI | 61,793 | +1 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/crewAIInc/crewAI |
-| 33 | Goose | 57,573 | -1 | ↓ | 2026-12-12 | Open-source coding agents | https://github.com/block/goose |
+| 33 | Goose | 57,574 | +0 | → | 2026-12-12 | Open-source coding agents | https://github.com/block/goose |
 | 34 | Flowise | 55,614 | +1 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/FlowiseAI/Flowise |
 | 35 | GPT Engineer | 54,919 | +0 | → | 2026-12-12 | Open-source coding agents | https://github.com/gpt-engineer-org/gpt-engineer |
 | 36 | LlamaIndex | 53,244 | +1 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/run-llama/llama_index |
@@ -55,13 +55,13 @@ Ranked by **GitHub stars** from the latest [`data/metrics.json`](data/metrics.js
 | 38 | LangGraph | 46,241 | +5 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/langchain-ai/langgraph |
 | 39 | Agno | 43,477 | +0 | → | 2026-12-12 | Agent frameworks | https://github.com/agno-agi/agno |
 | 40 | awesome-cursorrules | 41,235 | +0 | → | 2026-12-12 | Rules & prompts | https://github.com/PatrickJS/awesome-cursorrules |
-| 41 | Playwright MCP | 40,961 | +2 | ↑ | 2026-12-12 | MCP servers | https://github.com/microsoft/playwright-mcp |
+| 41 | Playwright MCP | 40,962 | +3 | ↑ | 2026-12-12 | MCP servers | https://github.com/microsoft/playwright-mcp |
 | 42 | DSPy | 39,501 | +1 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/stanfordnlp/dspy |
 | 43 | Langfuse | 38,528 | +1 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/langfuse/langfuse |
-| 44 | AgentScope | 37,490 | +2 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/agentscope-ai/agentscope |
-| 45 | Continue (CLI agent) | 36,663 | +0 | → | 2026-12-12 | Open-source coding agents | https://github.com/continuedev/continue |
+| 44 | AgentScope | 37,491 | +3 | ↑ | 2026-12-12 | Agent frameworks | https://github.com/agentscope-ai/agentscope |
+| 45 | Continue (CLI agent) | 36,664 | +1 | ↑ | 2026-12-12 | Open-source coding agents | https://github.com/continuedev/continue |
 | 46 | Qdrant | 36,013 | +1 | ↑ | 2026-12-12 | Memory & context | https://github.com/qdrant/qdrant |
-| 47 | Cognee | 33,974 | +0 | → | 2026-12-12 | Memory & context | https://github.com/topoteretes/cognee |
+| 47 | Cognee | 33,975 | +1 | ↑ | 2026-12-12 | Memory & context | https://github.com/topoteretes/cognee |
 | 48 | Tabby (self-hosted copilot) | 33,939 | +0 | → | 2026-12-12 | Open-source coding agents | https://github.com/TabbyML/tabby |
 | 49 | Graphiti | 33,509 | +1 | ↑ | 2026-12-12 | Memory & context | https://github.com/getzep/graphiti |
 | 50 | Composio | 31,567 | +0 | → | 2026-12-12 | Agent frameworks | https://github.com/ComposioHQ/composio |
