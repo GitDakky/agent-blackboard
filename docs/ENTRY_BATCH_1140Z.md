@@ -1,8 +1,8 @@
 # Entry batch prep — land @ 2026-12-13T11:40Z
 
-**Prepared:** 2026-12-13T10:00Z (timer `github-1m-stars`) · **Do not merge** until **11:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — assumes [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) landed @ **10:40Z**: **240** tools, **200** tracked; post-land: **246** / **206**.
+**Prepared:** 2026-12-13T10:00Z · **finalized** 2026-12-13T10:30Z (timer `github-1m-stars`) · **Do not merge** until **11:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — assumes [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) landed @ **10:40Z**: **240** tools, **200** tracked; post-land: **246** / **206**.
 
-**Verified:** `github` slugs checked against `data/entries.yaml`, prior entry batch docs through [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) (land **10:40Z**) — **no duplicate** `id` or `github` values (prep **2026-12-13T10:00Z**: `zilliztech/mcp-server-milvus`, `weaviate/mcp-server-weaviate`, `posthog/mcp`, `deepgram/mcp`, `tinybirdco/mcp-tinybird`, `axiomhq/mcp-server-axiom` all **200**; batch **ready to land** @ **11:40Z** after [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) @ **10:40Z**)
+**Verified:** `github` slugs checked against `data/entries.yaml`, prior entry batch docs through [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) (land **10:40Z**) — **no duplicate** `id` or `github` values (finalized **2026-12-13T10:30Z** on `main` @ **`a536f03`**, metrics `2026-12-13T10:22:12Z`; prep **2026-12-13T10:00Z**: `zilliztech/mcp-server-milvus`, `weaviate/mcp-server-weaviate`, `posthog/mcp`, `deepgram/mcp`, `tinybirdco/mcp-tinybird`, `axiomhq/mcp-server-axiom` all **200**; batch **ready to land** @ **11:40Z** after [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) @ **10:40Z**)
 
 **On land:** append YAML below to end of `data/entries.yaml`, run `scripts/refresh-metrics.sh` && `scripts/generate-readme.py`, sync awesome PR counts → **246** tools (**206** tracked).
 
