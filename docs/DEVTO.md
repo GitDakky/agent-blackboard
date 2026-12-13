@@ -1,6 +1,6 @@
 # Dev.to — Awesome AI Coding (article draft)
 
-**Refreshed:** 2026-12-13T00:50Z (timer `github-1m-stars`) · **180** tools · **140** tracked repos · metrics `2026-12-13T00:41:55Z`. Polish with [`MEDIUM.md`](MEDIUM.md) + [`HASHNODE.md`](HASHNODE.md). Short social copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-13T02:00Z (timer `github-1m-stars`) · **186** tools · **146** tracked repos · metrics `2026-12-13T01:41:54Z`. Polish with [`MEDIUM.md`](MEDIUM.md) + [`HASHNODE.md`](HASHNODE.md). Short social copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 
@@ -32,7 +32,7 @@ I got tired of rebuilding the same AI dev stack on every machine — editors, MC
 
 The README is **generated**, not hand-edited. Star counts refresh daily; there's a [leaderboard](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) for movers.
 
-**What it is:** an install-order list for 2026 — **180** rows today — Cursor, Claude Code, Copilot, official MCPs (GitHub, Playwright, Context7, Figma, Neon, Sentry…), frameworks, and review bots. **140** tracked repos get daily star trends on [`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) (refresh `2026-12-13T00:41:55Z`).
+**What it is:** an install-order list for 2026 — **186** rows today — Cursor, Claude Code, Copilot, official MCPs (GitHub, Playwright, Context7, Figma, Neon, Sentry…), frameworks, and review bots. **146** tracked repos get daily star trends on [`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) (refresh `2026-12-13T01:41:54Z`).
 
 **What it isn't:** a duplicate of [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers). That list is comprehensive MCP inventory; this one is "what do I actually wire up on day one."
 
