@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T05:42:32Z` (timer @ **05:40Z**) · **210** entries · **170** tracked repos · **38↑** / **3↓** / **123→** / **6 new** vs `2026-12-13T05:12:00Z` refresh.
+**Last metrics refresh:** `2026-12-13T06:22:24Z` (timer @ **06:20Z** manual fallback) · **210** entries · **170** tracked repos · **31↑** / **3↓** / **136→** vs `2026-12-13T05:42:32Z` refresh.
 
-**Last lever (@ 06:20Z):** **06:15 UTC** cron **missing** → manual `refresh-metrics.sh` @ **`2026-12-13T06:22:24Z`** + README/`LEADERBOARD` + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **06:40Z**) · **trends:** **31↑** / **3↓** / **136→** vs `2026-12-13T05:42:32Z` · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 06:30Z):** all four `AWESOME_*_PR.md` @ **210** / **170** + re-finalize [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) (land **06:40Z**) + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **daily-metrics** fix **`51f9290`** · **no** metrics refresh (**06:20Z** dup) · **no** `entries.yaml` land (< **06:40Z**) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 06:20Z):** **06:15 UTC** cron **missing** → manual `refresh-metrics.sh` @ **`2026-12-13T06:22:24Z`** + README/`LEADERBOARD` + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **06:40Z**) · **trends:** **31↑** / **3↓** / **136→** vs `2026-12-13T05:42:32Z` · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 06:10Z):** re-check [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) slugs + [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md) / [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) (**06:15 UTC** cron **pending**) + `LAUNCH_CHECKLIST` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (05:50Z · metrics `2026-12-13T05:42:32Z`) · **no** `entries.yaml` land (< **06:40Z**) · **no** metrics refresh (~28m) · **no** STARS_HISTORY row (stars unchanged).
 
