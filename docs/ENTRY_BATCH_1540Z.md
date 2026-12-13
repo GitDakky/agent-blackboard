@@ -4,7 +4,7 @@
 
 **Prepared:** 2026-12-13T13:50Z (timer `github-1m-stars`) · assumes [`ENTRY_BATCH_1440Z.md`](ENTRY_BATCH_1440Z.md) **landed** @ **14:40Z** (land **≥14:38Z**): **264** tools, **226** tracked; post-land: **270** / **232**.
 
-**Verified:** `github` slugs checked against `data/entries.yaml`, [`ENTRY_BATCH_1440Z.md`](ENTRY_BATCH_1440Z.md), and this file — **no duplicate** `id` or `github` values (prepped **2026-12-13T13:50Z** on `main` @ **`e9cc043`**, metrics `2026-12-13T13:42:42Z`; re-verified **2026-12-13T14:50Z** @ **`2e1ab87`**, slugs **6/6** **200** — land **≥15:38Z** only)
+**Verified:** `github` slugs checked against `data/entries.yaml`, [`ENTRY_BATCH_1440Z.md`](ENTRY_BATCH_1440Z.md), and this file — **no duplicate** `id` or `github` values (prepped **2026-12-13T13:50Z** on `main` @ **`e9cc043`**, metrics `2026-12-13T13:42:42Z`; re-verified **2026-12-13T15:00Z** @ **`bab67d5`**, slugs **6/6** **200** — land **≥15:38Z** only)
 
 **On land:** append YAML below to end of `data/entries.yaml`, run `scripts/refresh-metrics.sh` && `scripts/generate-readme.py`, sync awesome PR counts → **270** tools (**232** tracked).
 
