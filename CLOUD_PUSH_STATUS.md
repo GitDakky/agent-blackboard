@@ -2,7 +2,7 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`7e9f05d`** — **216** tools, **176** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`87a0a60`** — **216** tools, **176** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T06:42:19Z` |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
@@ -13,7 +13,7 @@
 ## Timer `github-1m-stars` @ 2026-12-13T07:00Z
 
 - **Verified:** `main` @ **`7e9f05d`** — **216** tools, **176** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); [`ENTRY_BATCH_0640Z.md`](docs/ENTRY_BATCH_0640Z.md) **landed** **06:40Z**; [`ENTRY_BATCH_0740Z.md`](docs/ENTRY_BATCH_0740Z.md) land **07:40Z**; metrics `2026-12-13T06:42:19Z` (~18m → skip refresh); **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`).
-- **Action:** re-finalize `ENTRY_BATCH_0740Z` + prep `ENTRY_BATCH_0840Z` + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (06:50Z) · **no** `entries.yaml` land (< **07:40Z**) · **no** metrics refresh · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky *(this push)* · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`**.
+- **Action:** re-finalize `ENTRY_BATCH_0740Z` + prep `ENTRY_BATCH_0840Z` + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (06:50Z) · **no** `entries.yaml` land (< **07:40Z**) · **no** metrics refresh · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`242ba2f`** · **`953850f`** · **`b2e7dec`** · **`a8f7be1`** · **`87a0a60`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** *(pending)*.
 
 ## Timer `github-1m-stars` @ 2026-12-13T06:50Z
 
