@@ -1,6 +1,6 @@
 # PR draft — punkpeye/awesome-mcp-servers
 
-**Refreshed:** 2026-12-12T23:40Z (timer `github-1m-stars` — **awesome PR count sync @ 174** after +6 batch @ 23:40Z). List now **174** tools on `main`; submit after **About** matches README. Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before opening the PR so reviewers do not see a Postgres-only description.
+**Refreshed:** 2026-12-13T00:30Z (timer `github-1m-stars` — pre-flight only; counts unchanged since 23:40Z sync). List **174** tools (**134** tracked) on `main`; metrics `2026-12-13T00:11:37Z`. Submit after **About** matches README. Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before opening the PR so reviewers do not see a Postgres-only description. Registry companion drafts: [`GLAMA.md`](GLAMA.md) · [`SMITHERY.md`](SMITHERY.md).
 
 ## Where to add
 
