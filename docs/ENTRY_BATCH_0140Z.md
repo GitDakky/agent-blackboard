@@ -1,12 +1,12 @@
-# Entry batch prep — land @ 2026-12-13T01:40Z
+# Entry batch — landed @ 2026-12-13T01:40Z
 
-**Prepared:** 2026-12-13T00:30Z (timer `github-1m-stars`) · **Do not merge** until **01:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — `main` today: **180** tools, **140** tracked; post-land: **186** / **146**.
+**Landed:** 2026-12-13T01:40Z (timer `github-1m-stars`) · **`main`** post-land **186** tools (**146** tracked) · metrics **`2026-12-13T01:41:54Z`**.
 
-**Verified:** `github` slugs checked against `data/entries.yaml` and [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) — **no duplicate** `id` or `github` values (re-checked **2026-12-13T01:20Z**: `awslabs/mcp`, `Azure/azure-mcp`, `Snowflake-Labs/mcp`, `elastic/mcp-server-elasticsearch`, `googleapis/mcp-toolbox`, `microsoft/mcp` all **200**). All six repos are vendor-maintained MCP servers or official catalogs.
+**Prepared:** 2026-12-13T00:30Z · **Verified** slugs deduped against `data/entries.yaml` and [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md).
 
 **On land:** append YAML below to end of `data/entries.yaml`, run `scripts/refresh-metrics.sh` && `scripts/generate-readme.py`, sync awesome PR counts → **186** tools (**146** tracked).
 
-## Append to `data/entries.yaml`
+## Appended to `data/entries.yaml`
 
 ```yaml
   # --- Batch @ 2026-12-13T01:40Z (timer github-1m-stars) ---
