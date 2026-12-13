@@ -32,6 +32,8 @@ python3 scripts/generate-readme.py
 The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-metrics.yml) runs on a **cron** schedule (**06:15 UTC** daily), executes the scripts above, and opens a commit on `main` when metrics change.
 
 ### UTC day verification (timer `github-1m-stars`)
+**11:40Z verification:** land [`ENTRY_BATCH_1140Z.md`](docs/ENTRY_BATCH_1140Z.md) + `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T11:49:02Z`** (>30m since `2026-12-13T11:12:13Z`) · **246** / **208** · **trends:** **37↑** / **4↓** / **159→** / **8 new** vs `2026-12-13T11:12:13Z`.
+
 **11:10Z verification:** `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T11:12:13Z`** (>28m since `2026-12-13T10:42:22Z`) · **240** / **200** · **trends:** **33↑** / **5↓** / **162→** / **0 new** vs `2026-12-13T10:42:22Z` · **no** `entries.yaml` land (< **11:40Z**).
 
 **10:40Z verification:** land [`ENTRY_BATCH_1040Z.md`](docs/ENTRY_BATCH_1040Z.md) + `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T10:42:22Z`** (>18m since `2026-12-13T10:22:12Z`) · **240** / **200** · **trends:** **27↑** / **3↓** / **164→** / **6 new** vs `2026-12-13T10:22:12Z`.
@@ -55,7 +57,7 @@ The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-met
 |-------|--------|
 | **2026-12-13** cron | **06:15 UTC** — **missed** (0 runs; workflow broken — see fix above) |
 | **Next cron** | **2026-12-14 06:15 UTC** after workflow fix on `main` |
-| Latest `data/metrics.json` stamp | `2026-12-13T10:42:22Z` (timer **10:40Z**) |
+| Latest `data/metrics.json` stamp | `2026-12-13T11:49:02Z` (timer **11:40Z**) |
 | Latest snapshot file | `data/metrics/snapshots/2026-12-13.json` |
 | `2026-12-12.json` snapshot | Retained for day-over-day trends |
 | Manual refresh spacing | Refreshed `2026-12-13T10:42:22Z` @ timer **10:40Z** · skip dup until ~**11:12Z** (**<30m**) |
