@@ -2,7 +2,7 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`e642d5c`** — **210** tools, **170** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`ecc5d4e`** — **210** tools, **170** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T05:42:32Z` |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
@@ -13,7 +13,7 @@
 ## Timer `github-1m-stars` @ 2026-12-13T05:40Z
 
 - **Verified:** `main` @ **`e642d5c`** — **204** tools, **164** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); [`ENTRY_BATCH_0540Z.md`](docs/ENTRY_BATCH_0540Z.md) **landed** (+6 Okta/HuggingFace/CrowdStrike/JetBrains/PlanetScale/Upstash MCP); metrics `2026-12-13T05:42:32Z`; **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`).
-- **Action:** land batch + `refresh-metrics.sh` + README/`LEADERBOARD` + awesome PR sync @ **210**/**170** + `ENTRY_BATCH_0540Z` landed doc + `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** awesome dup (05:30Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **38↑** / **3↓** / **123→** / **6 new** vs `2026-12-13T05:12:00Z` → MCP GitDakky *(this push)* · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** *(pending)*.
+- **Action:** land batch + `refresh-metrics.sh` + README/`LEADERBOARD` + awesome PR sync @ **210**/**170** + `ENTRY_BATCH_0540Z` landed doc + `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** awesome dup (05:30Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **38↑** / **3↓** / **123→** / **6 new** vs `2026-12-13T05:12:00Z` → MCP GitDakky **`ff40ef0`** · **`5dc5834`** · **`4a980d3`** · **`fc3c7a8`** · **`ecc5d4e`** · **`3ccef24`** · **`ced070f`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** @ **`eb80138`**.
 
 ## Timer `github-1m-stars` @ 2026-12-13T05:30Z
 
