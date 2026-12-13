@@ -1,6 +1,6 @@
 # Medium — Awesome AI Coding (article draft)
 
-**Refreshed:** 2026-12-13T03:50Z (timer `github-1m-stars`) · **198** tools · **158** tracked repos · metrics `2026-12-13T03:42:13Z` (**25↑** / **2↓** / **119→**). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · short copy: [`SHARE.md`](SHARE.md) · **≥48h** vs [`DEVTO.md`](DEVTO.md) if different canonical.
+**Refreshed:** 2026-12-13T04:20Z (timer `github-1m-stars`) · **198** tools · **158** tracked repos · metrics `2026-12-13T04:11:42Z` (**28↑** / **3↓** / **127→**). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · short copy: [`SHARE.md`](SHARE.md) · **≥48h** vs [`DEVTO.md`](DEVTO.md) if different canonical.
 
 ## Pre-flight
 
