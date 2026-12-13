@@ -1,6 +1,6 @@
 # BetaList — Awesome AI Coding (submission draft)
 
-**Refreshed:** 2026-12-13T04:50Z (timer `github-1m-stars`) · **204** tools · **164** tracked repos · metrics `2026-12-13T04:42:05Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · blockers: [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md).
+**Refreshed:** 2026-12-13T05:20Z (timer `github-1m-stars`) · **204** tools · **164** tracked repos · metrics `2026-12-13T05:12:00Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · blockers: [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md).
 
 ## Pre-flight
 
@@ -18,7 +18,7 @@
 |--------|----------------|
 | **Startup / product name** | Awesome AI Coding |
 | **One-liner** | **204** curated MCP, Cursor, and agent installs — CC0 list with daily GitHub star trends |
-| **Description** | Open **CC0** bookmark for every new laptop: which AI editor, which official MCPs, which OSS agents, memory/RAG patterns, rules, and review bots — **204** rows today across **164** tracked GitHub repos. Source of truth is `data/entries.yaml`; README and [`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) regenerate from metrics (latest refresh `2026-12-13T04:42:05Z`). Complements [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) with an **install-order** list for builders, not another agent product. PRs welcome (one line + why it matters). |
+| **Description** | Open **CC0** bookmark for every new laptop: which AI editor, which official MCPs, which OSS agents, memory/RAG patterns, rules, and review bots — **204** rows today across **164** tracked GitHub repos. Source of truth is `data/entries.yaml`; README and [`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) regenerate from metrics (latest refresh `2026-12-13T05:12:00Z`). Complements [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) with an **install-order** list for builders, not another agent product. PRs welcome (one line + why it matters). |
 | **Website** | `https://github.com/GitDakky/agent-blackboard` (update to `…/awesome-ai-coding` after optional rename) |
 | **Category** | Developer Tools · Open Source |
 | **Stage** | Live / open source (not fundraising) |
