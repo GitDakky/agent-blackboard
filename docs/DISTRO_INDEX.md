@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T00:00Z · Timer `github-1m-stars` (X / LinkedIn / Bluesky + SO / YouTube / Medium polish @ **174** / **134** tracked; [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) UTC-day verify; metrics `2026-12-12T23:43:07Z`)
+**Updated:** 2026-12-13T00:10Z · Timer `github-1m-stars` (**2026-12-13** metrics refresh + README/`LEADERBOARD`; metrics `2026-12-13T00:11:37Z` · **27↑** / **3↓** / **104→**)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 

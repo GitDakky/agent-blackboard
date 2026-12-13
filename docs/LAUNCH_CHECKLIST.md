@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-12T23:43:07Z` (timer @ 23:40Z) · **174** entries · **134** tracked repos.
+**Last metrics refresh:** `2026-12-13T00:11:37Z` (timer @ **00:10Z**) · **174** entries · **134** tracked repos · **27↑** / **3↓** / **104→** vs `2026-12-12` snapshot.
 
-**Last lever (@ 00:00Z):** [`X_TWITTER.md`](X_TWITTER.md) + [`LINKEDIN.md`](LINKEDIN.md) + [`BSKY.md`](BSKY.md) social trilogy @ **174** (**134** tracked, metrics `2026-12-12T23:43:07Z`) + [`STACKOVERFLOW.md`](STACKOVERFLOW.md) / [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) / [`MEDIUM.md`](MEDIUM.md) count polish + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) **2026-12-13** UTC-day workflow verify + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (23:40Z, <1h; ship **00:40Z**) · **no** metrics refresh (<28m; eligible ~**00:11Z**) · **no** Telegram/Quora/Discussions dup (23:50Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 00:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) (`2026-12-13` snapshot `2026-12-13.json`) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) UTC-day table + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (23:40Z; queue **00:40Z**) · **no** social dup (00:00Z X/LI/BSKY) · **no** STARS_HISTORY row (repo stars unchanged).
+
+**Prior (@ 00:00Z):** [`X_TWITTER.md`](X_TWITTER.md) + [`LINKEDIN.md`](LINKEDIN.md) + [`BSKY.md`](BSKY.md) social trilogy @ **174** + [`STACKOVERFLOW.md`](STACKOVERFLOW.md) / [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) / [`MEDIUM.md`](MEDIUM.md) count polish + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) **2026-12-13** UTC-day workflow verify — **no** entry batch · **no** metrics refresh (<28m) · **no** Telegram/Quora/Discussions dup (23:50Z, <1h) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 23:50Z):** [`TELEGRAM.md`](TELEGRAM.md) + [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) + [`QUORA.md`](QUORA.md) @ **174** + [`HASHNODE.md`](HASHNODE.md) / [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) + `SHARE` HN comment sync — **no** entry batch · **no** metrics refresh · **no** STARS_HISTORY row (stars unchanged).
 
