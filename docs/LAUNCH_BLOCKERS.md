@@ -1,6 +1,6 @@
 # Launch blockers — owner UI + first PRs (unblock distribution)
 
-**Updated:** 2026-12-13T12:45Z · Timer `github-1m-stars` · **252** / **214** on `main` @ **`1746f0e`** (1240Z landed) · stars **1** · gap **999,999** · About/topics still owner-blocked (`topics: []`) · next [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) **13:40Z**
+**Updated:** 2026-12-13T14:20Z · Timer `github-1m-stars` · **258** / **220** on `main` @ **`478c1ef`** · stars **1** · gap **999,999** · About/topics still owner-blocked (`topics: []`) · next land [`ENTRY_BATCH_1440Z.md`](ENTRY_BATCH_1440Z.md) **14:40Z** (**≥14:38Z**)
 
 Everything below is **human UI** or **paste-ready PRs**. The cloud agent cannot `PATCH` repo metadata (integration token → **403**). Distribution (HN, awesome lists, social) should wait until Phase 0 is green.
 
