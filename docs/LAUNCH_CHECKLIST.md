@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T01:11:55Z` (timer @ **01:10Z**) · **180** entries · **140** tracked repos · **23↑** / **5↓** / **112→** vs `2026-12-13T00:41:55Z` snapshot.
 
-**Last lever (@ 01:20Z):** [`REDDIT.md`](REDDIT.md) / [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) / [`X_TWITTER.md`](X_TWITTER.md) / [`LINKEDIN.md`](LINKEDIN.md) @ **180** / **140** + [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) slug re-verify + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **01:40Z**) · **no** metrics refresh (<30m since **01:11:55Z**) · **no** Telegram/Discord/Slack dup (01:00Z) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 01:30Z):** [`HASHNODE.md`](HASHNODE.md) / [`MEDIUM.md`](MEDIUM.md) / [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) / [`QUORA.md`](QUORA.md) / [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) @ **180** / **140** + [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue prep + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **01:40Z** [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md)) · **no** metrics refresh (<30m since **01:11:55Z**) · **no** Reddit/X dup (01:20Z) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 01:20Z):** [`REDDIT.md`](REDDIT.md) / [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) / [`X_TWITTER.md`](X_TWITTER.md) / [`LINKEDIN.md`](LINKEDIN.md) @ **180** / **140** + [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) slug re-verify + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **01:40Z**) · **no** metrics refresh (<30m since **01:11:55Z**) · **no** Telegram/Discord/Slack dup (01:00Z) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 01:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) — **no** entry batch (queue **01:40Z**) · **no** Telegram/Discord/Slack dup (01:00Z) · **no** HN/PH dup (00:50Z) · **no** STARS_HISTORY row (stars unchanged).
 
@@ -17,6 +19,8 @@
 **Prior (@ 00:40Z):** **+6 entry batch** (K8s, MongoDB, Grafana, Terraform, Datadog, Atlassian MCP) from [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR count sync @ **180** / **140** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** PH/HN/Dev.to/BetaList dup (00:20Z) · **no** Glama/Smithery/Reddit dup (00:30Z) · **no** STARS_HISTORY row (stars unchanged).
 
 **Queued (@ 01:40Z):** [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) → **186** tools (**146** tracked).
+
+**Queued (@ 02:40Z):** [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) → **192** tools (**152** tracked).
 
 **Prior (@ 00:30Z):** awesome PR pre-flight @ **174** / **134** + [`GLAMA.md`](GLAMA.md) / [`SMITHERY.md`](SMITHERY.md) / [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md) + [`REDDIT.md`](REDDIT.md) / [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) + [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) queue — **no** `entries.yaml` land (< **00:40Z**) · **no** metrics dup (00:10Z) · **no** STARS_HISTORY row (stars unchanged).
 
