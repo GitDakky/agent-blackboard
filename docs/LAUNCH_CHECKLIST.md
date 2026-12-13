@@ -4,13 +4,15 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T09:42:35Z` (timer @ **09:40Z**) · **234** entries · **194** tracked repos · **32↑** / **8↓** / **148→** / **6 new** vs `2026-12-13T09:12:02Z` refresh.
+**Last metrics refresh:** `2026-12-13T10:22:12Z` (timer @ **10:20Z**) · **234** entries · **194** tracked repos · **33↑** / **3↓** / **158→** / **0 new** vs `2026-12-13T09:42:35Z` refresh.
 
-**Last lever (@ 10:10Z):** status verify + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (09:50Z · 10:00Z skip) · **no** `entries.yaml` land (< **10:40Z**) · **no** metrics refresh (~28m · `2026-12-13T09:42:35Z`) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 10:20Z):** `refresh-metrics.sh` + `generate-readme.py` + sync all distro paste @ **234** / **194** + re-finalize [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) + status chain — **no** distro dup (10:10Z skip) · **no** `entries.yaml` land (< **10:40Z**) · **no** STARS_HISTORY row (stars unchanged).
 
-**Prior (@ 10:00Z):** re-finalize [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) + prep [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (09:50Z skip) · **no** `entries.yaml` land (< **10:40Z**) · **no** metrics refresh (~18m · `2026-12-13T09:42:35Z`) · **no** STARS_HISTORY row (stars unchanged).
+**Prior (@ 10:10Z):** status verify + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (09:50Z · 10:00Z skip) · **no** `entries.yaml` land (< **10:40Z**) · **no** metrics refresh (~28m · `2026-12-13T09:42:35Z`) · **no** STARS_HISTORY row (stars unchanged).
 
-**Prior (@ 09:50Z):** sync all distro paste docs → **234** / **194** @ `2026-12-13T09:42:35Z` + API verify [`HACKER_NEWS.md`](HACKER_NEWS.md) + status chain — **no** 09:40 dup (skip land batch · metrics refresh · awesome PR) · **no** metrics refresh (**<30m**) · **no** STARS_HISTORY row (stars unchanged).
+**Prior (@ 10:00Z):** re-finalize [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) + prep [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (09:50Z skip) · **no** `entries.yaml` land (< **10:40Z**) · **no** metrics refresh (~18m · `2026-12-13T10:22:12Z`) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 09:50Z):** sync all distro paste docs → **234** / **194** @ `2026-12-13T10:22:12Z` + API verify [`HACKER_NEWS.md`](HACKER_NEWS.md) + status chain — **no** 09:40 dup (skip land batch · metrics refresh · awesome PR) · **no** metrics refresh (**<30m**) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 09:40Z):** land [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) (+6 Pinecone/Langfuse/Square/Confluent/Brave/LlamaCloud MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync + `SHARE` @ **234** / **194** + status chain — **no** distro dup (08:50Z) · **no** awesome dup (09:30Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **32↑** / **8↓** / **148→** / **6 new** vs `2026-12-13T09:12:02Z`.
 
