@@ -1819,3 +1819,46 @@ entries:
     github: chroma-core/chroma-mcp
     description: Official Chroma MCP — embed, index, and query local or hosted vector stores from IDE agents.
     added: 2026-12-13
+  # --- Batch @ 2026-12-13T11:40Z (timer github-1m-stars) ---
+  - id: milvus-mcp-server
+    name: Milvus MCP Server
+    category: mcp_servers
+    link: https://github.com/zilliztech/mcp-server-milvus
+    github: zilliztech/mcp-server-milvus
+    description: Official Milvus MCP — collections, insert, and vector search for large-scale RAG agent backends.
+    added: 2026-12-13
+  - id: weaviate-mcp-server
+    name: Weaviate MCP Server
+    category: mcp_servers
+    link: https://github.com/weaviate/mcp-server-weaviate
+    github: weaviate/mcp-server-weaviate
+    description: Weaviate MCP — schema, hybrid search, and generative RAG queries from IDE coding agents.
+    added: 2026-12-13
+  - id: posthog-mcp
+    name: PostHog MCP
+    category: mcp_servers
+    link: https://github.com/posthog/mcp
+    github: posthog/mcp
+    description: PostHog MCP — product analytics, feature flags, and session replay context for agent-driven shipping loops.
+    added: 2026-12-13
+  - id: deepgram-mcp
+    name: Deepgram MCP
+    category: mcp_servers
+    link: https://github.com/deepgram/mcp
+    github: deepgram/mcp
+    description: Deepgram MCP — speech-to-text, text-to-speech, and audio intelligence tools for multimodal coding agents.
+    added: 2026-12-13
+  - id: tinybird-mcp
+    name: Tinybird MCP
+    category: mcp_servers
+    link: https://github.com/tinybirdco/mcp-tinybird
+    github: tinybirdco/mcp-tinybird
+    description: Tinybird MCP — real-time analytics pipes and SQL endpoints for data-heavy agent workflows.
+    added: 2026-12-13
+  - id: axiom-mcp
+    name: Axiom MCP
+    category: mcp_servers
+    link: https://github.com/axiomhq/mcp-server-axiom
+    github: axiomhq/mcp-server-axiom
+    description: Axiom MCP — log search, datasets, and observability queries for debugging agent runs from the IDE.
+    added: 2026-12-13
