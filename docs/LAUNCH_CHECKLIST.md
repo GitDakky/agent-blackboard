@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T06:42:19Z` (timer @ **06:40Z**) · **216** entries · **176** tracked repos · **21↑** / **8↓** / **141→** / **6 new** vs `2026-12-13T06:22:24Z` refresh.
+**Last metrics refresh:** `2026-12-13T07:12:01Z` (timer @ **07:10Z**) · **216** entries · **176** tracked repos · **28↑** / **8↓** / **140→** / **0 new** vs `2026-12-13T06:42:19Z` refresh.
 
-**Last lever (@ 07:00Z):** re-finalize [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) + prep [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (06:50Z) · **no** `entries.yaml` land (< **07:40Z**) · **no** metrics refresh (~18m · `2026-12-13T06:42:19Z`) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 07:10Z):** `refresh-metrics.sh` + README/`LEADERBOARD` + `DAILY_REFRESH` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** distro dup (06:50Z) · **no** `entries.yaml` land (< **07:40Z**) · **trends:** **28↑** / **8↓** / **140→** vs `2026-12-13T06:42:19Z` · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 07:00Z):** re-finalize [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) + prep [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (06:50Z) · **no** `entries.yaml` land (< **07:40Z**) · **no** metrics refresh (~18m · `2026-12-13T06:42:19Z`) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 06:50Z):** sync all distro paste docs → **216** / **176** (metrics `2026-12-13T06:42:19Z`) + API verify [`HACKER_NEWS.md`](HACKER_NEWS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** entry/metrics dup (06:40Z land) · **no** `entries.yaml` land (**[`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md)** **07:40Z**) · **no** metrics refresh (**<30m** · 06:42Z) · **no** STARS_HISTORY row (stars unchanged).
 
