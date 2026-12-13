@@ -36,7 +36,7 @@ The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-met
 | Check | State |
 |-------|--------|
 | **2026-12-13** cron | Not fired yet at **01:40Z** — next scheduled **06:15 UTC** |
-| Latest `data/metrics.json` stamp | `2026-12-13T01:41:54Z` |
+| Latest `data/metrics.json` stamp | `2026-12-13T02:11:53Z` |
 | Latest snapshot file | `data/metrics/snapshots/2026-12-13.json` |
 | `2026-12-12.json` snapshot | Retained for day-over-day trends |
 | Manual refresh spacing | Next eligible ~**02:11Z** (**<30m** since `01:41:54Z`) |
