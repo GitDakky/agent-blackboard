@@ -2,13 +2,18 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`ecc5d4e`** — **210** tools, **170** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`c5f2945`** — **210** tools, **170** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T05:42:32Z` |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
 | **Rename** | User: **Settings → General → `awesome-ai-coding`** + description/topics (`RENAME_AND_SHIP.md`; API PATCH **403** on integration) |
+
+## Timer `github-1m-stars` @ 2026-12-13T05:50Z
+
+- **Verified:** `main` @ **`c5f2945`** — **210** tools, **170** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); [`ENTRY_BATCH_0540Z.md`](docs/ENTRY_BATCH_0540Z.md) **landed** **05:40Z**; metrics `2026-12-13T05:42:32Z` (~8m → skip refresh); **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`); API verify [`HACKER_NEWS.md`](docs/HACKER_NEWS.md) **OK** (README **210** / About mismatch unchanged).
+- **Action:** sync all distro paste docs → **210**/**170** @ `2026-12-13T05:42:32Z` + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` + [`DAILY_REFRESH.md`](DAILY_REFRESH.md) (**06:15 UTC** cron upcoming) — **no** entry/metrics dup (05:40Z land) · **no** `entries.yaml` land (**06:40Z** [`ENTRY_BATCH_0640Z.md`](docs/ENTRY_BATCH_0640Z.md)) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky *(this push)* · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** *(pending)*.
 
 ## Timer `github-1m-stars` @ 2026-12-13T05:40Z
 
