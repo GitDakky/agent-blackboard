@@ -1,6 +1,6 @@
 # Hashnode — Awesome AI Coding (article draft)
 
-**Refreshed:** 2026-12-13T02:20Z (timer `github-1m-stars`) · **186** tools · **146** tracked repos · metrics `2026-12-13T02:11:53Z` (**27↑** / **6↓** / **113→** vs `01:41:54Z`). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · Dev.to sibling: [`DEVTO.md`](DEVTO.md) · entry land **01:40Z** [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) · next queue **02:40Z** [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md).
+**Refreshed:** 2026-12-13T02:50Z (timer `github-1m-stars`) · **192** tools · **152** tracked repos · metrics `2026-12-13T02:42:06Z` (**25↑** / **2↓** / **119→**). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · Dev.to sibling: [`DEVTO.md`](DEVTO.md) · [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) landed **02:40Z** · next queue **03:40Z** [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md).
 
 ## Pre-flight
 
@@ -24,7 +24,7 @@ coverImageURL: "" # optional: README header screenshot
 
 ## Body (markdown)
 
-I got tired of rebuilding the same AI dev stack on every machine — editors, MCP servers, OSS agents, memory/rules patterns — so I turned it into a **CC0** repo with one source of truth: `data/entries.yaml` (**186** curated entries on `main`; **146** repos in daily star tracking).
+I got tired of rebuilding the same AI dev stack on every machine — editors, MCP servers, OSS agents, memory/rules patterns — so I turned it into a **CC0** repo with one source of truth: `data/entries.yaml` (**192** curated entries on `main`; **152** repos in daily star tracking).
 
 The README is **generated**, not hand-edited. Star counts refresh daily; there's a [leaderboard](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) for movers.
 
