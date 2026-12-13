@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T01:41:54Z` (timer @ **01:40Z**) · **186** entries · **146** tracked repos · **24↑** / **3↓** / **113→** / **6 new** vs `2026-12-13T01:11:55Z` snapshot.
 
-**Last lever (@ 01:40Z):** land [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) (+6 AWS/Azure/Snowflake/Elastic/Google/Microsoft MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR count sync @ **186** / **146** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) — **no** blog trilogy dup (01:30Z) · **no** Reddit/X dup (01:20Z) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 01:50Z):** [`BSKY.md`](BSKY.md) / [`MASTODON.md`](MASTODON.md) / [`THREADS.md`](THREADS.md) / [`INSTAGRAM.md`](INSTAGRAM.md) / [`TIKTOK.md`](TIKTOK.md) / [`STACKOVERFLOW.md`](STACKOVERFLOW.md) / [`GITHUB_DISCUSSIONS.md`](GITHUB_DISCUSSIONS.md) @ **186** / **146** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** entry batch (land **02:40Z**) · **no** metrics refresh (<30m) · **no** 01:40 entry/metrics dup · **no** 01:30 hashnode dup · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 01:40Z):** land [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) (+6 AWS/Azure/Snowflake/Elastic/Google/Microsoft MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR count sync @ **186** / **146** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) — **no** blog trilogy dup (01:30Z) · **no** Reddit/X dup (01:20Z) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 01:30Z):** [`HASHNODE.md`](HASHNODE.md) / [`MEDIUM.md`](MEDIUM.md) / [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) / [`QUORA.md`](QUORA.md) / [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) @ **180** / **140** + [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue prep + status chain — **no** `entries.yaml` land (< **01:40Z**) · **no** metrics refresh (<30m) · **no** Reddit/X dup (01:20Z) · **no** STARS_HISTORY row (stars unchanged).
 
