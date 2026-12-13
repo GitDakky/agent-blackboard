@@ -1,6 +1,6 @@
 # PR draft — e2b-dev/awesome-ai-agents
 
-**Refreshed:** 2026-12-13T06:50Z (timer `github-1m-stars` — **`main`** @ **`a69e3f8`**, **216** / **176**; metrics `2026-12-13T06:42:19Z`)
+**Refreshed:** 2026-12-13T07:20Z (timer `github-1m-stars` — **`main`** @ **`be3db36`**, **216** / **176**; metrics `2026-12-13T07:12:01Z`)
 
 **Why:** ~31k★ agent catalog audience — complements this repo’s autonomous-agent index with **installable coding stack** (IDEs, MCP, rules, review tools). Sibling drafts: [`AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md) · [`AWESOME_CURSORRULES_PR.md`](AWESOME_CURSORRULES_PR.md).
 
