@@ -1948,3 +1948,46 @@ entries:
     github: SocketDev/socket-mcp
     description: Socket MCP — dependency supply-chain risk, alerts, and SBOM context for agent security reviews.
     added: 2026-12-13
+  # --- Batch @ 2026-12-13T14:40Z (timer github-1m-stars) ---
+  - id: honeycomb-mcp
+    name: Honeycomb MCP
+    category: mcp_servers
+    link: https://github.com/honeycombio/honeycomb-mcp
+    github: honeycombio/honeycomb-mcp
+    description: Honeycomb MCP — query traces, datasets, and SLO burn from IDE agents debugging production agent runs.
+    added: 2026-12-13
+  - id: vercel-mcp-handler
+    name: Vercel MCP Handler
+    category: mcp_servers
+    link: https://github.com/vercel-labs/mcp-handler
+    github: vercel-labs/mcp-handler
+    description: Vercel MCP Handler — helpers and patterns for building and hosting MCP servers on Vercel edge and Node.
+    added: 2026-12-13
+  - id: mapbox-mcp-server
+    name: Mapbox MCP Server
+    category: mcp_servers
+    link: https://github.com/mapbox/mcp-server
+    github: mapbox/mcp-server
+    description: Mapbox MCP — geocoding, directions, and map tiles for location-aware coding agents.
+    added: 2026-12-13
+  - id: harness-mcp-server
+    name: Harness MCP Server
+    category: mcp_servers
+    link: https://github.com/harness/mcp-server
+    github: harness/mcp-server
+    description: Official Harness MCP — pipelines, deployments, and feature flags for CI/CD-aware agent workflows.
+    added: 2026-12-13
+  - id: microsoft-clarity-mcp
+    name: Microsoft Clarity MCP
+    category: mcp_servers
+    link: https://github.com/microsoft/clarity-mcp-server
+    github: microsoft/clarity-mcp-server
+    description: Microsoft Clarity MCP — session replays and heatmaps context for frontend-focused coding agents.
+    added: 2026-12-13
+  - id: strands-agents-mcp
+    name: Strands Agents MCP
+    category: mcp_servers
+    link: https://github.com/strands-agents/mcp-server
+    github: strands-agents/mcp-server
+    description: Strands Agents MCP — AWS Strands Agents docs and APIs for vibe-coding multi-step agents from the IDE.
+    added: 2026-12-13
