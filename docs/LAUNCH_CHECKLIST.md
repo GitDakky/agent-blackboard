@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T03:12:00Z` (timer @ **03:10Z**) · **192** entries · **152** tracked repos · **27↑** / **2↓** / **123→** vs `2026-12-13T02:42:06Z` refresh.
+**Last metrics refresh:** `2026-12-13T03:42:13Z` (timer @ **03:40Z**) · **198** entries · **158** tracked repos · **30↑** / **0↓** / **122→** / **6 new** vs `2026-12-13T03:12:00Z` refresh.
 
-**Last lever (@ 03:30Z):** all four `AWESOME_*_PR.md` polish @ **192** / **152** + prep [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md) queue + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **03:40Z** [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md)) · **no** ENTRY_BATCH_0340Z dup (03:20Z) · **no** metrics refresh (03:10Z dup · ~18m since `03:12:00Z`) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 03:40Z):** land [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) (+6 Netlify/Auth0/dbt/LaunchDarkly/New Relic/Twilio MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR count sync @ **198** / **158** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) — **no** awesome dup (03:30Z) · **no** metrics-only dup (03:10Z) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 03:30Z):** all four `AWESOME_*_PR.md` polish @ **192** / **152** + prep [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md) queue + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **03:40Z** [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md)) · **no** ENTRY_BATCH_0340Z dup (03:20Z) · **no** metrics refresh (03:10Z dup · ~18m since `03:12:00Z`) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 03:20Z):** re-finalize [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) (slug dedup · repos **200**) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **03:40Z**) · **no** metrics refresh (03:10Z dup) · **no** distro sync (paste docs already **192** / **152**) · **no** STARS_HISTORY row (stars unchanged).
 
