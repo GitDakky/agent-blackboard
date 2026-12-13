@@ -1,6 +1,6 @@
 # Medium — Awesome AI Coding (article draft)
 
-**Refreshed:** 2026-12-13T07:20Z (timer `github-1m-stars`) · **216** tools · **176** tracked repos · metrics `2026-12-13T07:12:01Z` (**28↑** / **3↓** / **127→**). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · short copy: [`SHARE.md`](SHARE.md) · **≥48h** vs [`DEVTO.md`](DEVTO.md) if different canonical.
+**Refreshed:** 2026-12-13T07:50Z (timer `github-1m-stars`) · **222** tools · **182** tracked repos · metrics `2026-12-13T07:42:15Z` (**28↑** / **3↓** / **127→**). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · short copy: [`SHARE.md`](SHARE.md) · **≥48h** vs [`DEVTO.md`](DEVTO.md) if different canonical.
 
 ## Pre-flight
 
@@ -15,7 +15,7 @@
 
 ## Subtitle (optional)
 
-Daily-refreshed star trends · **216** tools (**176** tracked OSS repos) · open `entries.yaml` · not a clone of awesome-mcp-servers.
+Daily-refreshed star trends · **222** tools (**182** tracked OSS repos) · open `entries.yaml` · not a clone of awesome-mcp-servers.
 
 ## Body (paste into Medium editor)
 
