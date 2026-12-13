@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T09:42:35Z` (timer @ **09:40Z**) · **234** entries · **194** tracked repos · **32↑** / **8↓** / **148→** / **6 new** vs `2026-12-13T09:12:02Z` refresh.
 
-**Last lever (@ 09:40Z):** land [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) (+6 Pinecone/Langfuse/Square/Confluent/Brave/LlamaCloud MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync + `SHARE` @ **234** / **194** + status chain — **no** distro dup (08:50Z) · **no** awesome dup (09:30Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **32↑** / **8↓** / **148→** / **6 new** vs `2026-12-13T09:12:02Z`.
+**Last lever (@ 09:50Z):** sync all distro paste docs → **234** / **194** @ `2026-12-13T09:42:35Z` + API verify [`HACKER_NEWS.md`](HACKER_NEWS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** 09:40 dup (skip land batch · metrics refresh · awesome PR) · **no** metrics refresh (**<30m**) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 09:40Z):** land [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) (+6 Pinecone/Langfuse/Square/Confluent/Brave/LlamaCloud MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync + `SHARE` @ **234** / **194** + status chain — **no** distro dup (08:50Z) · **no** awesome dup (09:30Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **32↑** / **8↓** / **148→** / **6 new** vs `2026-12-13T09:12:02Z`.
 
 **Prior (@ 09:30Z):** all four `AWESOME_*_PR.md` @ **228** / **188** (metrics `2026-12-13T09:12:02Z`) + finalize [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (08:50Z) · **no** awesome dup (09:20Z) · **no** metrics refresh (~18m · `2026-12-13T09:12:02Z`) · **no** `entries.yaml` land (< **09:40Z**) · **no** STARS_HISTORY row (stars unchanged).
 
