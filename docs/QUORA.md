@@ -1,6 +1,6 @@
 # Quora — Awesome AI Coding (paste-ready)
 
-**Refreshed:** 2026-12-13T03:50Z (timer `github-1m-stars`) · **198** tools · **158** tracked repos · metrics `2026-12-13T03:42:13Z` (**25↑** / **2↓** / **119→**). Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **≥48h** vs blog trilogy if identical hook.
+**Refreshed:** 2026-12-13T04:20Z (timer `github-1m-stars`) · **198** tools · **158** tracked repos · metrics `2026-12-13T04:11:42Z` (**28↑** / **3↓** / **127→**). Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **≥48h** vs blog trilogy if identical hook.
 
 ## Pre-flight
 
