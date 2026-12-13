@@ -1,6 +1,6 @@
 # Glama MCP directory — Awesome AI Coding (listing draft)
 
-**Refreshed:** 2026-12-13T05:20Z (timer `github-1m-stars`) · **204** tools · **164** tracked repos · metrics `2026-12-13T05:12:00Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · MCP mega-list context in README.
+**Refreshed:** 2026-12-13T05:50Z (timer `github-1m-stars`) · **210** tools · **170** tracked repos · metrics `2026-12-13T05:42:32Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · MCP mega-list context in README.
 
 ## Pre-flight
 
@@ -18,7 +18,7 @@ Pick one high-traffic server from [`data/entries.yaml`](../data/entries.yaml) yo
 | **Server name** | (Official name from the upstream MCP repo) |
 | **Type** | MCP server (stdio / HTTP per upstream) |
 | **Category** | Developer tools · Coding agents · (upstream category) |
-| **One-liner** | Upstream one-liner + “Also indexed in **Awesome AI Coding** (`entries.yaml`, **204** tools).” |
+| **One-liner** | Upstream one-liner + “Also indexed in **Awesome AI Coding** (`entries.yaml`, **210** tools).” |
 | **Repository** | Upstream MCP repo URL (required) |
 | **Companion / docs** | `https://github.com/GitDakky/agent-blackboard` — *curated CC0 list + star leaderboard, not a replacement server* |
 | **Tags** | `mcp`, `cursor`, `coding-agent`, `awesome-list` |

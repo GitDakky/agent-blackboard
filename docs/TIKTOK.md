@@ -1,6 +1,6 @@
 # TikTok — Awesome AI Coding (short-video draft)
 
-**Refreshed:** 2026-12-13T05:20Z (timer `github-1m-stars`) · **204** tools (**164** tracked); metrics `2026-12-13T05:12:00Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-13T05:50Z (timer `github-1m-stars`) · **210** tools (**170** tracked); metrics `2026-12-13T05:42:32Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 
@@ -14,7 +14,7 @@
 |-------|----------------------------|
 | Fresh laptop | “Stop reinstalling MCPs from memory.” |
 | Curated vs mega-list | “Not every awesome list — just what I install for AI coding in 2026.” |
-| Open data | “204 tools, `entries.yaml` in git, README auto-generated.” |
+| Open data | “210 tools, `entries.yaml` in git, README auto-generated.” |
 
 ## Caption (paste under video)
 
@@ -29,7 +29,7 @@
 **With context (≤2200 chars):**
 
 > I kept rebuilding the same AI dev stack on every machine migrate, so the list lives in one repo:
-> editors, MCPs, agent frameworks, memory patterns — **204** rows (**164** tracked), metrics `2026-12-13T05:12:00Z`.
+> editors, MCPs, agent frameworks, memory patterns — **210** rows (**170** tracked), metrics `2026-12-13T05:42:32Z`.
 > Renaming to `awesome-ai-coding` soon (same stars).
 >
 > PRs welcome: one line + why it matters.
