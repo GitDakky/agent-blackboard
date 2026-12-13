@@ -2,7 +2,7 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`21ed287`** → land **11:40Z** in progress — **246** tools, **208** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`557b452`** (post **11:40Z** land) — **246** tools, **208** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T11:49:02Z` |
 | **Links CI** | Run **#726** @ **`21ed287`** → **success** (lint-links fix) |
@@ -14,7 +14,7 @@
 ## Timer `github-1m-stars` @ 2026-12-13T11:40Z
 
 - **Verified:** `main` @ **`21ed287`** — Links **#726** **success**; **240**/**202** tracked pre-land; stars **1**, forks **0**, gap **999,999**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); metrics `2026-12-13T11:12:13Z` (>30m → refresh on land); [`ENTRY_BATCH_1140Z.md`](docs/ENTRY_BATCH_1140Z.md) **land** **11:40Z**; [`ENTRY_BATCH_1240Z.md`](docs/ENTRY_BATCH_1240Z.md) **ready** (land **12:40Z**); **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`).
-- **Action:** land [`ENTRY_BATCH_1140Z.md`](docs/ENTRY_BATCH_1140Z.md) + `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T11:49:02Z`** + all four `AWESOME_*_PR.md` + `SHARE` @ **246**/**208** + status chain — **no** STARS_HISTORY row (stars unchanged) · **trends:** **37↑ / 4↓ / 159→ / 8 new** vs `2026-12-13T11:12:13Z` → MCP GitDakky **`PLACEHOLDER1`** · **`PLACEHOLDER2`** · CG-Labs **`cursor/agent-blackboard-temporal-5f07`** @ **`PLACEHOLDER_CG`**.
+- **Action:** land [`ENTRY_BATCH_1140Z.md`](docs/ENTRY_BATCH_1140Z.md) + `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T11:49:02Z`** + all four `AWESOME_*_PR.md` + `SHARE` @ **246**/**208** + status chain — **no** STARS_HISTORY row (stars unchanged) · **trends:** **37↑ / 4↓ / 159→ / 8 new** vs `2026-12-13T11:12:13Z` → MCP GitDakky **`9940951`** · **`0ce517f`** · **`f230211`** · **`dce8c32`** · **`557b452`** · CG-Labs **`cursor/agent-blackboard-temporal-5f07`** @ **`PLACEHOLDER_CG`**.
 
 ## Timer `github-1m-stars` @ 2026-12-13T11:30Z
 
