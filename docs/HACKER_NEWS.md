@@ -1,6 +1,6 @@
 # Show HN — Awesome AI Coding (paste-ready)
 
-**Refreshed:** 2026-12-13T04:50Z (timer `github-1m-stars`) · **204** tools · **164** tracked repos · metrics `2026-12-13T04:42:05Z`. Companion: [`SHARE.md`](SHARE.md) · blockers first [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · checklist [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
+**Refreshed:** 2026-12-13T05:20Z (timer `github-1m-stars`) · **204** tools · **164** tracked repos · metrics `2026-12-13T05:12:00Z`. Companion: [`SHARE.md`](SHARE.md) · blockers first [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · checklist [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
 
 ## Pre-flight (do not post until done)
 
@@ -36,7 +36,7 @@
 
 ## If HN asks about size or maintenance
 
-> **204** tools across assistants, commercial/OSS coding agents, frameworks, MCP, memory, rules, testing, and self-host coordination. New rows land in `data/entries.yaml` with an **Added** date; metrics job updates stars without hand-editing the README. Today’s refresh: `2026-12-13T04:42:05Z`.
+> **204** tools across assistants, commercial/OSS coding agents, frameworks, MCP, memory, rules, testing, and self-host coordination. New rows land in `data/entries.yaml` with an **Added** date; metrics job updates stars without hand-editing the README. Today’s refresh: `2026-12-13T05:12:00Z`.
 
 ## If HN asks about the repo name
 

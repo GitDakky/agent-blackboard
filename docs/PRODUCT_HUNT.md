@@ -1,6 +1,6 @@
 # Product Hunt — Awesome AI Coding (maker draft)
 
-**Refreshed:** 2026-12-13T04:50Z (timer `github-1m-stars`) · **204** tools · **164** tracked repos · metrics `2026-12-13T04:42:05Z`. Companion: [`SHARE.md`](SHARE.md) · blockers first [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · checklist [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
+**Refreshed:** 2026-12-13T05:20Z (timer `github-1m-stars`) · **204** tools · **164** tracked repos · metrics `2026-12-13T05:12:00Z`. Companion: [`SHARE.md`](SHARE.md) · blockers first [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · checklist [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
 
 ## Pre-flight (do not launch until done)
 
@@ -29,7 +29,7 @@
 
 > Built this because I kept rediscovering the same AI dev stack on every machine. **204** tools in one CC0 README — editors (Cursor, Claude Code…), official MCPs, OSS agents, frameworks, memory/RAG, rules, and bots — with daily star trends on **164** GitHub repos.
 >
-> Rows land in `data/entries.yaml`; metrics refresh without hand-editing the README (latest: `2026-12-13T04:42:05Z`). Renaming repo to `awesome-ai-coding` this week (stars stay on the same repo ID).
+> Rows land in `data/entries.yaml`; metrics refresh without hand-editing the README (latest: `2026-12-13T05:12:00Z`). Renaming repo to `awesome-ai-coding` this week (stars stay on the same repo ID).
 >
 > Happy to add tools you rely on via PR (one line + why it matters).
 
