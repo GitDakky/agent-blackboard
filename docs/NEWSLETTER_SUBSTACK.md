@@ -1,6 +1,6 @@
 # Newsletter / Substack — Awesome AI Coding (draft issue)
 
-**Refreshed:** 2026-12-13T06:50Z (timer `github-1m-stars`) · **216** tools · **176** tracked repos · metrics `2026-12-13T06:42:19Z` (**28↑** / **3↓** / **127→**). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · social short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-13T07:20Z (timer `github-1m-stars`) · **216** tools · **176** tracked repos · metrics `2026-12-13T07:12:01Z` (**28↑** / **3↓** / **127→**). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · social short copy: [`SHARE.md`](SHARE.md).
 
 ## When to send
 

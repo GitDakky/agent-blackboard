@@ -1,6 +1,6 @@
 # Bluesky — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-13T06:50Z (timer `github-1m-stars`) · **216** tools · **176** tracked repos · metrics `2026-12-13T06:42:19Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · HN: [`HACKER_NEWS.md`](HACKER_NEWS.md).
+**Refreshed:** 2026-12-13T07:20Z (timer `github-1m-stars`) · **216** tools · **176** tracked repos · metrics `2026-12-13T07:12:01Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · HN: [`HACKER_NEWS.md`](HACKER_NEWS.md).
 
 ## Pre-flight
 
