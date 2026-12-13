@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T02:20Z · Timer `github-1m-stars` (**186** / **146** on `main`; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) landed · [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue **02:40Z**; metrics `2026-12-13T02:11:53Z`)
+**Updated:** 2026-12-13T02:30Z · Timer `github-1m-stars` (**186** / **146** on `main`; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) landed · [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue **02:40Z** · [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) queue **03:40Z**; metrics `2026-12-13T02:11:53Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -21,7 +21,7 @@ Do **not** open awesome-list PRs or Show HN until About matches the README pitch
 
 ## Awesome-list PRs (Phase 1)
 
-Polished as a set @ **19:50Z**; count synced @ **01:40Z** — MCP/Cursorrules drafts cite **186** tools (**146** tracked) on `main`; open after About fix.
+Polished as a set @ **19:50Z**; count synced @ **02:30Z** — MCP/Cursorrules drafts cite **186** tools (**146** tracked) on `main`; open after About fix.
 
 | Audience | Target repo | Paste doc |
 |----------|-------------|-----------|
@@ -42,15 +42,16 @@ Polished as a set @ **19:50Z**; count synced @ **01:40Z** — MCP/Cursorrules dr
 | Entry batch (landed) | [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) | +6 MCP (K8s, MongoDB, Grafana, Terraform, Datadog, Atlassian) |
 | Entry batch (landed) | [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) | +6 cloud MCP (AWS, Azure, Snowflake, Elastic, Google, Microsoft) · **186** / **146** on `main` |
 | Entry batch queue (next) | [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) | +6 GitHub/Temporal/MCP SDKs/ClickHouse; **land @ 02:40Z** (not on `main` yet) |
+| Entry batch queue | [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) | +6 Netlify/Auth0/dbt/LaunchDarkly/New Relic/Twilio MCP; **land @ 03:40Z** |
 | Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | **186**-tool discussion draft (02:20Z sync); **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **186**-tool article draft (02:20Z sync); **≥48h** vs Dev.to if different canonical |
 | Hashnode | [`HASHNODE.md`](HASHNODE.md) | **186**-tool article draft (02:20Z sync); one canonical across trilogy |
 | LinkedIn | [`LINKEDIN.md`](LINKEDIN.md) | **186**-tool feed draft (02:20Z sync); pin if it hits; **after** About fix |
 | Bluesky | [`BSKY.md`](BSKY.md) | **186**-tool skeet (01:50Z); ≥24h after duplicate copy elsewhere |
 | X (Twitter) | [`X_TWITTER.md`](X_TWITTER.md) | **186**-tool single post/thread (02:20Z sync); **after** About fix |
-| Newsletter / Substack | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) | **180**-tool subject lines (01:30Z); not same hour as Show HN |
+| Newsletter / Substack | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) | **186**-tool subject lines (02:30Z sync); not same hour as Show HN |
 | Discord | [`DISCORD.md`](DISCORD.md) | **186**-tool copy (02:00Z sync); one channel per server; **≥24h** vs Dev.to community |
-| YouTube Community | [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) | **180**-tool caption (01:30Z); after About fix; image + caption |
+| YouTube Community | [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) | **186**-tool caption (02:30Z sync); after About fix; image + caption |
 | Telegram | [`TELEGRAM.md`](TELEGRAM.md) | **186**-tool copy (02:00Z sync); one group/channel; read self-promo rules |
 | Slack | [`SLACK.md`](SLACK.md) | **186**-tool copy (02:00Z sync); one channel per workspace; threads for Q&A |
 | Mastodon | [`MASTODON.md`](MASTODON.md) | **186**-tool toot (01:50Z); one instance; **≥24h** after Bluesky duplicate |
@@ -63,7 +64,7 @@ Polished as a set @ **19:50Z**; count synced @ **01:40Z** — MCP/Cursorrules dr
 | Stack Overflow | [`STACKOVERFLOW.md`](STACKOVERFLOW.md) | **186**-tool answer template (01:50Z); disclose maintainer; no link-only spam |
 | Lobsters | [`LOBSTERS.md`](LOBSTERS.md) | Technical community; **after** About fix; **≥24h** vs duplicate HN copy |
 | Indie Hackers | [`INDIEHACKERS.md`](INDIEHACKERS.md) | Builder story post; **≥24h** after Lobsters if same URL |
-| Quora | [`QUORA.md`](QUORA.md) | **180**-tool answer template (01:30Z); **≥48h** vs blog trilogy duplicate hook |
+| Quora | [`QUORA.md`](QUORA.md) | **186**-tool answer template (02:30Z sync); **≥48h** vs blog trilogy duplicate hook |
 | Podcast guest pitches | [`PODCAST_OUTREACH.md`](PODCAST_OUTREACH.md) | **After** About fix; **≥1 week** vs duplicate Show HN story |
 | Cursor Directory / showcase | [`CURSOR_DIRECTORY.md`](CURSOR_DIRECTORY.md) | **After** About fix; **≥24h** vs duplicate HN/X hook |
 | GitHub Sponsors + `FUNDING.yml` | [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md) | **186**-tool pitch (02:00Z sync); **after** About fix; funds ops, not paid list slots |
