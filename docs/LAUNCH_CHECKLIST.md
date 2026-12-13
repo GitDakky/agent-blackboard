@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T05:12:00Z` (timer @ **05:10Z**) · **204** entries · **164** tracked repos · **28↑** / **1↓** / **135→** / **0 new** vs `2026-12-13T04:42:05Z` refresh.
+**Last metrics refresh:** `2026-12-13T05:42:32Z` (timer @ **05:40Z**) · **210** entries · **170** tracked repos · **38↑** / **3↓** / **123→** / **6 new** vs `2026-12-13T05:12:00Z` refresh.
 
-**Last lever (@ 05:30Z):** all four `AWESOME_*_PR.md` @ **204** / **164** (metrics `2026-12-13T05:12:00Z`) + finalize [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) (**06:15 UTC** `daily-metrics.yml`) + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (05:20Z) · **no** `entries.yaml` land (< **05:40Z** [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md)) · **no** metrics refresh (~18m · 05:10Z dup) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 05:40Z):** land [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) (+6 Okta/HuggingFace/CrowdStrike/JetBrains/PlanetScale/Upstash MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync @ **210** / **170** + status chain — **no** awesome dup (05:30Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **38↑** / **3↓** / **123→** / **6 new** vs `2026-12-13T05:12:00Z`.
+
+**Prior (@ 05:30Z):** all four `AWESOME_*_PR.md` @ **204** / **164** (metrics `2026-12-13T05:12:00Z`) + finalize [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) (**06:15 UTC** `daily-metrics.yml`) + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (05:20Z) · **no** `entries.yaml` land (< **05:40Z** [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md)) · **no** metrics refresh (~18m · 05:10Z dup) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 05:20Z):** sync all distro paste docs → **204** / **164** (metrics `2026-12-13T05:12:00Z`) + re-finalize [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **05:40Z**) · **no** metrics refresh (05:10Z dup) · **no** STARS_HISTORY row (stars unchanged).
 
