@@ -1,6 +1,6 @@
 # Glama MCP directory — Awesome AI Coding (listing draft)
 
-**Refreshed:** 2026-12-13T04:50Z (timer `github-1m-stars`) · **204** tools · **164** tracked repos · metrics `2026-12-13T04:42:05Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · MCP mega-list context in README.
+**Refreshed:** 2026-12-13T05:20Z (timer `github-1m-stars`) · **204** tools · **164** tracked repos · metrics `2026-12-13T05:12:00Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · MCP mega-list context in README.
 
 ## Pre-flight
 
