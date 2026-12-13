@@ -22,7 +22,7 @@
 
 ---
 
-**Temporal list:** every entry has an **Added** date; GitHub **Stars** and **Trend** (↑→↓) refresh daily from [`data/metrics.json`](data/metrics.json) (see [DAILY_REFRESH.md](DAILY_REFRESH.md)). **Source of truth:** [`data/entries.yaml`](data/entries.yaml).
+**Temporal list:** every entry has an **Added** date; GitHub **Stars** and **Trend** (↑→↓) refresh **once daily at 06:15 UTC** from [`data/metrics.json`](data/metrics.json) (see [DAILY_REFRESH.md](DAILY_REFRESH.md) · [docs/AGENT_SCHEDULE.md](docs/AGENT_SCHEDULE.md)). **Source of truth:** [`data/entries.yaml`](data/entries.yaml).
 
 **Last metrics refresh:** 2026-12-13T14:39:59Z · **264** entries · **226** tracked GitHub repos.
 

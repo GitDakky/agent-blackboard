@@ -1,8 +1,18 @@
 # Cloud push status ([Force push GitDakky repo](bc-ad40b1db-471b-54fc-a919-b3b3d296e69d))
 
+## Owner cadence change @ 2026-12-13T15:10Z (UTC)
+
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **`fb93169`** (land **`2660875`**) — **264** tools, **226** tracked repos |
+| **`github-1m-stars` timer** | **STOP** — unsubscribe parent **`sub_396accbe`** (10-min cadence retired) |
+| **`ENTRY_BATCH_*` hourly lands** | **STOP** — [`ENTRY_BATCH_1540Z.md`](docs/ENTRY_BATCH_1540Z.md), [`ENTRY_BATCH_1640Z.md`](docs/ENTRY_BATCH_1640Z.md) **PAUSED** |
+| **Daily content refresh** | **06:15 UTC** only — [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-metrics.yml) (`15 6 * * *`); **no** cloud `subscribe_timer` for metrics |
+| **Policy doc** | [`docs/AGENT_SCHEDULE.md`](docs/AGENT_SCHEDULE.md) |
+| **Stars/reach agent** | [`docs/STARS_AND_REACH_AGENT.md`](docs/STARS_AND_REACH_AGENT.md) · cloud: [bc-f65e0ce7](https://cursor.com/agents/bc-f65e0ce7-2338-5b0c-bb34-046ab36aedd0) |
+
+| Item | State |
+|------|--------|
+| **GitDakky `main`** | **`8b522aa`** (see commit log below) — **264** tools, **226** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T14:39:59Z` |
 | **Links CI** | **success** @ **`fb93169`** ([49125255239](https://github.com/GitDakky/agent-blackboard/actions/runs/49125255239)) · CG-Labs **`cursor/agent-blackboard-temporal-5f07`** @ **`6840cf9`** *(mirror pending sync)* |

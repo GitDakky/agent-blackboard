@@ -2,11 +2,13 @@
 
 **Goal:** GitDakky/agent-blackboard → **Awesome AI Coding** (`awesome-ai-coding` rename optional; stars preserved).
 
+**Cadence (owner 2026-12-13):** **STOP** 10-min `github-1m-stars` timer and hourly `ENTRY_BATCH_*` lands. **Daily** metrics/README only @ **06:15 UTC** — [`AGENT_SCHEDULE.md`](AGENT_SCHEDULE.md). Stars/reach: [`STARS_AND_REACH_AGENT.md`](STARS_AND_REACH_AGENT.md).
+
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T14:39:59Z` (timer @ **14:40Z** land) · **264** entries · **226** tracked repos · **25↑** / **2↓** / **193→** / **6 new** vs `2026-12-13T14:24:10Z` refresh.
+**Last metrics refresh:** `2026-12-13T14:39:59Z` · **264** entries · **226** tracked repos.
 
-**Last lever (@ 14:40Z):** land [`ENTRY_BATCH_1440Z.md`](ENTRY_BATCH_1440Z.md) (+6 Honeycomb/Vercel MCP Handler/Mapbox/Harness/Clarity/Strands MCP) + `refresh-metrics.sh` + `generate-readme.py` + all four `AWESOME_*_PR.md` + `SHARE` @ **264** / **226** + status chain — **no** STARS_HISTORY row (stars unchanged) · next land [`ENTRY_BATCH_1540Z.md`](ENTRY_BATCH_1540Z.md) **15:40Z**.
+**Entry batches:** [`ENTRY_BATCH_1540Z.md`](ENTRY_BATCH_1540Z.md) and [`ENTRY_BATCH_1640Z.md`](ENTRY_BATCH_1640Z.md) are **PAUSED** — do not land on a schedule.
 
 **Prior (@ 14:20Z):** API verify + `refresh-metrics.sh` + re-verify **1440Z** — **no** land (**<14:38Z**) · **no** STARS_HISTORY row.
 
