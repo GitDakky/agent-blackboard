@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T13:42:42Z` (timer @ **13:40Z** land) · **258** entries · **220** tracked repos · **44↑** / **2↓** / **168→** / **6 new** vs `2026-12-13T13:12:41Z` refresh.
+**Last metrics refresh:** `2026-12-13T14:24:10Z` (timer @ **14:20Z**) · **258** entries · **220** tracked repos · **45↑** / **3↓** / **172→** vs `2026-12-13T13:42:42Z` refresh.
 
-**Last lever (@ 13:40Z):** land [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) (+6 Semgrep/BrowserStack/Pinecone Assistant/Cloud Run/CircleCI/Socket MCP) + `refresh-metrics.sh` + `generate-readme.py` + all four `AWESOME_*_PR.md` + `SHARE` @ **258** / **220** + status chain — **no** STARS_HISTORY row (stars unchanged) · next queue [`ENTRY_BATCH_1440Z.md`](ENTRY_BATCH_1440Z.md) **14:40Z**.
+**Last lever (@ 14:20Z):** API verify + `refresh-metrics.sh` + `generate-readme.py` + re-verify [`ENTRY_BATCH_1440Z.md`](ENTRY_BATCH_1440Z.md) (**6/6** **200**) + status chain — **no** `entries.yaml` land (**<14:38Z**) · **no** STARS_HISTORY row (stars unchanged) · next land [`ENTRY_BATCH_1440Z.md`](ENTRY_BATCH_1440Z.md) **14:40Z** (**≥14:38Z**).
+
+**Prior (@ 13:40Z):** land [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) (+6 Semgrep/BrowserStack/Pinecone Assistant/Cloud Run/CircleCI/Socket MCP) + `refresh-metrics.sh` + `generate-readme.py` + all four `AWESOME_*_PR.md` + `SHARE` @ **258** / **220** + status chain — **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 12:45Z):** reconcile **1240Z** on `main` @ **`1746f0e`** ([bc-77440980](https://cursor.com/agents/bc-77440980) landed; **no dup** this tick) + `CLOUD_PUSH_STATUS` / `ISSUE_12_STATUS` / `DISTRO_INDEX` + [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) count fix — **no** `entries.yaml` land · **no** metrics refresh · Links CI **success** @ **`1746f0e`** ([49110923829](https://github.com/GitDakky/agent-blackboard/actions/runs/49110923829)).
 
