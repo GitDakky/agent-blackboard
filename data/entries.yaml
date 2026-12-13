@@ -1604,3 +1604,46 @@ entries:
     github: upstash/mcp-server
     description: Official Upstash MCP — Redis, QStash, and serverless data APIs for agent backends.
     added: 2026-12-13
+  # --- Batch @ 2026-12-13T06:40Z (timer github-1m-stars) ---
+  - id: railway-mcp
+    name: Railway MCP
+    category: mcp_servers
+    link: https://github.com/railwayapp/railway-mcp-server
+    github: railwayapp/railway-mcp-server
+    description: Official Railway MCP — deploy and manage services, env vars, and logs from coding agents.
+    added: 2026-12-13
+  - id: google-mcp
+    name: Google MCP
+    category: mcp_servers
+    link: https://github.com/google/mcp
+    github: google/mcp
+    description: Google MCP samples and servers — Gemini, Cloud, and Workspace tooling for agent integrations.
+    added: 2026-12-13
+  - id: ibm-context-forge-mcp
+    name: IBM MCP Context Forge
+    category: mcp_servers
+    link: https://github.com/IBM/mcp-context-forge
+    github: IBM/mcp-context-forge
+    description: IBM Context Forge MCP — enterprise context gateways and governed tool routing for agents.
+    added: 2026-12-13
+  - id: buildkite-mcp
+    name: Buildkite MCP
+    category: mcp_servers
+    link: https://github.com/buildkite/buildkite-mcp-server
+    github: buildkite/buildkite-mcp-server
+    description: Official Buildkite MCP — pipelines, builds, and CI status for agent-driven delivery workflows.
+    added: 2026-12-13
+  - id: wix-mcp
+    name: Wix MCP
+    category: mcp_servers
+    link: https://github.com/wix/wix-mcp
+    github: wix/wix-mcp
+    description: Wix MCP — site, CMS, and headless APIs for agents building on the Wix platform.
+    added: 2026-12-13
+  - id: excalidraw-mcp
+    name: Excalidraw MCP
+    category: mcp_servers
+    link: https://github.com/excalidraw/excalidraw-mcp
+    github: excalidraw/excalidraw-mcp
+    description: Excalidraw MCP — create and edit whiteboard diagrams from coding and planning agents.
+    added: 2026-12-13
