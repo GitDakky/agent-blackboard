@@ -6,7 +6,11 @@
 
 **Last metrics refresh:** `2026-12-13T11:51:09Z` (timer @ **11:40Z** land) · **246** entries · **208** tracked repos · **37↑** / **4↓** / **159→** / **8 new** vs `2026-12-13T11:12:13Z` refresh.
 
-**Last lever (@ 12:00Z):** awesome-list **PR status** on all four `AWESOME_*_PR.md` (blocked Phase 0) + README discoverability hook + status chain — **no** `entries.yaml` land (**<12:38Z** / next **12:40Z**) · **no** metrics refresh (~9m) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 12:20Z):** API verify + re-finalize [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) + prep [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) + status chain — **no** `entries.yaml` land (**<12:38Z** / next **12:40Z**, **~18m**) · **no** metrics refresh (~29m) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 12:10Z):** timer **verify** + `CLOUD_PUSH_STATUS` / `ISSUE_12_STATUS` @ **`45cc4f1`** — **no** land · **no** refresh · Links CI green @ **`cebc3b9`** (post-merge).
+
+**Prior (@ 12:00Z):** awesome-list **PR status** on all four `AWESOME_*_PR.md` (blocked Phase 0) + README discoverability hook + status chain — **no** `entries.yaml` land (**<12:38Z** / next **12:40Z**) · **no** metrics refresh (~9m) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 11:50Z):** re-verify [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) + sync [`CURSOR_DIRECTORY.md`](CURSOR_DIRECTORY.md) @ **246** / **208** + status chain — **no** `entries.yaml` land (1140Z landed) · **no** metrics refresh (~1m) · **no** STARS_HISTORY row (stars unchanged) · Links CI green @ **`4e90fb5`**.
 
