@@ -2,7 +2,7 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`6a9b3f5`** — **186** tools, **146** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`86b89a6`** — **186** tools, **146** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T02:11:53Z` |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
@@ -13,7 +13,7 @@
 ## Timer `github-1m-stars` @ 2026-12-13T02:10Z
 
 - **Verified:** `main` @ **`4a44cd2`** — **186** tools, **146** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); entry batch SKIP until **02:40Z** ([`ENTRY_BATCH_0240Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0240Z.md)); metrics `2026-12-13T01:41:54Z` (~30m → refresh OK @ **`02:11:53Z`**).
-- **Action:** `refresh-metrics.sh` + README/`LEADERBOARD` (`2026-12-13T02:11:53Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](awesome-ai-coding-ship/DAILY_REFRESH.md) — **no** entry batch · **no** Telegram/Discord/Slack dup (02:00Z) · **no** BSKY dup (01:50Z) · **no** STARS_HISTORY row (stars unchanged; **27↑** / **6↓** / **113→** on tracked OSS) → MCP GitDakky **`2b25714`** · **`64d3720`** · **`6a9b3f5`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** (mirror reconcile + metrics).
+- **Action:** `refresh-metrics.sh` + README/`LEADERBOARD` (`2026-12-13T02:11:53Z`) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](awesome-ai-coding-ship/DAILY_REFRESH.md) — **no** entry batch · **no** Telegram/Discord/Slack dup (02:00Z) · **no** BSKY dup (01:50Z) · **no** STARS_HISTORY row (stars unchanged; **27↑** / **6↓** / **113→** on tracked OSS) → MCP GitDakky **`2b25714`** · **`64d3720`** · **`6a9b3f5`** · **`86b89a6`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** (mirror reconcile + metrics).
 
 ## Timer `github-1m-stars` @ 2026-12-13T02:00Z
 
