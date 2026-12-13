@@ -32,6 +32,8 @@ python3 scripts/generate-readme.py
 The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-metrics.yml) runs on a **cron** schedule (**06:15 UTC** daily), executes the scripts above, and opens a commit on `main` when metrics change.
 
 ### UTC day verification (timer `github-1m-stars`)
+**08:10Z verification:** `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T08:12:09Z`** (>28m since `2026-12-13T07:42:15Z`) · **222** / **182** · **trends:** **33↑** / **5↓** / **144→** / **0 new** vs `2026-12-13T07:42:15Z` · **no** `entries.yaml` land (< **08:40Z**).
+
 **07:10Z verification:** `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T07:12:01Z`** (>28m since `2026-12-13T06:42:19Z`) · **216** / **176** · **trends:** **28↑** / **8↓** / **140→** vs `2026-12-13T06:42:19Z` · **no** `entries.yaml` land (< **07:40Z**).
 
 
@@ -46,7 +48,7 @@ The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-met
 | Latest `data/metrics.json` stamp | `2026-12-13T07:12:01Z` (timer **07:10Z**) |
 | Latest snapshot file | `data/metrics/snapshots/2026-12-13.json` |
 | `2026-12-12.json` snapshot | Retained for day-over-day trends |
-| Manual refresh spacing | Refreshed `2026-12-13T07:42:15Z` @ timer **07:40Z** · skip dup until ~**08:12Z** (**<30m**; timer @ **07:50Z** skipped refresh) |
+| Manual refresh spacing | Manual @ timer **08:10Z** (`2026-12-13T08:12:09Z`) · skip dup until ~**08:42Z** (**<30m**) |
 | Owner early run | GitHub **Actions → Daily metrics → Run workflow** (`workflow_dispatch` on `main`) |
 
 ## Adding an entry
