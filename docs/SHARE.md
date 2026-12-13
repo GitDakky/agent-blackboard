@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-13T02:40Z (timer `github-1m-stars`) — **192** tools (**152** tracked); metrics `2026-12-13T02:42:06Z`; **25↑** / **2↓** / **119→** / **6 new** on tracked OSS vs `02:11:53Z` refresh; next queue [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) **03:40Z**; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
+**Refreshed:** 2026-12-13T02:50Z (timer `github-1m-stars`) — **192** tools (**152** tracked); metrics `2026-12-13T02:42:06Z`; **25↑** / **2↓** / **119→** / **6 new** on tracked OSS vs `02:11:53Z` refresh; next queue [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) **03:40Z**; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Blockers:** [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
@@ -20,7 +20,7 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 
 **First comment (post immediately):**
 
-> I kept re-installing the same AI dev stack on every laptop, so I turned it into one CC0 README: **186** rows — editors, official MCPs, OSS agents, frameworks, memory, rules, review bots. Star counts refresh daily ([`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md)).
+> I kept re-installing the same AI dev stack on every laptop, so I turned it into one CC0 README: **192** rows — editors, official MCPs, OSS agents, frameworks, memory, rules, review bots. Star counts refresh daily ([`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md)).
 >
 > Not a replacement for [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — more “what do I actually install for AI coding in 2026.”
 >
@@ -35,7 +35,7 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 | Channel | Paste-ready doc |
 |---------|-----------------|
 | **Reddit** (one sub at a time) | [`REDDIT.md`](REDDIT.md) |
-| **Product Hunt** (**186**-tool tagline; 02:00Z sync) | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) |
+| **Product Hunt** (**192**-tool tagline; 02:50Z sync) | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) |
 | **BetaList** (submit after About fix; **≥24h** vs PH/HN) | [`BETA_LIST.md`](BETA_LIST.md) |
 | **Dev.to** article | [`DEVTO.md`](DEVTO.md) |
 | **Dev.to** `#discuss` | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) |
