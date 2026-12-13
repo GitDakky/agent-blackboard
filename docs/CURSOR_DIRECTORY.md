@@ -1,6 +1,6 @@
 # Cursor Directory — Awesome AI Coding (listing draft)
 
-**Refreshed:** 2026-12-13T11:50Z (timer `github-1m-stars`) · **246** tools (**208** tracked); metrics `2026-12-13T11:51:09Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
+**Refreshed:** 2026-12-13T12:40Z (timer `github-1m-stars`) · **252** tools (**214** tracked); metrics `2026-12-13T12:39:59Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
 
 ## Pre-flight
 
