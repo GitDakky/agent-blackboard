@@ -1,6 +1,6 @@
 # GitHub Sponsors — Awesome AI Coding (owner checklist)
 
-**Refreshed:** 2026-12-13T02:50Z (timer `github-1m-stars`) · **192** tools · **152** tracked repos · metrics `2026-12-13T02:42:06Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
+**Refreshed:** 2026-12-13T03:50Z (timer `github-1m-stars`) · **198** tools · **158** tracked repos · metrics `2026-12-13T03:42:13Z`. Index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
 
 ## Pre-flight
 
@@ -49,7 +49,7 @@ Add under **Contributing** (keep it short):
 
 Use in newsletter / LinkedIn **after** About fix, not same hour as Show HN:
 
-> **Awesome AI Coding** is a CC0 install list (**192** tools, **152** tracked repos) with daily GitHub star leaderboard — MCPs, Cursor, agents, rules. If the list saves you setup time, [GitHub Sponsors](https://github.com/sponsors/GitDakky) helps keep the cron and triage sustainable. No paid placements in the YAML.
+> **Awesome AI Coding** is a CC0 install list (**198** tools, **158** tracked repos) with daily GitHub star leaderboard — MCPs, Cursor, agents, rules. If the list saves you setup time, [GitHub Sponsors](https://github.com/sponsors/GitDakky) helps keep the cron and triage sustainable. No paid placements in the YAML.
 
 ## Do not
 
