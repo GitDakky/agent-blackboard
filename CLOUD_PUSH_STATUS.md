@@ -2,7 +2,7 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`2d48d35`** — **192** tools, **152** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`8f1e732`** — **192** tools, **152** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T02:42:06Z` |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
@@ -13,7 +13,7 @@
 ## Timer `github-1m-stars` @ 2026-12-13T03:00Z
 
 - **Verified:** `main` @ **`365d95b`** (pre-push) — **192** tools, **152** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); entry batch SKIP until **03:40Z** ([`ENTRY_BATCH_0340Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0340Z.md) **finalized**); metrics `2026-12-13T02:42:06Z` (~18m → skip dup until ~**03:10Z**); **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`).
-- **Action:** finalize [`ENTRY_BATCH_0340Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0340Z.md) slug dedup + [`DAILY_REFRESH.md`](awesome-ai-coding-ship/DAILY_REFRESH.md) (**06:15 UTC** cron) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `LAUNCH_BLOCKERS` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** distro dup (02:50Z) · **no** `entries.yaml` land · **no** metrics refresh · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`61faf92`** · **`f7d8146`** · **`dbdb9d5`** · **`8d4cf79`** · **`2d48d35`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** pending.
+- **Action:** finalize [`ENTRY_BATCH_0340Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0340Z.md) slug dedup + [`DAILY_REFRESH.md`](awesome-ai-coding-ship/DAILY_REFRESH.md) (**06:15 UTC** cron) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `LAUNCH_BLOCKERS` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** distro dup (02:50Z) · **no** `entries.yaml` land · **no** metrics refresh · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`61faf92`** · **`f7d8146`** · **`dbdb9d5`** · **`8d4cf79`** · **`2d48d35`** · **`8f1e732`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** @ **`b80d5c4`** (parent **`840e9b5`**).
 
 ## Timer `github-1m-stars` @ 2026-12-13T02:50Z
 
