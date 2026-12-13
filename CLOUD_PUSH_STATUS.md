@@ -2,18 +2,28 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`188b85be`** — **186** tools, **146** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`31c9a47`** — **192** tools, **152** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
-| **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T02:11:53Z` |
+| **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T02:42:06Z` |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
 | **Rename** | User: **Settings → General → `awesome-ai-coding`** + description/topics (`RENAME_AND_SHIP.md`; API PATCH **403** on integration) |
 
+## Timer `github-1m-stars` @ 2026-12-13T02:50Z
+
+- **Verified:** pre-sync `main` @ **`75aafc9`** — README/metrics **192**/**152** but distro paste docs still **186**/**146** (`HACKER_NEWS.md` via API); stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); entry batch SKIP until **03:40Z** ([`ENTRY_BATCH_0340Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0340Z.md)); metrics `2026-12-13T02:42:06Z` (~8m → skip dup).
+- **Action:** sync all distro paste docs → **192**/**152** (metrics `2026-12-13T02:42:06Z`) — **no** `entries.yaml` land · **no** metrics refresh · **no** entry/metrics dup (02:40Z) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`f223a32`** · **`5453825`** · **`8567a59`** · **`bdf9e3a`** · **`bf1f956`** · **`93004e0`** · **`1f4bfd9`** · **`d972e05`** · **`31c9a47`** · status **`pending`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** @ **`b3cb98e`** (parent **`a67bbca`**).
+
+## Timer `github-1m-stars` @ 2026-12-13T02:40Z
+
+- **Verified:** `main` @ **`066667af`** (pre-land) — **186** tools, **146** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); entry batch **02:40Z** [`ENTRY_BATCH_0240Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0240Z.md) (slugs deduped **02:20Z**); metrics `2026-12-13T02:11:53Z` (~30m → refresh OK @ **`02:42:06Z`**).
+- **Action:** land **+6** GitHub/Temporal/MCP SDK/Inspector/ClickHouse MCP + `refresh-metrics.sh` + README/`LEADERBOARD` + awesome PR count sync @ **192** / **152** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](awesome-ai-coding-ship/DAILY_REFRESH.md) — **no** awesome dup (02:30Z content only) · **no** Reddit dup (02:20Z) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`7b65a7e`** · **`e48eebe`** · **`9ad236a`** · **`65d8c87`** · **`924e3a8`** · **`346a02e`** · **`75aafc9`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** @ **`7315cce`** (parent **`1394ac3`**).
+
 ## Timer `github-1m-stars` @ 2026-12-13T02:30Z
 
 - **Verified:** `main` @ **`1e84f95`** — **186** tools, **146** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); entry batch SKIP until **02:40Z** ([`ENTRY_BATCH_0240Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0240Z.md)); metrics `2026-12-13T02:11:53Z` (~18m → skip dup).
-- **Action:** all four `AWESOME_*_PR.md` @ **186** / **146** + [`QUORA.md`](awesome-ai-coding-ship/docs/QUORA.md) / [`NEWSLETTER_SUBSTACK.md`](awesome-ai-coding-ship/docs/NEWSLETTER_SUBSTACK.md) / [`YOUTUBE_COMMUNITY.md`](awesome-ai-coding-ship/docs/YOUTUBE_COMMUNITY.md) + [`ENTRY_BATCH_0340Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0340Z.md) queue prep + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **02:40Z**) · **no** metrics refresh · **no** Reddit dup (02:20Z) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`f9f5f8b`** · **`99064dd`** · **`b44cfa6`** · **`b5c9a8e`** · **`2b61be5`** · **`957a51c`** · **`a63dfae`** · **`68a7ff8`** · **`9c579ab`** · **`acb23ce`** · **`188b85b`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** @ **`7843afc`**.
+- **Action:** all four `AWESOME_*_PR.md` @ **186** / **146** + [`QUORA.md`](awesome-ai-coding-ship/docs/QUORA.md) / [`NEWSLETTER_SUBSTACK.md`](awesome-ai-coding-ship/docs/NEWSLETTER_SUBSTACK.md) / [`YOUTUBE_COMMUNITY.md`](awesome-ai-coding-ship/docs/YOUTUBE_COMMUNITY.md) + [`ENTRY_BATCH_0340Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0340Z.md) queue prep + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **02:40Z**) · **no** metrics refresh · **no** Reddit dup (02:20Z) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`f9f5f8b`** · **`99064dd`** · **`b44cfa6`** · **`b5c9a8e`** · **`2b61be5`** · **`957a51c`** · **`a63dfae`** · **`68a7ff8`** · **`9c579ab`** · **`acb23ce`** · **`188b85b`** · **`066667a`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** @ **`7843afc`**.
 
 ## Timer `github-1m-stars` @ 2026-12-13T02:20Z
 
