@@ -2,7 +2,7 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`4d21c95`** (pre-push) — **192** tools, **152** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`5a95910`** — **192** tools, **152** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T03:12:00Z` |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
@@ -13,7 +13,7 @@
 ## Timer `github-1m-stars` @ 2026-12-13T03:30Z
 
 - **Verified:** `main` @ **`4d21c95`** — **192** tools, **152** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); entry batch SKIP until **03:40Z** ([`ENTRY_BATCH_0340Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0340Z.md)); [`ENTRY_BATCH_0440Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0440Z.md) **prepped** for **04:40Z**; metrics `2026-12-13T03:12:00Z` (~18m → skip dup); **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`).
-- **Action:** all four `AWESOME_*_PR.md` polish @ **192** / **152** + prep [`ENTRY_BATCH_0440Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0440Z.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **03:40Z**) · **no** ENTRY_BATCH_0340Z dup (03:20Z) · **no** metrics refresh (03:10Z dup) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky *(pending)* · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** *(pending)*.
+- **Action:** all four `AWESOME_*_PR.md` polish @ **192** / **152** + prep [`ENTRY_BATCH_0440Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0440Z.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **03:40Z**) · **no** ENTRY_BATCH_0340Z dup (03:20Z) · **no** metrics refresh (03:10Z dup) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`7f17c46`** · **`c4c9487`** · **`5a95910`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** @ **`403c904`** (parent **`5a95910`** mirror).
 
 ## Timer `github-1m-stars` @ 2026-12-13T03:20Z
 
