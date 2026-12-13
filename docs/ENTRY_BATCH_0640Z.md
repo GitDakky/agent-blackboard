@@ -4,9 +4,9 @@
 
 **Verified:** `github` slugs checked against `data/entries.yaml`, [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md), [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md), [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md), [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md), [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md), and [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) (landed **05:40Z**) — **no duplicate** `id` or `github` values (re-finalized **2026-12-13T06:30Z**: `railwayapp/railway-mcp-server`, `google/mcp`, `IBM/mcp-context-forge`, `buildkite/buildkite-mcp-server`, `wix/wix-mcp`, `excalidraw/excalidraw-mcp` all **200**; batch **ready to land** @ **06:40Z** after [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) @ **05:40Z**).
 
-**On land:** append YAML below to end of `data/entries.yaml`, run `scripts/refresh-metrics.sh` && `scripts/generate-readme.py`, sync awesome PR counts → **216** tools (**176** tracked).
+**Prepared:** slugs deduped (re-finalized **2026-12-13T06:10Z**).
 
-## Append to `data/entries.yaml`
+## Appended to `data/entries.yaml`
 
 ```yaml
   # --- Batch @ 2026-12-13T06:40Z (timer github-1m-stars) ---
