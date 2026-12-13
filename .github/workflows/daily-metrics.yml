@@ -2,6 +2,7 @@ name: Daily metrics
 
 on:
   schedule:
+    # 06:15 UTC daily (POSIX cron, UTC)
     - cron: '15 6 * * *'
   workflow_dispatch:
 
@@ -17,9 +18,13 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install pyyaml
-      - uses: cli/cli-action@v2
-      - run: |
+      # GitHub-hosted runners include `gh`; there is no cli/cli-action on github.com/cli.
+      - name: Refresh metrics and regenerate README
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
           chmod +x scripts/refresh-metrics.sh scripts/lint-links.sh
+          gh --version
           ./scripts/refresh-metrics.sh
           python3 scripts/generate-readme.py
       - name: Commit if changed
