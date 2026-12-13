@@ -1,6 +1,6 @@
 # Slack — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-13T10:20Z (timer `github-1m-stars`) · **234** tools (**194** tracked repos) · metrics `2026-12-13T10:22:12Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-13T10:50Z (timer `github-1m-stars`) · **240** tools (**200** tracked repos) · metrics `2026-12-13T10:42:22Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 
@@ -25,7 +25,7 @@ Do not cold-DM strangers; ask a moderator in `#meta` when unsure.
 
 **Short (recommended):**
 
-> **Awesome AI Coding** — one CC0 bookmark for AI dev in 2026: Cursor/Claude/Copilot, official MCPs, OSS agents, memory/rules. **234** tools in `entries.yaml`, daily star leaderboard, PRs = one line + why.
+> **Awesome AI Coding** — one CC0 bookmark for AI dev in 2026: Cursor/Claude/Copilot, official MCPs, OSS agents, memory/rules. **240** tools in `entries.yaml`, daily star leaderboard, PRs = one line + why.
 >
 > Complements awesome-mcp — more “what I actually install on a fresh laptop.”
 >
@@ -36,7 +36,7 @@ Do not cold-DM strangers; ask a moderator in `#meta` when unsure.
 
 > I kept rebuilding the same AI coding stack on every machine migrate, so I turned the install list into a repo:
 >
-> - **234** curated tools in `entries.yaml` (**194** GitHub repos tracked for stars)
+> - **240** curated tools in `entries.yaml` (**200** GitHub repos tracked for stars)
 > - README + [`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) regen from GitHub stars daily
 > - CC0 — star = bookmark, PRs welcome
 >
