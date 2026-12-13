@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T08:42:19Z` (timer @ **08:40Z**) · **228** entries · **188** tracked repos · **36↑** / **6↓** / **140→** / **6 new** vs `2026-12-13T08:12:09Z` refresh.
 
-**Last lever (@ 08:40Z):** land [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) (+6 Keep/GitGuardian/Mem0/E2B/Tavily/Browserless MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync @ **228** / **188** + status chain — **no** full distro dup (08:20Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **36↑** / **6↓** / **140→** / **6 new** vs `2026-12-13T08:12:09Z`.
+**Last lever (@ 08:50Z):** sync all distro paste docs → **228** / **188** @ `2026-12-13T08:42:19Z` + API verify [`HACKER_NEWS.md`](HACKER_NEWS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** entry dup (08:40Z land) · **no** metrics refresh (**<30m** · 08:42Z) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 08:40Z):** land [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) (+6 Keep/GitGuardian/Mem0/E2B/Tavily/Browserless MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync @ **228** / **188** + status chain — **no** full distro dup (08:20Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **36↑** / **6↓** / **140→** / **6 new** vs `2026-12-13T08:12:09Z`.
 
 **Prior (@ 08:30Z):** all four `AWESOME_*_PR.md` @ **222** / **182** (metrics `2026-12-13T08:12:09Z`) + re-finalize [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) + finalize [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) + status chain — **no** distro dup (08:20Z) · **no** metrics refresh (~18m · `2026-12-13T08:12:09Z`) · **no** `entries.yaml` land (< **08:40Z**) · **no** STARS_HISTORY row (stars unchanged).
 
