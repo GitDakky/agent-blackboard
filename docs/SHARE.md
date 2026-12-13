@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-13T06:40Z (timer `github-1m-stars`) — **216** tools (**176** tracked); metrics `2026-12-13T06:42:19Z`; **21↑** / **8↓** / **141→** / **6 new** on tracked OSS vs `2026-12-13T06:22:24Z` refresh; next queue [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) **07:40Z**; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
+**Refreshed:** 2026-12-13T06:50Z (timer `github-1m-stars`) — **216** tools (**176** tracked); metrics `2026-12-13T06:42:19Z`; next queue [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) **07:40Z**; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Blockers:** [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
@@ -35,7 +35,7 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 | Channel | Paste-ready doc |
 |---------|-----------------|
 | **Reddit** (one sub at a time) | [`REDDIT.md`](REDDIT.md) |
-| **Product Hunt** (**210**-tool tagline; 05:40Z sync) | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) |
+| **Product Hunt** (**216**-tool tagline; 06:50Z sync) | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) |
 | **BetaList** (submit after About fix; **≥24h** vs PH/HN) | [`BETA_LIST.md`](BETA_LIST.md) |
 | **Dev.to** article | [`DEVTO.md`](DEVTO.md) |
 | **Dev.to** `#discuss` | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) |
