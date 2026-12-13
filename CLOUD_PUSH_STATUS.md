@@ -2,7 +2,7 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ *pending push* (timer **12:40Z** land **1240Z**) — **252** tools, **214** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`f386677`** (timer **12:40Z** land **1240Z**) — **252** tools, **214** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T12:39:59Z` |
 | **Links CI** | Local lint **OK** @ **12:40Z** tick (prior **success** @ **`cebc3b9`**) |
