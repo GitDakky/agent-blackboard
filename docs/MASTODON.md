@@ -1,6 +1,6 @@
 # Mastodon — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-13T08:20Z (timer `github-1m-stars`) · **222** tools (**182** tracked); metrics `2026-12-13T08:12:09Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-13T08:50Z (timer `github-1m-stars`) · **228** tools (**188** tracked); metrics `2026-12-13T08:42:19Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 
@@ -24,7 +24,7 @@ Do not cross-post the same toot to every server in a bridge bot loop in one hour
 
 **Short (recommended):**
 
-> CC0 **Awesome AI Coding** — **222** tools for Cursor, official MCPs, and OSS agents on every new machine. Daily star leaderboard (**182** tracked repos), open `entries.yaml`, PRs welcome.
+> CC0 **Awesome AI Coding** — **228** tools for Cursor, official MCPs, and OSS agents on every new machine. Daily star leaderboard (**188** tracked repos), open `entries.yaml`, PRs welcome.
 >
 > https://github.com/GitDakky/agent-blackboard
 >
@@ -40,7 +40,7 @@ Do not cross-post the same toot to every server in a bridge bot loop in one hour
 
 > I kept rebuilding the same AI coding stack on every laptop migration, so the list lives in git:
 >
-> - **222** tools in `data/entries.yaml` (**182** tracked repos)
+> - **228** tools in `data/entries.yaml` (**188** tracked repos)
 > - README + [`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md) refresh from GitHub stars
 > - CC0 — star = bookmark, not a vote brigade
 >
