@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-13T07:20Z (timer `github-1m-stars`) — **216** tools (**176** tracked); metrics `2026-12-13T07:12:01Z`; next queue [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) **07:40Z**; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
+**Refreshed:** 2026-12-13T07:40Z (timer `github-1m-stars`) — **222** tools (**182** tracked); metrics `2026-12-13T07:42:15Z`; **31↑** / **5↓** / **140→** / **6 new** on tracked OSS vs `2026-12-13T07:12:01Z` refresh; next queue [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) **08:40Z**; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Blockers:** [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
@@ -11,7 +11,7 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 ## Hacker News
 
 **Title (Show HN):**  
-`Show HN: Awesome AI Coding – 216 curated MCP, Cursor, and agent tools (CC0)`  
+`Show HN: Awesome AI Coding – 222 curated MCP, Cursor, and agent tools (CC0)`  
 (alt titles in [`HACKER_NEWS.md`](HACKER_NEWS.md))
 
 **URL:**  
@@ -20,7 +20,7 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 
 **First comment (post immediately):**
 
-> I kept re-installing the same AI dev stack on every laptop, so I turned it into one CC0 README: **216** rows — editors, official MCPs, OSS agents, frameworks, memory, rules, review bots. Star counts refresh daily ([`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md)).
+> I kept re-installing the same AI dev stack on every laptop, so I turned it into one CC0 README: **222** rows — editors, official MCPs, OSS agents, frameworks, memory, rules, review bots. Star counts refresh daily ([`LEADERBOARD.md`](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md)).
 >
 > Not a replacement for [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — more “what do I actually install for AI coding in 2026.”
 >
