@@ -1,12 +1,12 @@
-# Entry batch prep — land @ 2026-12-13T05:40Z
+# Entry batch — landed @ 2026-12-13T05:40Z
 
-**Prepared:** 2026-12-13T04:00Z (timer `github-1m-stars`) · **Do not merge** until **05:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — assumes [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md) landed @ **04:40Z**: **204** tools, **164** tracked; post-land: **210** / **170**.
+**Landed:** 2026-12-13T05:40Z (timer `github-1m-stars`) · **`main`** post-land **210** tools (**170** tracked) · metrics **`2026-12-13T05:42:32Z`**.
 
 **Verified:** `github` slugs checked against `data/entries.yaml`, [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md), [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md), [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md), [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md), and [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md) (landed **04:40Z**) — **no duplicate** `id` or `github` values (re-finalized **2026-12-13T05:20Z**: `okta/okta-mcp-server`, `huggingface/hf-mcp-server`, `CrowdStrike/falcon-mcp`, `jetbrains/mcp-jetbrains`, `planetscale/mcp-server`, `upstash/mcp-server` all **200**; batch **ready to land** @ **05:40Z**).
 
-**On land:** append YAML below to end of `data/entries.yaml`, run `scripts/refresh-metrics.sh` && `scripts/generate-readme.py`, sync awesome PR counts → **210** tools (**170** tracked).
+**Prepared:** 2026-12-13T04:00Z · **Verified** slugs deduped (re-finalized **2026-12-13T05:20Z**).
 
-## Append to `data/entries.yaml`
+## Appended to `data/entries.yaml`
 
 ```yaml
   # --- Batch @ 2026-12-13T05:40Z (timer github-1m-stars) ---
