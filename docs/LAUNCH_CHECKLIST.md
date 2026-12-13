@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T11:51:09Z` (timer @ **11:40Z** land) · **246** entries · **208** tracked repos · **37↑** / **4↓** / **159→** / **8 new** vs `2026-12-13T11:12:13Z` refresh.
 
-**Last lever (@ 11:50Z):** re-verify [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) + sync [`CURSOR_DIRECTORY.md`](CURSOR_DIRECTORY.md) @ **246** / **208** + status chain — **no** `entries.yaml` land (1140Z landed) · **no** metrics refresh (~1m) · **no** STARS_HISTORY row (stars unchanged) · Links CI green @ **`4e90fb5`**.
+**Last lever (@ 12:00Z):** awesome-list **PR status** on all four `AWESOME_*_PR.md` (blocked Phase 0) + README discoverability hook + status chain — **no** `entries.yaml` land (**<12:38Z** / next **12:40Z**) · **no** metrics refresh (~9m) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 11:50Z):** re-verify [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) + sync [`CURSOR_DIRECTORY.md`](CURSOR_DIRECTORY.md) @ **246** / **208** + status chain — **no** `entries.yaml` land (1140Z landed) · **no** metrics refresh (~1m) · **no** STARS_HISTORY row (stars unchanged) · Links CI green @ **`4e90fb5`**.
 
 **Prior (@ 11:40Z):** land [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) + `refresh-metrics.sh` + `generate-readme.py` + all four `AWESOME_*_PR.md` + `SHARE` @ **246** / **208** + status chain — **no** STARS_HISTORY row (stars unchanged) · Links CI green @ **`21ed287`**.
 

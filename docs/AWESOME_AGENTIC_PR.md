@@ -2,6 +2,8 @@
 
 **Refreshed:** 2026-12-13T11:40Z (timer `github-1m-stars` — **246** / **208**; metrics `2026-12-13T11:49:02Z`)
 
+**Submission status @ 2026-12-13T12:00Z:** **Not opened** — blocked on Phase 0 ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)); paste-ready when About + topics match [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md).
+
 **Why:** ~31k★ agent catalog audience — complements this repo’s autonomous-agent index with **installable coding stack** (IDEs, MCP, rules, review tools). Sibling drafts: [`AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md) · [`AWESOME_CURSORRULES_PR.md`](AWESOME_CURSORRULES_PR.md).
 
 ## Where to add

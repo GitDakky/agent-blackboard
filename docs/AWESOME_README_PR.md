@@ -2,6 +2,8 @@
 
 **Refreshed:** 2026-12-13T11:40Z (timer `github-1m-stars` — **246** / **208**; metrics `2026-12-13T11:49:02Z`)
 
+**Submission status @ 2026-12-13T12:00Z:** **Not opened** — wait for **~100+ stars** + About/rename per below; companion PRs first ([`AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md)).
+
 **When:** Prefer **after** traction (roughly **100+ stars**) and **About + rename** aligned — maintainers reject thin lists.
 
 **Prep:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) phases 0–2 first. Open companion PRs first per [`DISTRO_INDEX.md`](DISTRO_INDEX.md).
