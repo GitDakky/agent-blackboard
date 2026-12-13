@@ -1,6 +1,6 @@
 # PR draft — sindresorhus/awesome
 
-**Refreshed:** 2026-12-13T08:40Z (timer `github-1m-stars` — **`main`** @ **`3543683`** pre-land, **228** / **188** post-land; metrics `2026-12-13T08:42:19Z`)
+**Refreshed:** 2026-12-13T09:20Z (timer `github-1m-stars` — **`main`** @ **`1b7b1ae`**, **228** / **188**; metrics `2026-12-13T09:12:02Z`)
 
 **When:** Prefer **after** traction (roughly **100+ stars**) and **About + rename** aligned — maintainers reject thin lists.
 
