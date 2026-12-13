@@ -1,6 +1,8 @@
 # Entry batch prep — land @ 2026-12-13T11:40Z
 
-**Prepared:** 2026-12-13T10:00Z · **finalized** 2026-12-13T10:30Z · **re-finalized** 2026-12-13T11:00Z · **re-finalized** 2026-12-13T11:20Z (timer `github-1m-stars`) · **Do not merge** until **11:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — assumes [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) landed @ **10:40Z**: **240** tools, **200** tracked; post-land: **246** / **206**.
+**Status:** **LANDED** on `main` @ timer **11:40Z** — **246** tools, **208** tracked (metrics `2026-12-13T11:49:02Z`; +2 tracked vs doc estimate from Links fix @ **`21ed287`**).
+
+**Prepared:** 2026-12-13T10:00Z · **finalized** 2026-12-13T10:30Z · **re-finalized** 2026-12-13T11:00Z · **re-finalized** 2026-12-13T11:20Z (timer `github-1m-stars`) · assumes [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) landed @ **10:40Z**: **240** tools, **200** tracked; post-land: **246** / **208**.
 
 **Verified:** `github` slugs checked against `data/entries.yaml`, prior entry batch docs through [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) (landed **10:40Z**) — **no duplicate** `id` or `github` values (re-finalized **2026-12-13T11:20Z** on `main` @ **`c941629`**, metrics `2026-12-13T11:12:13Z`; `zilliztech/mcp-server-milvus`, `weaviate/mcp-server-weaviate`, `posthog/mcp`, `deepgram/mcp`, `tinybirdco/mcp-tinybird`, `axiomhq/mcp-server-axiom` all **200**; batch **ready to land** @ **11:40Z**)
 
