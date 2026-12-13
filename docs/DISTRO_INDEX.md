@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T05:50Z · Timer `github-1m-stars` (**210** / **170** on `main` @ **`c5f2945`**; [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) **landed** **05:40Z**; metrics `2026-12-13T05:42:32Z`; paste set @ **05:50Z**; external distro **blocked** — About `topics: []`)
+**Updated:** 2026-12-13T06:40Z · Timer `github-1m-stars` (**216** / **176** planned on `main` post-land; [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) **landed** **06:40Z**; metrics `2026-12-13T06:42:19Z`; **no** full paste dup (05:50Z); external distro **blocked** — About `topics: []`) **landed** **05:40Z**; metrics `2026-12-13T05:42:32Z`; paste set @ **05:50Z**; external distro **blocked** — About `topics: []`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -21,7 +21,7 @@ Do **not** open awesome-list PRs or Show HN until About matches the README pitch
 
 ## Awesome-list PRs (Phase 1)
 
-Polished as a set @ **19:50Z**; count synced @ **05:50Z** — social paste set cites **210** tools (**170** tracked) on `main`; open after About fix.
+Polished as a set @ **19:50Z**; count planned @ **06:40Z** — next full paste @ **07:50Z** cites **216** tools (**176** tracked) on `main`; open after About fix.
 
 | Audience | Target repo | Paste doc |
 |----------|-------------|-----------|
