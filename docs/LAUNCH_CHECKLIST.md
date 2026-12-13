@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T06:42:19Z` (timer @ **06:40Z**) · **216** entries · **176** tracked repos · **21↑** / **8↓** / **141→** / **6 new** vs `2026-12-13T06:22:24Z` refresh.
 
-**Last lever (@ 06:40Z):** land [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) (+6 Railway/Google/IBM/Buildkite/Wix/Excalidraw MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync @ **216** / **176** + [`DISTRO_INDEX.md`](DISTRO_INDEX.md) plan + status chain — **no** full distro dup (05:50Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **21↑** / **8↓** / **141→** / **6 new** vs `2026-12-13T06:22:24Z`.
+**Last lever (@ 06:50Z):** sync all distro paste docs → **216** / **176** (metrics `2026-12-13T06:42:19Z`) + API verify [`HACKER_NEWS.md`](HACKER_NEWS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** entry/metrics dup (06:40Z land) · **no** `entries.yaml` land (**[`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md)** **07:40Z**) · **no** metrics refresh (**<30m** · 06:42Z) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 06:40Z):** land [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) (+6 Railway/Google/IBM/Buildkite/Wix/Excalidraw MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync @ **216** / **176** + [`DISTRO_INDEX.md`](DISTRO_INDEX.md) plan + status chain — **no** full distro dup (05:50Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **21↑** / **8↓** / **141→** / **6 new** vs `2026-12-13T06:22:24Z`.
 
 **Prior (@ 06:30Z):** all four `AWESOME_*_PR.md` @ **210** / **170** + re-finalize [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) (land **06:40Z**) + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **daily-metrics** fix **`51f9290`** · **no** metrics refresh (**06:20Z** dup) · **no** `entries.yaml` land (< **06:40Z**) · **no** STARS_HISTORY row (stars unchanged).
 
