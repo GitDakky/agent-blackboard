@@ -2,7 +2,7 @@
 
 **Refreshed:** 2026-12-13T10:50Z (timer `github-1m-stars`) · **240** tools · **200** tracked repos · metrics `2026-12-13T10:42:22Z`. Companion: [`SHARE.md`](SHARE.md) · blockers first [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · checklist [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md).
 
-**API verified @ 2026-12-13T10:50Z:** `main` @ **`7b01a96`** · **240** entries · **200** tracked · raw README = **Awesome AI Coding** + **240** entries (`2026-12-13T10:42:22Z`) · About API still *Durable shared Postgres memory…* · `topics: []` · `has_discussions: false` · stars **1** · gap **999,999**.
+**API verified @ 2026-12-13T10:50Z:** `main` @ **`07d2929`** · **240** entries · **200** tracked · raw README = **Awesome AI Coding** + **240** entries (`2026-12-13T10:42:22Z`) · About API still *Durable shared Postgres memory…* · `topics: []` · `has_discussions: false` · stars **1** · gap **999,999**.
 
 
 ## Pre-flight (do not post until done)

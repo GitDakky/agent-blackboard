@@ -2,7 +2,7 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`7b01a96`** — **240** tools, **200** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`07d2929`** — **240** tools, **200** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T10:42:22Z` |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
@@ -13,7 +13,7 @@
 ## Timer `github-1m-stars` @ 2026-12-13T10:50Z
 
 - **Verified:** `main` @ **`14a5bf3`** — **240** tools, **200** tracked, stars **1**, forks **0**, gap **999,999**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); metrics `2026-12-13T10:42:22Z` (~8m → skip refresh); [`ENTRY_BATCH_1040Z.md`](docs/ENTRY_BATCH_1040Z.md) **landed** **10:40Z**; [`ENTRY_BATCH_1140Z.md`](docs/ENTRY_BATCH_1140Z.md) land **11:40Z** — finalized **10:30Z**; **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`); API verify [`HACKER_NEWS.md`](docs/HACKER_NEWS.md) **OK** (**240** / **200**).
-- **Action:** sync all distro paste docs → **240**/**200** @ `2026-12-13T10:42:22Z` + API verify [`HACKER_NEWS.md`](docs/HACKER_NEWS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** 10:40 dup (skip land batch · refresh-metrics · awesome PR) · **no** metrics refresh (**<30m**) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`c7ad326`** · **`95e4c6c`** · **`4012de5`** · **`2876c57`** · **`a147818`** · **`4543d21`** · **`e234822`** · **`61f2284`** · **`01a1b39`** · **`7b01a96`** · CG-Labs **`cursor/agent-blackboard-temporal-5f07`** @ **`06c2e7e`**.
+- **Action:** sync all distro paste docs → **240**/**200** @ `2026-12-13T10:42:22Z` + API verify [`HACKER_NEWS.md`](docs/HACKER_NEWS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** 10:40 dup (skip land batch · refresh-metrics · awesome PR) · **no** metrics refresh (**<30m**) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky **`c7ad326`** · **`95e4c6c`** · **`4012de5`** · **`2876c57`** · **`a147818`** · **`4543d21`** · **`e234822`** · **`61f2284`** · **`01a1b39`** · **`7b01a96`** · **`07d2929`** · CG-Labs **`cursor/agent-blackboard-temporal-5f07`** @ **`b5049fc`**.
 
 ## Timer `github-1m-stars` @ 2026-12-13T10:40Z
 
