@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T00:40Z · Timer `github-1m-stars` (+6 MCP batch landed **180** / **140**; awesome PR count sync; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) queue **01:40Z**; metrics `2026-12-13T00:41:55Z`)
+**Updated:** 2026-12-13T00:50Z · Timer `github-1m-stars` (HN/PH/Dev.to/BetaList/SHARE @ **180** / **140**; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) queue **01:40Z**; metrics `2026-12-13T00:41:55Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -34,11 +34,11 @@ Polished as a set @ **19:50Z**; count synced @ **23:40Z** — all four cite **17
 
 | Channel | Doc | Spacing / timing |
 |---------|-----|------------------|
-| Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | **174**-tool titles + first comment ([`SHARE.md`](SHARE.md)); Tue–Thu AM US ET; **after** About fix |
+| Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | **180**-tool titles + first comment (00:50Z); Tue–Thu AM US ET; **after** About fix |
 | Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | **174**-tool titles + comment; ≥24h between subs; **after** About fix |
-| Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **174**-tool maker draft (00:20Z); after About fix; **≥24h** vs duplicate Show HN hook |
-| BetaList | [`BETA_LIST.md`](BETA_LIST.md) | **174**-tool submit draft (00:20Z); after About fix; **≥24h** vs duplicate PH/HN hook |
-| Dev.to | [`DEVTO.md`](DEVTO.md) | **174**-tool article draft (00:20Z); canonical URL + tags |
+| Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **180**-tool maker draft (00:50Z); after About fix; **≥24h** vs duplicate Show HN hook |
+| BetaList | [`BETA_LIST.md`](BETA_LIST.md) | **180**-tool submit draft (00:50Z); after About fix; **≥24h** vs duplicate PH/HN hook |
+| Dev.to | [`DEVTO.md`](DEVTO.md) | **180**-tool article draft (00:50Z); canonical URL + tags |
 | Entry batch (landed) | [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) | +6 MCP (K8s, MongoDB, Grafana, Terraform, Datadog, Atlassian) · **180** / **140** on `main` |
 | Entry batch queue | [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) | +6 cloud MCP YAML verified; **land @ 01:40Z** (not on `main` yet) |
 | Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | Short discussion; **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |

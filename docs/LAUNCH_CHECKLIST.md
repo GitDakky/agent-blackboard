@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T00:41:55Z` (timer @ **00:40Z**) · **180** entries · **140** tracked repos · **45↑** / **3↓** / **86→** / **6 new** vs `2026-12-13T00:11:37Z` snapshot.
 
-**Last lever (@ 00:40Z):** **+6 entry batch** (K8s, MongoDB, Grafana, Terraform, Datadog, Atlassian MCP) from [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR count sync @ **180** / **140** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** PH/HN/Dev.to/BetaList dup (00:20Z) · **no** Glama/Smithery/Reddit dup (00:30Z) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 00:50Z):** [`HACKER_NEWS.md`](HACKER_NEWS.md) / [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) / [`DEVTO.md`](DEVTO.md) / [`BETA_LIST.md`](BETA_LIST.md) + [`SHARE.md`](SHARE.md) + optional [`MASTODON.md`](MASTODON.md) / [`THREADS.md`](THREADS.md) / [`TIKTOK.md`](TIKTOK.md) / [`INSTAGRAM.md`](INSTAGRAM.md) @ **180** / **140** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** entry batch (queue **01:40Z**) · **no** awesome dup (00:30Z) · **no** metrics refresh (<28m) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 00:40Z):** **+6 entry batch** (K8s, MongoDB, Grafana, Terraform, Datadog, Atlassian MCP) from [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR count sync @ **180** / **140** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** PH/HN/Dev.to/BetaList dup (00:20Z) · **no** Glama/Smithery/Reddit dup (00:30Z) · **no** STARS_HISTORY row (stars unchanged).
 
 **Queued (@ 01:40Z):** [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) → **186** tools (**146** tracked).
 
