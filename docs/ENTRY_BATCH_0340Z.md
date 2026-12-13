@@ -1,12 +1,12 @@
-# Entry batch prep — land @ 2026-12-13T03:40Z
+# Entry batch — landed @ 2026-12-13T03:40Z
 
-**Prepared:** 2026-12-13T02:30Z (timer `github-1m-stars`) · **Do not merge** until **03:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — assumes [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) landed @ **02:40Z**: **192** tools, **152** tracked; post-land: **198** / **158**.
+**Landed:** 2026-12-13T03:40Z (timer `github-1m-stars`) · **`main`** post-land **198** tools (**158** tracked) · metrics **`2026-12-13T03:42:13Z`**.
 
-**Verified:** `github` slugs checked against `data/entries.yaml`, [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md), [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md), and [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) (landed @ **02:40Z**) — **no duplicate** `id` or `github` values (re-checked **2026-12-13T02:30Z** · **finalized 2026-12-13T03:00Z** · **re-finalized 2026-12-13T03:20Z** (timer `github-1m-stars`): `netlify/netlify-mcp`, `auth0/auth0-mcp-server`, `dbt-labs/dbt-mcp`, `launchdarkly/mcp-server`, `newrelic/mcp-server`, `twilio-labs/mcp` all **200**; batch **ready to land** @ **03:40Z**).
+**Prepared:** 2026-12-13T02:30Z · **Verified** slugs deduped against `data/entries.yaml`, [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md), [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md), and [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) (re-checked **2026-12-13T03:20Z**).
 
 **On land:** append YAML below to end of `data/entries.yaml`, run `scripts/refresh-metrics.sh` && `scripts/generate-readme.py`, sync awesome PR counts → **198** tools (**158** tracked).
 
-## Append to `data/entries.yaml`
+## Appended to `data/entries.yaml`
 
 ```yaml
   # --- Batch @ 2026-12-13T03:40Z (timer github-1m-stars) ---
