@@ -1,6 +1,6 @@
 # Hashnode — Awesome AI Coding (article draft)
 
-**Refreshed:** 2026-12-13T04:50Z (timer `github-1m-stars`) · **204** tools · **164** tracked repos · metrics `2026-12-13T04:42:05Z` (**28↑** / **3↓** / **127→**). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · Dev.to sibling: [`DEVTO.md`](DEVTO.md) · [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) landed **02:40Z** · next queue **04:40Z** [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md).
+**Refreshed:** 2026-12-13T05:20Z (timer `github-1m-stars`) · **204** tools · **164** tracked repos · metrics `2026-12-13T05:12:00Z` (**28↑** / **3↓** / **127→**). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · Dev.to sibling: [`DEVTO.md`](DEVTO.md) · [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) landed **02:40Z** · next queue **04:40Z** [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md).
 
 ## Pre-flight
 
