@@ -1,6 +1,6 @@
 # Newsletter / Substack — Awesome AI Coding (draft issue)
 
-**Refreshed:** 2026-12-13T01:30Z (timer `github-1m-stars`) · **180** tools · **140** tracked repos · metrics `2026-12-13T01:11:55Z` (**23↑** / **5↓** / **112→**). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · social short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-13T02:30Z (timer `github-1m-stars`) · **186** tools · **146** tracked repos · metrics `2026-12-13T02:11:53Z` (**27↑** / **6↓** / **113→**). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · social short copy: [`SHARE.md`](SHARE.md).
 
 ## When to send
 
@@ -11,7 +11,7 @@
 ## Subject lines (A/B)
 
 - `The AI coding install list I regenerate from GitHub stars`
-- `180 tools I actually bookmark for Cursor, MCP, and agents (CC0)`
+- `186 tools I actually bookmark for Cursor, MCP, and agents (CC0)`
 - `Stop reinstalling your AI dev stack from memory`
 
 ## Issue outline
