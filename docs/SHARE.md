@@ -1,6 +1,6 @@
 # Launch copy — Awesome AI Coding
 
-**Refreshed:** 2026-12-13T01:40Z (timer `github-1m-stars`) — **186** tools (**146** tracked); metrics `2026-12-13T01:41:54Z`; **24↑** / **3↓** / **113→** / **6 new** on tracked OSS vs `01:11:55Z` refresh; next queue [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) **02:40Z**; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
+**Refreshed:** 2026-12-13T02:40Z (timer `github-1m-stars`) — **192** tools (**152** tracked); metrics `2026-12-13T02:42:06Z`; **25↑** / **2↓** / **119→** / **6 new** on tracked OSS vs `02:11:53Z` refresh; next queue [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) **03:40Z**; ready after About fix ([`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md)).
 
 **All docs map:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **Blockers:** [`LAUNCH_BLOCKERS.md`](LAUNCH_BLOCKERS.md) · **Master checklist:** [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · **Full HN draft:** [`HACKER_NEWS.md`](HACKER_NEWS.md)
 
@@ -11,7 +11,7 @@ Use after temporal **Awesome AI Coding** is on `main` (current: `agent-blackboar
 ## Hacker News
 
 **Title (Show HN):**  
-`Show HN: Awesome AI Coding – 186 curated MCP, Cursor, and agent tools (CC0)`  
+`Show HN: Awesome AI Coding – 192 curated MCP, Cursor, and agent tools (CC0)`  
 (alt titles in [`HACKER_NEWS.md`](HACKER_NEWS.md))
 
 **URL:**  

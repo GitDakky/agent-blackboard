@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T02:30Z · Timer `github-1m-stars` (**186** / **146** on `main`; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) landed · [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue **02:40Z** · [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) queue **03:40Z**; metrics `2026-12-13T02:11:53Z`)
+**Updated:** 2026-12-13T02:40Z · Timer `github-1m-stars` (**192** / **152** on `main`; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) + [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) landed · [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) queue **03:40Z**; metrics `2026-12-13T02:42:06Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
