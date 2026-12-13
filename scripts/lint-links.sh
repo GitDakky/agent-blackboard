@@ -38,12 +38,32 @@ github_api_status() {
     "https://api.github.com/repos/${owner}/${repo}" 2>/dev/null || echo "000"
 }
 
+fetch_code() {
+  local u="$1"
+  curl -o /dev/null -s -w "%{http_code}" -L --max-time 20 \
+    -A "Mozilla/5.0 (compatible; awesome-ai-coding-link-check/1.0; +https://github.com/GitDakky/agent-blackboard)" \
+    "$u" 2>/dev/null || echo "000"
+}
+
 check_url() {
   local u="$1"
   local code
-  code=$(curl -o /dev/null -s -w "%{http_code}" -L --max-time 20 \
-    -A "Mozilla/5.0 (compatible; awesome-ai-coding-link-check/1.0; +https://github.com/GitDakky/agent-blackboard)" \
-    "$u" 2>/dev/null || echo "000")
+  code=$(fetch_code "$u")
+  # Transient upstream 5xx (seen: glama.ai/mcp/servers) — one retry before fail
+  if [[ "$code" =~ ^5 ]]; then
+    sleep 2
+    local retry
+    retry=$(fetch_code "$u")
+    if [[ "$retry" =~ ^[23] ]] || [[ "$retry" == "429" ]]; then
+      echo "OK ${retry} (retry after ${code}) $u"
+      return 0
+    fi
+    if [[ "$retry" =~ ^5 ]]; then
+      echo "WARN ${retry} (transient 5xx) $u"
+      return 0
+    fi
+    code="$retry"
+  fi
 
   # npm package pages often 403 bots; registry metadata is authoritative
   if [[ "$u" =~ ^https://www\.npmjs\.com/package/(.+)$ ]]; then
