@@ -1384,3 +1384,47 @@ entries:
     github: atlassian/atlassian-mcp-server
     description: Official remote MCP for Jira, Confluence, and Bitbucket — search and update work via OAuth from Cursor/Claude.
     added: 2026-12-13
+
+  # --- Batch @ 2026-12-13T01:40Z (timer github-1m-stars) ---
+  - id: aws-mcp
+    name: AWS MCP
+    category: mcp_servers
+    link: https://github.com/awslabs/mcp
+    github: awslabs/mcp
+    description: Official AWS MCP servers — documentation, CDK, Terraform patterns, and cloud ops from coding agents.
+    added: 2026-12-13
+  - id: azure-mcp
+    name: Azure MCP
+    category: mcp_servers
+    link: https://github.com/Azure/azure-mcp
+    github: Azure/azure-mcp
+    description: Microsoft Azure MCP — subscription resources, diagnostics, and deployment context for IDE agents.
+    added: 2026-12-13
+  - id: snowflake-mcp
+    name: Snowflake MCP
+    category: mcp_servers
+    link: https://github.com/Snowflake-Labs/mcp
+    github: Snowflake-Labs/mcp
+    description: Snowflake Labs MCP — query warehouses, run SQL, and inspect schemas from agent sessions.
+    added: 2026-12-13
+  - id: elasticsearch-mcp
+    name: Elasticsearch MCP
+    category: mcp_servers
+    link: https://github.com/elastic/mcp-server-elasticsearch
+    github: elastic/mcp-server-elasticsearch
+    description: Official Elastic MCP — search indices, run ES|QL, and debug observability stacks from agents.
+    added: 2026-12-13
+  - id: google-mcp-toolbox
+    name: Google MCP Toolbox for Databases
+    category: mcp_servers
+    link: https://github.com/googleapis/mcp-toolbox
+    github: googleapis/mcp-toolbox
+    description: Open-source MCP server for AlloyDB, Cloud SQL, Spanner, and other Google Cloud databases.
+    added: 2026-12-13
+  - id: microsoft-mcp
+    name: Microsoft MCP catalog
+    category: mcp_servers
+    link: https://github.com/microsoft/mcp
+    github: microsoft/mcp
+    description: Official Microsoft MCP server index — Graph, Fabric, and data-plane tools for Copilot and IDE clients.
+    added: 2026-12-13
