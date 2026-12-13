@@ -1,6 +1,6 @@
 # PR draft — PatrickJS/awesome-cursorrules
 
-**Refreshed:** 2026-12-13T02:40Z (timer `github-1m-stars` — post [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) land)
+**Refreshed:** 2026-12-13T03:30Z (timer `github-1m-stars` — **`main`** @ **`4d21c95`**, **192** / **152**; sync to **198** / **158** after [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) land @ **03:40Z**)
 
 **Why:** Rules/Cursor users overlap this list (MCP, memory, agents). **~41k★** on awesome-cursorrules = high-intent distribution.
 
