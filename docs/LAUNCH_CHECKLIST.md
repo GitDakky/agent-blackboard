@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T03:42:13Z` (timer @ **03:40Z**) · **198** entries · **158** tracked repos · **30↑** / **0↓** / **122→** / **6 new** vs `2026-12-13T03:12:00Z` refresh.
 
-**Last lever (@ 03:50Z):** sync all distro paste docs → **198** / **158** (metrics `2026-12-13T03:42:13Z`) on `DISTRO_INDEX` / social paste set / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **04:40Z** [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md)) · **no** entry/metrics dup (03:40Z) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 04:00Z):** re-finalize [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md) slugs + prep [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) (**06:15 UTC** cron) + `DISTRO_INDEX` / `LAUNCH_BLOCKERS` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** distro dup (03:50Z) · **no** `entries.yaml` land (< **04:40Z**) · **no** metrics refresh (~18m since `03:42:13Z`) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 03:50Z):** sync all distro paste docs → **198** / **158** (metrics `2026-12-13T03:42:13Z`) on `DISTRO_INDEX` / social paste set / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **04:40Z** [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md)) · **no** entry/metrics dup (03:40Z) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 03:40Z):** land [`ENTRY_BATCH_0340Z.md`](ENTRY_BATCH_0340Z.md) (+6 Netlify/Auth0/dbt/LaunchDarkly/New Relic/Twilio MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR count sync @ **198** / **158** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) — **no** awesome dup (03:30Z) · **no** metrics-only dup (03:10Z) · **no** STARS_HISTORY row (stars unchanged).
 
