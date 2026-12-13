@@ -32,6 +32,8 @@ python3 scripts/generate-readme.py
 The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-metrics.yml) runs on a **cron** schedule (**06:15 UTC** daily), executes the scripts above, and opens a commit on `main` when metrics change.
 
 ### UTC day verification (timer `github-1m-stars`)
+**10:20Z verification:** `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T10:22:12Z`** (>38m since `2026-12-13T09:42:35Z`) · **234** / **194** · **trends:** **33↑** / **3↓** / **158→** / **0 new** vs `2026-12-13T09:42:35Z` · **no** `entries.yaml` land (< **10:40Z**).
+
 **09:40Z verification:** land [`ENTRY_BATCH_0940Z.md`](docs/ENTRY_BATCH_0940Z.md) + `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T09:42:35Z`** (>28m since `2026-12-13T09:12:02Z`) · **234** / **194** · **trends:** **32↑** / **8↓** / **148→** / **6 new** vs `2026-12-13T09:12:02Z`.
 
 **09:10Z verification:** `refresh-metrics.sh` + `generate-readme.py` @ **`2026-12-13T09:12:02Z`** (>28m since `2026-12-13T08:42:19Z`) · **228** / **188** · **trends:** **32↑** / **1↓** / **155→** / **0 new** vs `2026-12-13T08:42:19Z` · **no** `entries.yaml` land (< **09:40Z**).
@@ -49,10 +51,10 @@ The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-met
 |-------|--------|
 | **2026-12-13** cron | **06:15 UTC** — **missed** (0 runs; workflow broken — see fix above) |
 | **Next cron** | **2026-12-14 06:15 UTC** after workflow fix on `main` |
-| Latest `data/metrics.json` stamp | `2026-12-13T09:12:02Z` (timer **09:10Z**) |
+| Latest `data/metrics.json` stamp | `2026-12-13T10:22:12Z` (timer **10:20Z**) |
 | Latest snapshot file | `data/metrics/snapshots/2026-12-13.json` |
 | `2026-12-12.json` snapshot | Retained for day-over-day trends |
-| Manual refresh spacing | Refreshed `2026-12-13T09:12:02Z` @ timer **09:10Z** · skip dup until ~**09:42Z** (**<30m**) |
+| Manual refresh spacing | Refreshed `2026-12-13T10:22:12Z` @ timer **10:20Z** · skip dup until ~**10:52Z** (**<30m**) |
 | Owner early run | GitHub **Actions → Daily metrics → Run workflow** (`workflow_dispatch` on `main`) |
 
 ## Adding an entry
