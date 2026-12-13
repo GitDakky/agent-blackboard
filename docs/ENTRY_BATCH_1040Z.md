@@ -1,8 +1,8 @@
 # Entry batch prep — land @ 2026-12-13T10:40Z
 
-**Prepared:** 2026-12-13T09:00Z · **finalized** 2026-12-13T09:30Z · **re-finalized** 2026-12-13T10:00Z (timer `github-1m-stars`) · **Do not merge** until **10:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — assumes [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) landed @ **09:40Z**: **234** tools, **194** tracked; post-land: **240** / **200**.
+**Prepared:** 2026-12-13T09:00Z · **finalized** 2026-12-13T09:30Z · **re-finalized** 2026-12-13T10:00Z · **re-finalized** 2026-12-13T10:20Z (timer `github-1m-stars`) · **Do not merge** until **10:40Z** ([`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md)) — assumes [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) landed @ **09:40Z**: **234** tools, **194** tracked; post-land: **240** / **200**.
 
-**Verified:** `github` slugs checked against `data/entries.yaml`, prior entry batch docs through [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) (landed **09:40Z**) — **no duplicate** `id` or `github` values (re-finalized **2026-12-13T10:00Z**: `elevenlabs/elevenlabs-mcp`, `docker/mcp-registry`, `sanity-io/sanity-mcp-server`, `supadata-ai/mcp`, `qdrant/mcp-server-qdrant`, `chroma-core/chroma-mcp` all **200**; batch **ready to land** @ **10:40Z** on `main` @ **`d33109c`**)
+**Verified:** `github` slugs checked against `data/entries.yaml`, prior entry batch docs through [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) (landed **09:40Z**) — **no duplicate** `id` or `github` values (re-finalized **2026-12-13T10:20Z**: `elevenlabs/elevenlabs-mcp`, `docker/mcp-registry`, `sanity-io/sanity-mcp-server`, `supadata-ai/mcp`, `qdrant/mcp-server-qdrant`, `chroma-core/chroma-mcp` all **200**; metrics `2026-12-13T10:22:12Z`; batch **ready to land** @ **10:40Z** on `main` @ **`22387ef`**)
 
 **On land:** append YAML below to end of `data/entries.yaml`, run `scripts/refresh-metrics.sh` && `scripts/generate-readme.py`, sync awesome PR counts → **240** tools (**200** tracked).
 
