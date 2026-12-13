@@ -1776,3 +1776,46 @@ entries:
     github: run-llama/mcp-server-llamacloud
     description: LlamaCloud MCP — managed parse, index, and retrieve pipelines for document RAG in coding agents.
     added: 2026-12-13
+  # --- Batch @ 2026-12-13T10:40Z (timer github-1m-stars) ---
+  - id: elevenlabs-mcp
+    name: ElevenLabs MCP
+    category: mcp_servers
+    link: https://github.com/elevenlabs/elevenlabs-mcp
+    github: elevenlabs/elevenlabs-mcp
+    description: Official ElevenLabs MCP — voices, text-to-speech, and dubbing tools for multimodal coding agents.
+    added: 2026-12-13
+  - id: docker-mcp-registry
+    name: Docker MCP Registry
+    category: mcp_servers
+    link: https://github.com/docker/mcp-registry
+    github: docker/mcp-registry
+    description: Docker MCP Registry — discover, pull, and wire containerized MCP servers for local agent stacks.
+    added: 2026-12-13
+  - id: sanity-mcp
+    name: Sanity MCP Server
+    category: mcp_servers
+    link: https://github.com/sanity-io/sanity-mcp-server
+    github: sanity-io/sanity-mcp-server
+    description: Official Sanity MCP — GROQ queries, schema, and content mutations for headless CMS agent workflows.
+    added: 2026-12-13
+  - id: supadata-mcp
+    name: Supadata MCP
+    category: mcp_servers
+    link: https://github.com/supadata-ai/mcp
+    github: supadata-ai/mcp
+    description: Supadata MCP — YouTube, web, and transcript extract APIs for research-heavy coding agents.
+    added: 2026-12-13
+  - id: qdrant-mcp-server
+    name: Qdrant MCP Server
+    category: mcp_servers
+    link: https://github.com/qdrant/mcp-server-qdrant
+    github: qdrant/mcp-server-qdrant
+    description: Official Qdrant MCP — vector collections, upsert, and similarity search for RAG agent loops.
+    added: 2026-12-13
+  - id: chroma-mcp
+    name: Chroma MCP
+    category: mcp_servers
+    link: https://github.com/chroma-core/chroma-mcp
+    github: chroma-core/chroma-mcp
+    description: Official Chroma MCP — embed, index, and query local or hosted vector stores from IDE agents.
+    added: 2026-12-13
