@@ -1,6 +1,6 @@
 # Instagram — Awesome AI Coding (feed + Reels draft)
 
-**Refreshed:** 2026-12-13T00:50Z (timer `github-1m-stars`) · **180** tools (**140** tracked); metrics `2026-12-13T00:41:55Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · Threads twin: [`THREADS.md`](THREADS.md).
+**Refreshed:** 2026-12-13T01:50Z (timer `github-1m-stars`) · **186** tools (**146** tracked); metrics `2026-12-13T01:41:54Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · Threads twin: [`THREADS.md`](THREADS.md).
 
 ## Pre-flight
 
@@ -21,7 +21,7 @@
 
 ## Single image post caption
 
-> Fresh laptop season? I turned my repeat AI dev install list into an open repo — **180** tools (**140** tracked), `entries.yaml` source of truth, README + leaderboard generated from GitHub stars.
+> Fresh laptop season? I turned my repeat AI dev install list into an open repo — **186** tools (**146** tracked), `entries.yaml` source of truth, README + leaderboard generated from GitHub stars.
 >
 > CC0 · not a star brigade · PRs welcome.
 >

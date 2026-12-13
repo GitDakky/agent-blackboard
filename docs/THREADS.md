@@ -1,6 +1,6 @@
 # Threads (Meta) — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-13T00:50Z (timer `github-1m-stars`) · **180** tools (**140** tracked); metrics `2026-12-13T00:41:55Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-13T01:50Z (timer `github-1m-stars`) · **186** tools (**146** tracked); metrics `2026-12-13T01:41:54Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 
@@ -29,7 +29,7 @@
 ## Reply thread (optional, max 2 follow-ups)
 
 1. What problem: same MCP/agent stack on every machine migrate.
-2. What’s inside: editors, MCPs, frameworks, rules patterns — **180** rows (**140** tracked), metrics `2026-12-13T00:41:55Z`.
+2. What’s inside: editors, MCPs, frameworks, rules patterns — **186** rows (**146** tracked), metrics `2026-12-13T01:41:54Z`.
 
 ## Media
 
