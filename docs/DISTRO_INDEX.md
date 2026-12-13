@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T10:30Z · Timer `github-1m-stars` (**234** / **194** on `main` @ **`a536f03`**; [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) **landed** **09:40Z**; metrics `2026-12-13T10:22:12Z`; awesome sync @ **10:30Z** · [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) land **10:40Z** — re-finalized **10:20Z** · [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) **finalized** **11:40Z** (land **11:40Z**) — external distro **blocked** — About `topics: []`)
+**Updated:** 2026-12-13T10:40Z · Timer `github-1m-stars` (**240** / **200**; [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) **landed** **10:40Z**; metrics `2026-12-13T10:42:22Z`; awesome sync @ **10:40Z** · [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) **finalized** **11:40Z** (land **11:40Z**) — external distro **blocked** — About `topics: []`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -21,7 +21,7 @@ Do **not** open awesome-list PRs or Show HN until About matches the README pitch
 
 ## Awesome-list PRs (Phase 1)
 
-Polished as a set @ **19:50Z**; count synced @ **08:50Z** — social paste set cites **234** tools (**194** tracked) on `main`; open after About fix.
+Polished as a set @ **19:50Z**; count synced @ **10:40Z** — social paste set cites **240** tools (**200** tracked) on `main`; open after About fix.
 
 | Audience | Target repo | Paste doc |
 |----------|-------------|-----------|
@@ -49,7 +49,7 @@ Polished as a set @ **19:50Z**; count synced @ **08:50Z** — social paste set c
 | Entry batch (landed) | [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) | +6 Vercel/Postman/Figma/Fly/Shopify MCP · **222** / **182** @ **07:40Z** |
 | Entry batch (landed) | [`ENTRY_BATCH_0840Z.md`](ENTRY_BATCH_0840Z.md) | +6 Keep/GitGuardian/Mem0/E2B/Tavily/Browserless MCP · **228** / **188** @ **08:40Z** |
 | Entry batch (landed) | [`ENTRY_BATCH_0940Z.md`](ENTRY_BATCH_0940Z.md) | +6 Pinecone/Langfuse/Square/Confluent/Brave/LlamaCloud MCP · **234** / **194** @ **09:40Z** |
-| Entry batch (prepped) | [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) | +6 ElevenLabs/Docker Registry/Sanity/Supadata/Qdrant/Chroma MCP · land **10:40Z** → **240** / **200** |
+| Entry batch (landed) | [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) | +6 ElevenLabs/Docker Registry/Sanity/Supadata/Qdrant/Chroma MCP · **240** / **200** @ **10:40Z** |
 | Entry batch (prepped) | [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) | +6 Milvus/Weaviate/PostHog/Deepgram/Tinybird/Axiom MCP · land **11:40Z** → **246** / **206** |
 | Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | **234**-tool discussion draft (09:50Z sync); **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **234**-tool article draft (09:50Z sync); **≥48h** vs Dev.to if different canonical |

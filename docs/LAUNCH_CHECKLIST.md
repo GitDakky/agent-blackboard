@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T10:22:12Z` (timer @ **10:20Z**) · **234** entries · **194** tracked repos · **33↑** / **3↓** / **158→** / **0 new** vs `2026-12-13T09:42:35Z` refresh.
+**Last metrics refresh:** `2026-12-13T10:42:22Z` (timer @ **10:40Z**) · **240** entries · **200** tracked repos · **27↑** / **3↓** / **164→** / **6 new** vs `2026-12-13T10:22:12Z` refresh.
 
-**Last lever (@ 10:30Z):** all four `AWESOME_*_PR.md` @ **234** / **194** (metrics `2026-12-13T10:22:12Z`) + finalize [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (10:20Z) · **no** awesome dup (09:40Z) · **no** metrics refresh (~8m · skip 10:20 dup) · **no** `entries.yaml` land (< **10:40Z**) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 10:40Z):** land [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) + `refresh-metrics.sh` + `generate-readme.py` + all four `AWESOME_*_PR.md` + `SHARE` @ **240** / **200** + status chain — **no** distro dup (10:30Z) · **no** awesome dup (10:30Z stale counts) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 10:30Z):** all four `AWESOME_*_PR.md` @ **234** / **194** (metrics `2026-12-13T10:22:12Z`) + finalize [`ENTRY_BATCH_1140Z.md`](ENTRY_BATCH_1140Z.md) + status chain — **no** distro dup (10:20Z) · **no** awesome dup (09:40Z) · **no** metrics refresh (~8m · skip 10:20 dup) · **no** `entries.yaml` land (< **10:40Z**) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 10:20Z):** `refresh-metrics.sh` + `generate-readme.py` + sync all distro paste @ **234** / **194** + re-finalize [`ENTRY_BATCH_1040Z.md`](ENTRY_BATCH_1040Z.md) + status chain — **no** distro dup (10:10Z skip) · **no** `entries.yaml` land (< **10:40Z**) · **no** STARS_HISTORY row (stars unchanged).
 
