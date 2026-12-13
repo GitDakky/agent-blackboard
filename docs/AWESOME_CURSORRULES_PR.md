@@ -1,6 +1,6 @@
 # PR draft — PatrickJS/awesome-cursorrules
 
-**Refreshed:** 2026-12-13T09:40Z (timer `github-1m-stars` — **`main`** @ **`7bb29c8`**, **234** / **194**; metrics `2026-12-13T09:42:35Z`)
+**Refreshed:** 2026-12-13T09:40Z (timer `github-1m-stars` — **`main`** @ **`7bb29c8`**, **234** / **194**; metrics `2026-12-13T10:22:12Z`)
 
 **Why:** Rules/Cursor users overlap this list (MCP, memory, agents). **~41k★** on awesome-cursorrules = high-intent distribution.
 
