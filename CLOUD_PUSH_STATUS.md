@@ -4,22 +4,17 @@
 |------|--------|
 | **GitDakky `main`** | **Temporal list** — **210** tools, **170** tracked repos *(see latest timer SHA below)* |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
-| **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T06:22:24Z` |
+| **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T06:42:19Z` |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
 | **`git push` (VM)** | **403** — `cursor[bot]` (`GITHUB_TOKEN` / `GITDAKKY_GITHUB_PAT` **unset** in agent shell) |
 | **Actual write path** | **GitHub MCP** `push_files` as **GitDakky** |
 | **Rename** | User: **Settings → General → `awesome-ai-coding`** + description/topics (`RENAME_AND_SHIP.md`; API PATCH **403** on integration) |
 
-## Timer `github-1m-stars` @ 2026-12-13T06:30Z
-
-- **Verified:** `main` @ **`d57a1ea`** — **210** tools, **170** tracked, stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); metrics `2026-12-13T06:22:24Z` (**skip** refresh — **06:20Z** dup); **daily-metrics** fix **`51f9290`** on `main` · **next cron 2026-12-14 06:15 UTC**; [`ENTRY_BATCH_0640Z.md`](docs/ENTRY_BATCH_0640Z.md) land **06:40Z** — **no** `entries.yaml` change; **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`).
-- **Action:** all four `AWESOME_*_PR.md` @ **210**/**170** + re-finalize `ENTRY_BATCH_0640Z` + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** metrics refresh (06:20Z dup) · **no** `entries.yaml` land (< **06:40Z**) · **no** STARS_HISTORY row (stars unchanged) → MCP GitDakky *(this push)* · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`**.
-
 ## Timer `github-1m-stars` @ 2026-12-13T06:25Z (bc-9e7b04ba follow-up)
 
 - **Verified:** `main` @ **`3633fc9`** (pre-fix) — workflow **451200114** on `main`: cron **`15 6 * * *`** (**06:15 UTC**), `workflow_dispatch`, `contents: write` — **0** runs @ **06:15 UTC**; metrics `2026-12-13T06:22:24Z` (manual @ **06:20Z**).
 - **Broken:** `.github/workflows/daily-metrics.yml` used nonexistent **`cli/cli-action@v2`**; `refresh-metrics.sh` needs **`GH_TOKEN`** for `gh api` in CI.
-- **Action:** fix `daily-metrics.yml` + [`DAILY_REFRESH.md`](DAILY_REFRESH.md) / [`docs/ISSUE_12_STATUS.md`](docs/ISSUE_12_STATUS.md) / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **06:40Z**) · **no** ENTRY_BATCH_0640Z early · **next cron 2026-12-14 06:15 UTC** → MCP GitDakky **`51f9290`** (workflow) · **`46f8b64`** (docs) · CG-Labs mirror **`cursor/agent-blackboard-temporal-5f07`**.
+- **Action:** fix `daily-metrics.yml` + [`DAILY_REFRESH.md`](DAILY_REFRESH.md) / [`docs/ISSUE_12_STATUS.md`](docs/ISSUE_12_STATUS.md) / `CLOUD_PUSH_STATUS` — **no** `entries.yaml` land (< **06:40Z**) · **no** ENTRY_BATCH_0640Z early · **next cron 2026-12-14 06:15 UTC** → MCP GitDakky *(this push)* · CG-Labs mirror **`cursor/agent-blackboard-temporal-5f07`**.
 
 ## Timer `github-1m-stars` @ 2026-12-13T06:20Z
 
