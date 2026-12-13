@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T05:42:32Z` (timer @ **05:40Z**) · **210** entries · **170** tracked repos · **38↑** / **3↓** / **123→** / **6 new** vs `2026-12-13T05:12:00Z` refresh.
 
-**Last lever (@ 05:40Z):** land [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) (+6 Okta/HuggingFace/CrowdStrike/JetBrains/PlanetScale/Upstash MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync @ **210** / **170** + status chain — **no** awesome dup (05:30Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **38↑** / **3↓** / **123→** / **6 new** vs `2026-12-13T05:12:00Z`.
+**Last lever (@ 05:50Z):** sync all distro paste docs → **210** / **170** (metrics `2026-12-13T05:42:32Z`) + API verify [`HACKER_NEWS.md`](HACKER_NEWS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** entry/metrics dup (05:40Z land) · **no** `entries.yaml` land (**[`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md)** **06:40Z**) · **no** metrics refresh (**<30m** · 05:42Z) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 05:40Z):** land [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) (+6 Okta/HuggingFace/CrowdStrike/JetBrains/PlanetScale/Upstash MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync @ **210** / **170** + status chain — **no** awesome dup (05:30Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** **38↑** / **3↓** / **123→** / **6 new** vs `2026-12-13T05:12:00Z`.
 
 **Prior (@ 05:30Z):** all four `AWESOME_*_PR.md` @ **204** / **164** (metrics `2026-12-13T05:12:00Z`) + finalize [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) (**06:15 UTC** `daily-metrics.yml`) + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (05:20Z) · **no** `entries.yaml` land (< **05:40Z** [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md)) · **no** metrics refresh (~18m · 05:10Z dup) · **no** STARS_HISTORY row (stars unchanged).
 
