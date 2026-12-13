@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T00:10Z · Timer `github-1m-stars` (**2026-12-13** metrics refresh + README/`LEADERBOARD`; metrics `2026-12-13T00:11:37Z` · **27↑** / **3↓** / **104→**)
+**Updated:** 2026-12-13T00:20Z · Timer `github-1m-stars` (PH/Dev.to/BetaList/HN @ **174** / **134**; [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) prep; metrics `2026-12-13T00:11:37Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -36,9 +36,10 @@ Polished as a set @ **19:50Z**; count synced @ **23:40Z** — all four cite **17
 |---------|-----|------------------|
 | Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | **174**-tool titles + first comment ([`SHARE.md`](SHARE.md)); Tue–Thu AM US ET; **after** About fix |
 | Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | **174**-tool titles + comment; ≥24h between subs; **after** About fix |
-| Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **168**-tool maker draft (22:30Z; re-polish when PH cadence allows); after About fix; **≥24h** vs duplicate Show HN hook |
-| BetaList | [`BETA_LIST.md`](BETA_LIST.md) | **168**-tool submit draft (23:00Z); after About fix; **≥24h** vs duplicate PH/HN hook |
-| Dev.to | [`DEVTO.md`](DEVTO.md) | Canonical URL + tags |
+| Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **174**-tool maker draft (00:20Z); after About fix; **≥24h** vs duplicate Show HN hook |
+| BetaList | [`BETA_LIST.md`](BETA_LIST.md) | **174**-tool submit draft (00:20Z); after About fix; **≥24h** vs duplicate PH/HN hook |
+| Dev.to | [`DEVTO.md`](DEVTO.md) | **174**-tool article draft (00:20Z); canonical URL + tags |
+| Entry batch prep | [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) | +6 MCP YAML verified; **land @ 00:40Z** (not on `main` yet) |
 | Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | Short discussion; **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **174**-tool article draft (00:00Z); **≥48h** vs Dev.to if different canonical |
 | Hashnode | [`HASHNODE.md`](HASHNODE.md) | **174**-tool article draft (23:50Z); one canonical across trilogy |
