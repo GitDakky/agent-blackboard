@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T04:11:42Z` (timer @ **04:10Z**) · **198** entries · **158** tracked repos · **28↑** / **3↓** / **127→** / **0 new** vs `2026-12-13T03:42:13Z` refresh.
+**Last metrics refresh:** `2026-12-13T04:42:05Z` (timer @ **04:40Z**) · **204** entries · **164** tracked repos · **30↑** / **2↓** / **126→** / **6 new** vs `2026-12-13T04:11:42Z` refresh.
 
-**Last lever (@ 04:30Z):** all four `AWESOME_*_PR.md` @ **198** / **158** + re-finalize [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) slugs + status chain — **no** `entries.yaml` land (< **04:40Z** [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md)) · **no** distro dup (04:20Z) · **no** metrics refresh (~18m since `04:11:42Z`) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 04:40Z):** land [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md) (+6 Heroku/DO/HubSpot/Salesforce/monday/Zapier MCP) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR sync @ **204** / **164** + status chain — **no** awesome dup (04:30Z) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 04:30Z):** all four `AWESOME_*_PR.md` @ **198** / **158** + re-finalize [`ENTRY_BATCH_0540Z.md`](ENTRY_BATCH_0540Z.md) slugs + status chain — **no** `entries.yaml` land (< **04:40Z** [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md)) · **no** distro dup (04:20Z) · **no** metrics refresh (~18m since `04:11:42Z`) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 04:20Z):** re-finalize [`ENTRY_BATCH_0440Z.md`](ENTRY_BATCH_0440Z.md) slugs + sync distro paste timestamps → **198** / **158** (`2026-12-13T04:11:42Z`) + status chain — **no** `entries.yaml` land (< **04:40Z**) · **no** metrics refresh (04:10Z dup · ~9m since `04:11:42Z`) · **no** STARS_HISTORY row (stars unchanged).
 
