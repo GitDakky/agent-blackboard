@@ -1,6 +1,6 @@
 # TikTok — Awesome AI Coding (short-video draft)
 
-**Refreshed:** 2026-12-13T09:50Z (timer `github-1m-stars`) · **234** tools (**194** tracked); metrics `2026-12-13T09:42:35Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
+**Refreshed:** 2026-12-13T10:20Z (timer `github-1m-stars`) · **234** tools (**194** tracked); metrics `2026-12-13T10:22:12Z`. Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · short copy: [`SHARE.md`](SHARE.md).
 
 ## Pre-flight
 
@@ -29,7 +29,7 @@
 **With context (≤2200 chars):**
 
 > I kept rebuilding the same AI dev stack on every machine migrate, so the list lives in one repo:
-> editors, MCPs, agent frameworks, memory patterns — **234** rows (**194** tracked), metrics `2026-12-13T09:42:35Z`.
+> editors, MCPs, agent frameworks, memory patterns — **234** rows (**194** tracked), metrics `2026-12-13T10:22:12Z`.
 > Renaming to `awesome-ai-coding` soon (same stars).
 >
 > PRs welcome: one line + why it matters.
