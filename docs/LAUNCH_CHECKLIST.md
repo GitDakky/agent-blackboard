@@ -4,9 +4,11 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T14:24:10Z` (timer @ **14:20Z**) · **258** entries · **220** tracked repos · **45↑** / **3↓** / **172→** vs `2026-12-13T13:42:42Z` refresh.
+**Last metrics refresh:** `2026-12-13T14:39:59Z` (timer @ **14:40Z** land) · **264** entries · **226** tracked repos · **25↑** / **2↓** / **193→** / **6 new** vs `2026-12-13T14:24:10Z` refresh.
 
-**Last lever (@ 14:20Z):** API verify + `refresh-metrics.sh` + `generate-readme.py` + re-verify [`ENTRY_BATCH_1440Z.md`](ENTRY_BATCH_1440Z.md) (**6/6** **200**) + status chain — **no** `entries.yaml` land (**<14:38Z**) · **no** STARS_HISTORY row (stars unchanged) · next land [`ENTRY_BATCH_1440Z.md`](ENTRY_BATCH_1440Z.md) **14:40Z** (**≥14:38Z**).
+**Last lever (@ 14:40Z):** land [`ENTRY_BATCH_1440Z.md`](ENTRY_BATCH_1440Z.md) (+6 Honeycomb/Vercel MCP Handler/Mapbox/Harness/Clarity/Strands MCP) + `refresh-metrics.sh` + `generate-readme.py` + all four `AWESOME_*_PR.md` + `SHARE` @ **264** / **226** + status chain — **no** STARS_HISTORY row (stars unchanged) · next land [`ENTRY_BATCH_1540Z.md`](ENTRY_BATCH_1540Z.md) **15:40Z**.
+
+**Prior (@ 14:20Z):** API verify + `refresh-metrics.sh` + re-verify **1440Z** — **no** land (**<14:38Z**) · **no** STARS_HISTORY row.
 
 **Prior (@ 13:40Z):** land [`ENTRY_BATCH_1340Z.md`](ENTRY_BATCH_1340Z.md) (+6 Semgrep/BrowserStack/Pinecone Assistant/Cloud Run/CircleCI/Socket MCP) + `refresh-metrics.sh` + `generate-readme.py` + all four `AWESOME_*_PR.md` + `SHARE` @ **258** / **220** + status chain — **no** STARS_HISTORY row (stars unchanged).
 
