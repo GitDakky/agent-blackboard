@@ -2,7 +2,7 @@
 
 | Item | State |
 |------|--------|
-| **GitDakky `main`** | **Temporal list** @ **`60fa184`** (pre-push) — **198** tools, **158** tracked repos |
+| **GitDakky `main`** | **Temporal list** @ **`2e79a17`** — **198** tools, **158** tracked repos |
 | **raw README** | Temporal tables + `LEADERBOARD.md` · `data/entries.yaml` |
 | **Stars** | **1** · **Forks** **0** · gap **999,999** · metrics `2026-12-13T03:42:13Z` |
 | **GitHub About** | API description still *agent-blackboard* pitch (`topics: []`, PATCH **403**) — owner paste awesome-list copy per `docs/GITHUB_ABOUT.md` / `docs/LAUNCH_BLOCKERS.md` |
@@ -13,7 +13,7 @@
 ## Timer `github-1m-stars` @ 2026-12-13T03:40Z
 
 - **Verified:** `main` @ **`60fa184`** — **192** tools, **152** tracked (pre-land), stars **1**, forks **0**; About API: *Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.* (`topics: []`, `has_discussions: false`); entry batch **03:40Z** [`ENTRY_BATCH_0340Z.md`](awesome-ai-coding-ship/docs/ENTRY_BATCH_0340Z.md); metrics `2026-12-13T03:12:00Z` (~30m → refresh OK @ **`03:42:13Z`**); **LAUNCH_BLOCKERS:** external distro **SKIP** (`topics: []`).
-- **Action:** land **+6** Netlify/Auth0/dbt/LaunchDarkly/New Relic/Twilio MCP + `refresh-metrics.sh` + README/`LEADERBOARD` + awesome PR count sync @ **198** / **158** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](awesome-ai-coding-ship/DAILY_REFRESH.md) — **no** awesome dup (03:30Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** 30↑ / 0↓ / 122→ / 6 new vs `03:12:00Z` → MCP GitDakky *(pending)* · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** *(this commit)*.
+- **Action:** land **+6** Netlify/Auth0/dbt/LaunchDarkly/New Relic/Twilio MCP + `refresh-metrics.sh` + README/`LEADERBOARD` + awesome PR count sync @ **198** / **158** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / [`DAILY_REFRESH.md`](awesome-ai-coding-ship/DAILY_REFRESH.md) — **no** awesome dup (03:30Z) · **no** STARS_HISTORY row (stars unchanged) · **trends:** 30↑ / 0↓ / 122→ / 6 new vs `03:12:00Z` → MCP GitDakky **`88fa16e`** · **`8c4cd2e`** · **`b4322ea`** · **`3af16ae`** · **`8ffed45`** · **`3e4bfb9`** · **`a1f41a6`** · **`2e79a17`** · CG-Labs shell push **`cursor/agent-blackboard-temporal-5f07`** @ **`c776fe8`** (parent **`8f6bf9f`**).
 
 ## Timer `github-1m-stars` @ 2026-12-13T03:30Z
 
