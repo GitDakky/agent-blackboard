@@ -4,7 +4,7 @@
 
 **Prepared:** 2026-12-13T12:20Z (timer `github-1m-stars`) · assumes [`ENTRY_BATCH_1240Z.md`](ENTRY_BATCH_1240Z.md) **landed** @ **12:40Z**: **252** tools, **214** tracked; post-land: **258** / **220**.
 
-**Verified:** `github` slugs checked against `data/entries.yaml` — **no duplicate** `id` or `github` values (re-verified **2026-12-13T12:50Z** on `main` @ **`9027453`**, metrics `2026-12-13T12:39:59Z`; all six slugs **200** — **do not land** until **≥13:38Z** / **13:40Z**)
+**Verified:** `github` slugs checked against `data/entries.yaml` — **no duplicate** `id` or `github` values (re-verified **2026-12-13T13:00Z** on `main` @ **`2a2f74e`**, metrics `2026-12-13T12:39:59Z`; all six slugs **200** — **do not land** until **≥13:38Z** / **13:40Z**)
 
 **Next after land:** [`ENTRY_BATCH_1440Z.md`](ENTRY_BATCH_1440Z.md) @ **14:40Z**.
 
