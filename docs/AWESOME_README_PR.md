@@ -1,6 +1,6 @@
 # PR draft — sindresorhus/awesome
 
-**Refreshed:** 2026-12-13T06:40Z (timer `github-1m-stars` — **`main`** @ **`8bc71e2`** pre-land, **216** / **176** post-land; metrics `2026-12-13T06:42:19Z`)
+**Refreshed:** 2026-12-13T06:50Z (timer `github-1m-stars` — **`main`** @ **`a69e3f8`**, **216** / **176**; metrics `2026-12-13T06:42:19Z`)
 
 **When:** Prefer **after** traction (roughly **100+ stars**) and **About + rename** aligned — maintainers reject thin lists.
 
@@ -25,7 +25,7 @@ Until rename, URL may be `agent-blackboard` (same repo, same stars).
 ```markdown
 **https://github.com/GitDakky/agent-blackboard**
 
-CC0 awesome list focused on AI-assisted software development: **210** curated tools (editors, official MCPs, agent frameworks, rules/memory patterns, code-review automation). README regenerated from `data/entries.yaml` with daily GitHub star metrics and [LEADERBOARD.md](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md).
+CC0 awesome list focused on AI-assisted software development: **216** curated tools (editors, official MCPs, agent frameworks, rules/memory patterns, code-review automation). README regenerated from `data/entries.yaml` with daily GitHub star metrics and [LEADERBOARD.md](https://github.com/GitDakky/agent-blackboard/blob/main/LEADERBOARD.md).
 
 I have read the awesome list requirements and guidelines.
 ```
