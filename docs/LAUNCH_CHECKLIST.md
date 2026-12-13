@@ -4,13 +4,13 @@
 
 **Index:** [`DISTRO_INDEX.md`](DISTRO_INDEX.md) — all launch docs in one table.
 
-**Last metrics refresh:** `2026-12-13T00:11:37Z` (timer @ **00:10Z**) · **174** entries · **134** tracked repos · **27↑** / **3↓** / **104→** vs `2026-12-12` snapshot.
+**Last metrics refresh:** `2026-12-13T00:41:55Z` (timer @ **00:40Z**) · **180** entries · **140** tracked repos · **45↑** / **3↓** / **86→** / **6 new** vs `2026-12-13T00:11:37Z` snapshot.
 
-**Last lever (@ 00:30Z):** awesome PR pre-flight @ **174** / **134** + [`GLAMA.md`](GLAMA.md) / [`SMITHERY.md`](SMITHERY.md) / [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md) + [`REDDIT.md`](REDDIT.md) / [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) + [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) queue + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` — **no** `entries.yaml` land (< **00:40Z**) · **no** PH/HN/Dev.to/BetaList dup (00:20Z) · **no** metrics dup (00:10Z) · **no** STARS_HISTORY row (stars unchanged).
-
-**Next entry batch (@ 00:40Z):** land YAML from [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) → **180** tools (**140** tracked) + metrics/README regen.
+**Last lever (@ 00:40Z):** **+6 entry batch** (K8s, MongoDB, Grafana, Terraform, Datadog, Atlassian MCP) from [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) + `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) + awesome PR count sync @ **180** / **140** + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** PH/HN/Dev.to/BetaList dup (00:20Z) · **no** Glama/Smithery/Reddit dup (00:30Z) · **no** STARS_HISTORY row (stars unchanged).
 
 **Queued (@ 01:40Z):** [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) → **186** tools (**146** tracked).
+
+**Prior (@ 00:30Z):** awesome PR pre-flight @ **174** / **134** + [`GLAMA.md`](GLAMA.md) / [`SMITHERY.md`](SMITHERY.md) / [`GITHUB_SPONSORS.md`](GITHUB_SPONSORS.md) + [`REDDIT.md`](REDDIT.md) / [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) + [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) queue — **no** `entries.yaml` land (< **00:40Z**) · **no** metrics dup (00:10Z) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 00:10Z):** `refresh-metrics.sh` + README / [`LEADERBOARD.md`](../LEADERBOARD.md) (`2026-12-13` snapshot `2026-12-13.json`) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) UTC-day table + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` — **no** entry batch (23:40Z; queue **00:40Z**) · **no** social dup (00:00Z X/LI/BSKY) · **no** STARS_HISTORY row (repo stars unchanged).
 

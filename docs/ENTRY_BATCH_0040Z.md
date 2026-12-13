@@ -1,6 +1,8 @@
-# Entry batch prep — land @ 2026-12-13T00:40Z
+# Entry batch — landed @ 2026-12-13T00:40Z
 
-**Prepared:** 2026-12-13T00:20Z (timer `github-1m-stars`) · **Do not merge** until **≥1h** after **23:40Z** batch (`main` @ **`f831adc`**, **174** tools, **134** tracked).
+**Landed:** 2026-12-13T00:40Z (timer `github-1m-stars`) · **`main`** post-land **180** tools (**140** tracked) · metrics **`2026-12-13T00:41:55Z`**.
+
+**Prepared:** 2026-12-13T00:20Z · **≥1h** after **23:40Z** batch satisfied.
 
 **Verified:** `github` slugs checked against `data/entries.yaml` — **no duplicate** `id` or `github` values. All six repos are vendor-maintained MCP servers.
 
