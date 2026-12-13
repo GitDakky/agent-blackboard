@@ -1,6 +1,6 @@
 # YouTube Community — Awesome AI Coding (paste draft)
 
-**Refreshed:** 2026-12-13T08:20Z (timer `github-1m-stars`) · **222** tools · **182** tracked repos · metrics `2026-12-13T08:12:09Z` (**28↑** / **3↓** / **127→**). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **≥24h** vs Show HN / duplicate LinkedIn body.
+**Refreshed:** 2026-12-13T08:50Z (timer `github-1m-stars`) · **228** tools · **188** tracked repos · metrics `2026-12-13T08:42:19Z` (**28↑** / **3↓** / **127→**). Checklist: [`LAUNCH_CHECKLIST.md`](LAUNCH_CHECKLIST.md) · index: [`DISTRO_INDEX.md`](DISTRO_INDEX.md) · **≥24h** vs Show HN / duplicate LinkedIn body.
 
 ## Pre-flight
 
@@ -19,7 +19,7 @@
 
 > The AI coding install list I rebuild on every laptop — now one open repo (**Awesome AI Coding**).
 >
-> **222** tools · editors + MCPs + agents + rules · daily star trends · `entries.yaml` you can PR.
+> **228** tools · editors + MCPs + agents + rules · daily star trends · `entries.yaml` you can PR.
 >
 > Bookmark if useful: https://github.com/GitDakky/agent-blackboard  
 > *(Renaming to `awesome-ai-coding` soon — stars stay on the same repo.)*
