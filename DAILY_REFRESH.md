@@ -35,11 +35,11 @@ The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-met
 
 | Check | State |
 |-------|--------|
-| **2026-12-13** cron | Not fired yet at **04:00Z** — next scheduled **06:15 UTC** |
-| Latest `data/metrics.json` stamp | `2026-12-13T03:42:13Z` |
+| **2026-12-13** cron | Not fired yet at **04:10Z** — next scheduled **06:15 UTC** |
+| Latest `data/metrics.json` stamp | `2026-12-13T04:11:42Z` |
 | Latest snapshot file | `data/metrics/snapshots/2026-12-13.json` |
 | `2026-12-12.json` snapshot | Retained for day-over-day trends |
-| Manual refresh spacing | Refreshed **03:42:13Z** · skip dup until ~**04:12Z** (**<30m** rule; timer @ **04:00Z** ~18m since refresh) |
+| Manual refresh spacing | Refreshed **04:11:42Z** · skip dup until ~**04:42Z** (**<30m** rule; timer @ **04:10Z** ~29m since `03:42:13Z`) |
 | Owner early run | **Actions → Daily metrics → Run workflow** (`workflow_dispatch`) |
 
 ## Adding an entry
