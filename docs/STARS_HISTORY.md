@@ -9,12 +9,13 @@
 gh api repos/GitDakky/agent-blackboard --jq '{stars:.stargazers_count,description:.description,topics:.topics}'
 ```
 
-Append a row after each `github-1m-stars` timer ship (or when stars move without a ship).
+Append **at most one row per UTC day** while the content timer is stopped (Stars & Reach agent), or when stars move. See [`../STARS_REACH_PLAN.md`](../STARS_REACH_PLAN.md).
 
 ## Log
 
 | UTC | Stars | Gap | `main` SHA | Lever / notes |
 |-----|------:|----:|------------|----------------|
+| 2026-12-13T15:15Z | 1 | 999,999 | `bd7cea1` | [`STARS_REACH_PLAN.md`](../STARS_REACH_PLAN.md); ENTRY_BATCH paused; About/topics owner-blocked |
 | 2026-12-12T13:21Z | 0 | 1,000,000 | — | Repo created (Awesome AI Coding pivot live on `main`) |
 | 2026-12-12T15:00Z | 1 | 999,999 | — | First star; About still Postgres blackboard in API |
 | 2026-12-12T19:30Z | 1 | 999,999 | `7281956` | STARS_HISTORY + Lobsters / Indie Hackers distro |

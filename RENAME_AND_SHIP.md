@@ -1,5 +1,7 @@
 # Rename & replace (star objective > old repo purpose)
 
+> **Status @ 2026-12-13:** **Awesome AI Coding** is live on `main` (**264** tools). **Still owner:** GitHub **About/description**, **topics**, optional rename to `awesome-ai-coding`. **7-day reach plan:** [`STARS_REACH_PLAN.md`](STARS_REACH_PLAN.md).
+
 Goal: **1,000,000 GitHub stars**. Content is fungible; distribution is not.
 
 ## On GitHub.com (2 minutes)
@@ -10,9 +12,9 @@ Goal: **1,000,000 GitHub stars**. Content is fungible; distribution is not.
 3. **Topics:** `awesome`, `awesome-list`, `cursor`, `mcp`, `ai-agents`, `llm`, `copilot`
 4. **Social preview:** upload any 1280×640 banner (purple gradient + title is fine).
 
-## Replace `main` (one command)
+## Replace `main` — done
 
-From your machine (cloud bot cannot push to GitDakky):
+The pivot patch is already on `main`. Historical one-liner (for a fresh clone only if `main` were ever reset):
 
 ```bash
 git clone https://github.com/GitDakky/agent-blackboard.git && cd agent-blackboard
@@ -22,10 +24,10 @@ git push origin main
 
 Full doc: [STAR_SHIP.md](https://github.com/CG-Labs/agent-workspace-patterns/blob/cursor/agent-blackboard-ship-8fc6/STAR_SHIP.md) on CG-Labs.
 
-Optional: close obsolete blackboard issues (#1–#3) or leave them; stars are unaffected.
+**Issue cleanup:** see [`ISSUE_TRIAGE_AFTER_SHIP.md`](ISSUE_TRIAGE_AFTER_SHIP.md) and [`STARS_REACH_PLAN.md`](STARS_REACH_PLAN.md#issue-triage--14-open-owner-closes-bot-gets-403).
 
 ## Launch (same week)
 
-1. **HN:** [docs/SHARE.md](docs/SHARE.md) — title + first comment
-2. PR to [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) linking this list as “companion / editors”
+1. **HN:** [docs/SHARE.md](docs/SHARE.md) — title + first comment (**owner approval**)
+2. PR to [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — [`docs/AWESOME_MCP_PR.md`](docs/AWESOME_MCP_PR.md)
 3. `./scripts/star-gap.sh GitDakky/awesome-ai-coding` after rename
