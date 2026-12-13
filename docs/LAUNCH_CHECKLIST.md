@@ -6,7 +6,9 @@
 
 **Last metrics refresh:** `2026-12-13T05:42:32Z` (timer @ **05:40Z**) · **210** entries · **170** tracked repos · **38↑** / **3↓** / **123→** / **6 new** vs `2026-12-13T05:12:00Z` refresh.
 
-**Last lever (@ 06:00Z):** re-finalize [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) + prep [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) (**06:15 UTC** cron · **06:20Z** verify) + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (05:50Z) · **no** `entries.yaml` land (< **06:40Z**) · **no** metrics refresh (~18m · `2026-12-13T05:42:32Z`) · **no** STARS_HISTORY row (stars unchanged).
+**Last lever (@ 06:10Z):** re-check [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) slugs + [`ISSUE_12_STATUS.md`](ISSUE_12_STATUS.md) / [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) (**06:15 UTC** cron **pending**) + `LAUNCH_CHECKLIST` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (05:50Z · metrics `2026-12-13T05:42:32Z`) · **no** `entries.yaml` land (< **06:40Z**) · **no** metrics refresh (~28m) · **no** STARS_HISTORY row (stars unchanged).
+
+**Prior (@ 06:00Z):** re-finalize [`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md) + prep [`ENTRY_BATCH_0740Z.md`](ENTRY_BATCH_0740Z.md) + [`DAILY_REFRESH.md`](../DAILY_REFRESH.md) (**06:15 UTC** cron · **06:20Z** verify) + `LAUNCH_CHECKLIST` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` / `LAUNCH_BLOCKERS` — **no** distro dup (05:50Z) · **no** `entries.yaml` land (< **06:40Z**) · **no** metrics refresh (~18m · `2026-12-13T05:42:32Z`) · **no** STARS_HISTORY row (stars unchanged).
 
 **Prior (@ 05:50Z):** sync all distro paste docs → **210** / **170** (metrics `2026-12-13T05:42:32Z`) + API verify [`HACKER_NEWS.md`](HACKER_NEWS.md) + `DISTRO_INDEX` / `LAUNCH_CHECKLIST` / `SHARE` / `ISSUE_12_STATUS` / `CLOUD_PUSH_STATUS` — **no** entry/metrics dup (05:40Z land) · **no** `entries.yaml` land (**[`ENTRY_BATCH_0640Z.md`](ENTRY_BATCH_0640Z.md)** **06:40Z**) · **no** metrics refresh (**<30m** · 05:42Z) · **no** STARS_HISTORY row (stars unchanged).
 

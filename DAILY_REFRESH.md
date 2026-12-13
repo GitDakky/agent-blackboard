@@ -39,7 +39,7 @@ The workflow [`.github/workflows/daily-metrics.yml`](.github/workflows/daily-met
 
 | Check | State |
 |-------|--------|
-| **2026-12-13** cron | **06:15 UTC** ~**15m** after timer @ **06:00Z** — verify fired on next **`github-1m-stars` @ 06:20Z** (`daily-metrics.yml`) |
+| **2026-12-13** cron | **06:15 UTC** — **pending** @ timer **06:10Z** (no `daily-metrics` run yet in Actions; verify @ **06:20Z**) |
 | Latest `data/metrics.json` stamp | `2026-12-13T05:42:32Z` |
 | Latest snapshot file | `data/metrics/snapshots/2026-12-13.json` |
 | `2026-12-12.json` snapshot | Retained for day-over-day trends |
