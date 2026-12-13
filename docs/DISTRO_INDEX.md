@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T02:10Z · Timer `github-1m-stars` (**186** / **146** on `main`; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) landed · [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue **02:40Z**; metrics `2026-12-13T02:11:53Z`)
+**Updated:** 2026-12-13T02:20Z · Timer `github-1m-stars` (**186** / **146** on `main`; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) landed · [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) queue **02:40Z**; metrics `2026-12-13T02:11:53Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -35,19 +35,19 @@ Polished as a set @ **19:50Z**; count synced @ **01:40Z** — MCP/Cursorrules dr
 | Channel | Doc | Spacing / timing |
 |---------|-----|------------------|
 | Hacker News Show HN | [`HACKER_NEWS.md`](HACKER_NEWS.md) | **186**-tool titles + first comment (02:00Z sync); Tue–Thu AM US ET; **after** About fix |
-| Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | **180**-tool titles + comment (01:20Z); ≥24h between subs; **after** About fix |
+| Reddit (one sub) | [`REDDIT.md`](REDDIT.md) | **186**-tool titles + comment (02:20Z sync); ≥24h between subs; **after** About fix |
 | Product Hunt | [`PRODUCT_HUNT.md`](PRODUCT_HUNT.md) | **186**-tool maker draft (02:00Z sync); after About fix; **≥24h** vs duplicate Show HN hook |
 | BetaList | [`BETA_LIST.md`](BETA_LIST.md) | **186**-tool submit draft (02:00Z sync); after About fix; **≥24h** vs duplicate PH/HN hook |
 | Dev.to | [`DEVTO.md`](DEVTO.md) | **186**-tool article draft (02:00Z sync); canonical URL + tags |
 | Entry batch (landed) | [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) | +6 MCP (K8s, MongoDB, Grafana, Terraform, Datadog, Atlassian) |
 | Entry batch (landed) | [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) | +6 cloud MCP (AWS, Azure, Snowflake, Elastic, Google, Microsoft) · **186** / **146** on `main` |
 | Entry batch queue (next) | [`ENTRY_BATCH_0240Z.md`](ENTRY_BATCH_0240Z.md) | +6 GitHub/Temporal/MCP SDKs/ClickHouse; **land @ 02:40Z** (not on `main` yet) |
-| Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | Short discussion; **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
-| Medium | [`MEDIUM.md`](MEDIUM.md) | **180**-tool article draft (01:30Z); **≥48h** vs Dev.to if different canonical |
-| Hashnode | [`HASHNODE.md`](HASHNODE.md) | **180**-tool article draft (01:30Z); one canonical across trilogy |
-| LinkedIn | [`LINKEDIN.md`](LINKEDIN.md) | **180**-tool feed draft (01:20Z); pin if it hits; **after** About fix |
+| Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | **186**-tool discussion draft (02:20Z sync); **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
+| Medium | [`MEDIUM.md`](MEDIUM.md) | **186**-tool article draft (02:20Z sync); **≥48h** vs Dev.to if different canonical |
+| Hashnode | [`HASHNODE.md`](HASHNODE.md) | **186**-tool article draft (02:20Z sync); one canonical across trilogy |
+| LinkedIn | [`LINKEDIN.md`](LINKEDIN.md) | **186**-tool feed draft (02:20Z sync); pin if it hits; **after** About fix |
 | Bluesky | [`BSKY.md`](BSKY.md) | **186**-tool skeet (01:50Z); ≥24h after duplicate copy elsewhere |
-| X (Twitter) | [`X_TWITTER.md`](X_TWITTER.md) | **180**-tool single post/thread (01:20Z); **after** About fix |
+| X (Twitter) | [`X_TWITTER.md`](X_TWITTER.md) | **186**-tool single post/thread (02:20Z sync); **after** About fix |
 | Newsletter / Substack | [`NEWSLETTER_SUBSTACK.md`](NEWSLETTER_SUBSTACK.md) | **180**-tool subject lines (01:30Z); not same hour as Show HN |
 | Discord | [`DISCORD.md`](DISCORD.md) | **186**-tool copy (02:00Z sync); one channel per server; **≥24h** vs Dev.to community |
 | YouTube Community | [`YOUTUBE_COMMUNITY.md`](YOUTUBE_COMMUNITY.md) | **180**-tool caption (01:30Z); after About fix; image + caption |
