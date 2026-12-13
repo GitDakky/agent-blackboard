@@ -1,6 +1,6 @@
 # Distribution index — all launch docs
 
-**Updated:** 2026-12-13T00:20Z · Timer `github-1m-stars` (PH/Dev.to/BetaList/HN @ **174** / **134**; [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) prep; metrics `2026-12-13T00:11:37Z`)
+**Updated:** 2026-12-13T00:30Z · Timer `github-1m-stars` (awesome PR pre-flight + Glama/Smithery/Sponsors + Reddit/DevCommunity @ **174** / **134**; [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) land **00:40Z**; [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) queue **01:40Z**; metrics `2026-12-13T00:11:37Z`)
 
 One-page map of every paste-ready asset for **GitDakky/agent-blackboard** → **Awesome AI Coding** (1M stars goal). **Distribution beats catalog length.**
 
@@ -40,6 +40,7 @@ Polished as a set @ **19:50Z**; count synced @ **23:40Z** — all four cite **17
 | BetaList | [`BETA_LIST.md`](BETA_LIST.md) | **174**-tool submit draft (00:20Z); after About fix; **≥24h** vs duplicate PH/HN hook |
 | Dev.to | [`DEVTO.md`](DEVTO.md) | **174**-tool article draft (00:20Z); canonical URL + tags |
 | Entry batch prep | [`ENTRY_BATCH_0040Z.md`](ENTRY_BATCH_0040Z.md) | +6 MCP YAML verified; **land @ 00:40Z** (not on `main` yet) |
+| Entry batch queue | [`ENTRY_BATCH_0140Z.md`](ENTRY_BATCH_0140Z.md) | +6 cloud MCP YAML verified; **land @ 01:40Z** (not on `main` yet) |
 | Dev.to community (`#discuss`) | [`DEV_COMMUNITY.md`](DEV_COMMUNITY.md) | Short discussion; **≥24h** vs HN/Reddit hook; article in [`DEVTO.md`](DEVTO.md) |
 | Medium | [`MEDIUM.md`](MEDIUM.md) | **174**-tool article draft (00:00Z); **≥48h** vs Dev.to if different canonical |
 | Hashnode | [`HASHNODE.md`](HASHNODE.md) | **174**-tool article draft (23:50Z); one canonical across trilogy |

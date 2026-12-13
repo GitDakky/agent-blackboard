@@ -1,6 +1,6 @@
 # PR draft — e2b-dev/awesome-ai-agents
 
-**Refreshed:** 2026-12-12T23:40Z (timer `github-1m-stars` — **awesome PR count sync @ 174**). **174** tools on `main`; submit after **About** matches README. Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before opening the PR so reviewers do not see a Postgres-only description.
+**Refreshed:** 2026-12-13T00:30Z (timer `github-1m-stars` — pre-flight only). **174** tools (**134** tracked) on `main`; metrics `2026-12-13T00:11:37Z`; submit after **About** matches README. Fix GitHub **About** per [`GITHUB_ABOUT.md`](GITHUB_ABOUT.md) before opening the PR so reviewers do not see a Postgres-only description.
 
 **Why:** ~31k★ agent catalog audience — complements this repo’s autonomous-agent index with **installable coding stack** (IDEs, MCP, rules, review tools). Sibling drafts: [`AWESOME_MCP_PR.md`](AWESOME_MCP_PR.md) · [`AWESOME_CURSORRULES_PR.md`](AWESOME_CURSORRULES_PR.md).
 

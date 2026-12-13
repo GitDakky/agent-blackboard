@@ -1,6 +1,6 @@
 # PR draft — sindresorhus/awesome
 
-**Refreshed:** 2026-12-12T23:40Z (timer `github-1m-stars` — **awesome PR count sync @ 174**). List at **174** entries on `main`; still wait for **~100+ stars** before submitting here.
+**Refreshed:** 2026-12-13T00:30Z (timer `github-1m-stars` — pre-flight only). **174** entries (**134** tracked) on `main`; metrics `2026-12-13T00:11:37Z`; still wait for **~100+ stars** before submitting here.
 
 **When:** Prefer **after** traction (roughly **100+ stars**) and **About + rename** aligned — maintainers reject thin lists.
 
